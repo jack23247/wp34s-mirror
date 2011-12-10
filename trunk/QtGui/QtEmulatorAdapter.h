@@ -31,6 +31,8 @@ extern char* get_flash_region(int);
 extern void fast_backup_to_flash();
 extern char* get_version_string();
 extern char* get_svn_revision_string();
+extern char* get_formatted_displayed_number();
+extern char *get_displayed_text();
 }
 
 #endif /* QTEMULATOR_ADAPTER_H_ */
