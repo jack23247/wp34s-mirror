@@ -19,19 +19,12 @@
  */
 
 	LBL'YDA'
-		D->J
-		RCL L
-		YEAR
-		1
-		0
-		1
-		SDR 04
-		+
-		LocR 00
-		STOM .00
-		Y.MD
-		D->J
-		RCLM .00
-		-
-		INC X
-       END
+	ENTER[^]
+	YEAR
+	# 1
+	# 1
+	[->]DATE
+	[DELTA]DAYS
+	+/-
+	INC X
+	END
