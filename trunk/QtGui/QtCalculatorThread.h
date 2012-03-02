@@ -19,12 +19,13 @@
 
 #include <QThread>
 #include <QMutex>
-#include "QtKeyboard.h"
+
+class QtEmulator;
 
 class QtCalculatorThread: public QThread
 {
 public:
-	QtCalculatorThread(QtKeyboard& aKeyboard);
+	QtCalculatorThread(QtEmulator& anEmulator);
 
 public:
 	void run();
@@ -34,7 +35,7 @@ private:
 	bool isEnded();
 
 private:
-	QtKeyboard& keyboard;
+	QtEmulator& emulator;
 	QMutex mutex;
 	volatile bool ended;
 };
