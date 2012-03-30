@@ -31,6 +31,7 @@ public:
 
 public:
 	void flushBuffers();
+	void sendBreak();
 	static QStringList getSerialPorts();
 };
 
