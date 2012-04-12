@@ -14,25 +14,22 @@
  * along with 34S.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-#ifndef EXTENDEDSERIALPORT_H_
-#define EXTENDEDSERIALPORT_H_
+#include "QtSerialPortHelper.h"
 
-#include "qextserialport.h"
-#include <QStringList>
+#include <qextserialenumerator.h>
 
-class ExtendedSerialPort: public QextSerialPort
+QStringList QtSerialPortHelper::getSerialPorts()
 {
-public:
-	ExtendedSerialPort(QueryMode mode = EventDriven);
-	ExtendedSerialPort(const QString & name, QueryMode mode = EventDriven);
-	ExtendedSerialPort(PortSettings const& settings, QueryMode mode = EventDriven);
-	ExtendedSerialPort(const QString & name, PortSettings const& settings, QueryMode mode = EventDriven);
-	~ExtendedSerialPort();
-
-public:
-	void flushBuffers();
-	void sendBreak();
-	static QStringList getSerialPorts();
-};
-
-#endif /* EXTENDEDSERIALPORT_H_ */
+	QStringList portNames;
+    QList<QextPortInfo> portsInfos = QextSerialEnumerator::getPorts();
+    for (int i = 0; i < portsInfos.size(); i++)
+    {
+#if defined(Q_WS_MAC) || defined(Q_WS_WIN)
+    	portNames << portsInfos[i].portName;
+#else
+    	portNames << portsInfos[i].physName;
+#endif
+    }
+    portNames.sort();
+    return portNames;
+}
