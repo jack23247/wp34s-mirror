@@ -34,11 +34,14 @@ public:
 	const QRect& getRectangle() const;
 	const KeySequenceList& getKeySequences() const;
 	void addKeySequence(const QKeySequence& aKeySequence);
+	QString getShortcut() const;
+	void addShortcut(const QString& aShortcut);
 
 private:
 	int code;
 	QRect rectangle;
 	KeySequenceList keySequences;
+	QString shortcut;
 };
 
 #endif /* QTKEY_H_ */
