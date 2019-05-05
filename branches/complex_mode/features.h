@@ -112,7 +112,7 @@
 // #define INCLUDE_MULADD
 
 // Include a date function to determine the date of Easter in a given year
-//#define INCLUDE_EASTER
+// #define INCLUDE_EASTER
 
 // Include code to use a Ridder's method step after a bisection in the solver.
 // For some functions this seems to help a lot, for others there is limited
@@ -323,15 +323,22 @@
 #define INCLUDE_C_LOCK
 
 //Various complex lock mode defaults
+
+#define DEFAULT_TO_SSIZE8 //Fix default to 8 deep stack, to allow seamless back and forth to Complex mode without losing stack content. Also see keys.c //JM3
 //#define DEFAULT_TO_J // Still possible to change between I and J if this is selected
 //#define DEFAULT_TO_C_LOCK // Complex Lock mode on by default
-//#define DEFAULT_TO_CPX_YES // No need to XEQ CPXYES to turn on complex lock 
+#define DEFAULT_TO_CPX_YES // No need to XEQ CPXYES to turn on complex lock 
 
 // Enable Entry RPN (pressing Enter doesn't duplicate the x-register)
-//#define ENTRY_RPN
+// #define ENTRY_RPN
 
 // Y register is always displayed (cannot be turned off)
 //#define YREG_ALWAYS_ON
+
+#if !defined(YREG_ALWAYS_ON)
+// Y register on by default (can be turned off)
+#define YREG_ON_BY_DEFAULT
+#endif
 
 // Temporarily disable y-register display when a shift key or the CPX key is pressed 
 //#define SHIFT_AND_CMPLX_SUPPRESS_YREG
@@ -378,11 +385,24 @@
  * See enum date_modes for values of
  *	DATE_DMY=0,	DATE_YMD=1,	DATE_MDY=2
 */
-//#define DEFAULT_DATEMODE 0
+#define DEFAULT_DATEMODE 0
 
 /* This setting supresses the date mode display entirely if enabled.
  */
 //#define NO_DATEMODE_INDICATION
+
+
+//#define DEFAULT_DATE_YMD  //initialise UState.date_mode properly. No setting means DMY.
+//#define DEFAULT_DATE_MDY  //initialise UState.date_mode properly. No setting means DMY.
+
+
+//#define REVERSE_ARROW
+// This is BIT's method, added from his repository, by JM
+//Reverse angular conversions (345 only)
+//The conversion arrow can be reversed by pressing it again, and the reversed arrow
+//converts from the selected angular mode to the current angular mode. This is much
+//faster than entering the conversion catalog, and the last remembered catalog position
+//doesn't change.
 
 
 /*******************************************************************/
