@@ -1,5 +1,4 @@
 /* This file is part of 34S.
-/* This file is part of 34S.
  * 
  * 34S is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -221,66 +220,66 @@ struct _constsml {
 #define CONV(n1, n2, op, val)		{ n1, op, val, n2 }
 
 struct _constsml constsml[] = {
-	/* from CODATA 2014 recommended values 25 June 2015 */
+	/* from CODATA 2022 where applicable */
 	CONSTANT("#",		"ZERO",		"0"),			// Zero & placeholder for small integers
 	CONSTANT("a",		"PC_a",		"365.2425"),		// Days in a Gregorian year
-	CONSTANT("a\270",	"PC_a0",	"5.2917721067E-11"),	// Bohr radius
-	CONSTANT("c",		"PC_C",		"299792458"),		// Speed of light in a vacuum
-	CONSTANT("c\271",	"PC_C1",	"3.741771790E-16"),	// First radiation constant
-	CONSTANT("c\272",	"PC_C2",	"1.43877736E-2"),		// Second radiation constant
-	CONSTANT("F",		"PC_F",		"96485.33289"),		// Faraday's constant
+	CONSTANT("a\270",	"PC_a0",	"5.29177210544E-11"),	// Bohr radius CODATA 2022
+	CONSTANT("c",		"PC_C",		"299792458"),		// Speed of light in a vacuum CODATA 2022
+	CONSTANT("c\271",	"PC_C1",	"3.741771852E-16"),	// First radiation constant CODATA 2022
+	CONSTANT("c\272",	"PC_C2",	"1.438776877E-2"),		// Second radiation constant CODATA 2022
+	CONSTANT("F",		"PC_F",		"96485.33212"),		// Faraday's constant CODATA 2022
 	CONSTANT("g",		"PC_g",		"9.80665"),		// Standard Earth acceleration
-	CONSTANT("G",		"PC_G",		"6.67408E-11"),		// NIST 2010, IAU 2009 gives 6.67428E-11
-	CONSTANT("G\270",	"PC_Go",	"7.7480917310E-5"),	// Conductace quantum
-	CONSTANT("g\274",	"PC_Ge",	"-2.00231930436182"),	// Lande's electon g-factor
-	CONSTANT("k",		"PC_k",		"1.38064852E-23"),	// Boltzmann constant
-	CONSTANT("Kj",		"PC_Jk",	"483597.8525E9"),	// Josephson constant
-	CONSTANT("N\327",	"PC_Na",	"6.022140857E23"),	// Avogadro's number
+	CONSTANT("G",		"PC_G",		"6.67430E-11"),		// NIST 2010, IAU 2009 gives 6.67428E-11  CODATA 2022
+	CONSTANT("G\270",	"PC_Go",	"7.748091729E-5"),	// Conductance quantum CODATA 2022
+	CONSTANT("g\274",	"PC_Ge",	"-2.00231930436092"),	// Lande's electron g-factor CODATA 2022
+	CONSTANT("k",		"PC_k",		"1.380649E-23"),	// Boltzmann constant CODATA 2022
+	CONSTANT("Kj",		"PC_Jk",	"483597.8484E9"),	// Josephson constant CODATA 2022
+	CONSTANT("N\327",	"PC_Na",	"6.02214076E23"),	// Avogadro's number CODATA 2022
 	CONSTANT("p\270",	"PC_atm",	"101325"),		// Standard atmospheric pressure
-	CONSTANT("R",		"PC_R",		"8.3144598"),		// Molar gas constant
-	CONSTANT("R\367",	"PC_Rk",	"25812.8074555"),	// von Klitzing's constant
-	CONSTANT("R\233",	"PC_Rinf",	"10973731.568508"),	// Rydberg constant
-	CONSTANT("T\270",	"PC_t",		"273.15"),		// 0 degree celcus, standard temperature
-	CONSTANT("V\033",	"PC_Vm",	"22.413962E-3"),	// Molar volume of an ideal gas at STP
-	CONSTANT("Z\270",	"PC_Zo",	"376.73031346177065546819840042031930826862350835241865523"),	// Characteristic impedance of vacuum
-	CONSTANT("\240",	"PC_alpha",	"7.2973525664E-3"),	// Fine-structure constant
-	CONSTANT("\242\276",	"PC_gamP",	"2.675221900E8"),	// Proton gyromagnetic ratio
-	CONSTANT("\244\270",	"PC_eps0",	"8.8541878176203898505365630317107502606083701665994498E-12"),	// Electric constant, vacuum permittivity
-	CONSTANT("\253\270",	"PC_mu0",	"12.566370614359172953850573533118011536788677597500423E-7"),	// Magnetic constant
-	CONSTANT("\253\230",	"PC_muB",	"927.4009994E-26"),	// Bohr's magneton
-	CONSTANT("\253\277",	"PC_mu_u",	"5.050783699E-27"),	// Nuclear magneton
-	CONSTANT("\261\230",	"PC_sigma",	"5.670367E-8"),		// Stefan Boltzmann constant
-	CONSTANT("\224\270",	"PC_phi0",	"2.067833831E-15"),	// Magnetic flux quantum
+	CONSTANT("R",		"PC_R",		"8.314462618"),		// Molar gas constant CODATA 2022
+	CONSTANT("R\367",	"PC_Rk",	"25812.80745"),	// von Klitzing's constant CODATA 2022
+	CONSTANT("R\233",	"PC_Rinf",	"10973731.568157"),	// Rydberg constant CODATA 2022
+	CONSTANT("T\270",	"PC_t",		"273.15"),		// 0 degree Celsius, standard temperature
+	CONSTANT("V\033",	"PC_Vm",	"22.41396954E-3"),	// Molar volume of an ideal gas at STP CODATA 2022
+	CONSTANT("Z\270",	"PC_Zo",	"376.730313412"),	// Characteristic impedance of vacuum CODATA 2022
+	CONSTANT("\240",	"PC_alpha",	"7.2973525643E-3"),	// Fine-structure constant CODATA 2022
+	CONSTANT("\242\276",	"PC_gamP",	"2.6752218708E8"),	// Proton gyromagnetic ratio CODATA 2022
+	CONSTANT("\244\270",	"PC_eps0",	"8.8541878188E-12"),	// Electric constant, vacuum permittivity CODATA 2022
+	CONSTANT("\253\270",	"PC_mu0",	"12.5663706127E-7"),	// Magnetic constant CODATA 2022
+	CONSTANT("\253\230",	"PC_muB",	"927.40100657E-26"),	// Bohr's magneton CODATA 2022
+	CONSTANT("\253\277",	"PC_mu_u",	"5.0507837393E-27"),	// Nuclear magneton CODATA 2022
+	CONSTANT("\261\230",	"PC_sigma",	"5.670374419E-8"),		// Stefan Boltzmann constant CODATA 2022
+	CONSTANT("\224\270",	"PC_phi0",	"2.067833848E-15"),	// Magnetic flux quantum CODATA 2022
 
-	/* Plank related constants */
-	CONSTANT("h",		"PC_PLANK",	"6.626070040E-34"),	// Planck's constant
-	CONSTANT("\236",	"PC_hon2PI",	"1.054571800E-34"),	// Planck's constant over 2 pi.
-	CONSTANT("l\276",	"PC_PlanckL",	"1.616229E-35"),	// Base Planck unit of length
-	CONSTANT("M\276",	"PC_PlanckM",	"2.176470E-8"),		// Base Planck unit of mass
-/**/	CONSTANT("q\276",	"PC_PlanckQ",	"1.8755460e-18"),	// Base Planck unit of charge
-	CONSTANT("T\276",	"PC_PlanckTh",	"1.416808E32"),		// Base Planck unit of temperature
-	CONSTANT("t\276",	"PC_tp",	"5.39116E-44"),		// Base Planck unit of time
+	/* Planck related constants */
+	CONSTANT("h",		"PC_PLANK",	"6.62607015E-34"),	// Planck's constant CODATA 2022
+	CONSTANT("\236",	"PC_hon2PI",	"1.054571817E-34"),	// Planck's constant over 2 pi. CODATA 2022
+	CONSTANT("l\276",	"PC_PlanckL",	"1.616255E-35"),	// Base Planck unit of length CODATA 2022
+	CONSTANT("M\276",	"PC_PlanckM",	"2.176434E-8"),		// Base Planck unit of mass CODATA 2022
+/*	CONSTANT("q\276",	"PC_PlanckQ",	"1.8755460e-18"),	// Base Planck unit of charge - Deleted (ND): seems pointless - is e / sqrt (f.s.const) if needed */
+	CONSTANT("T\276",	"PC_PlanckTh",	"1.416784E32"),		// Base Planck unit of temperature CODATA 2022
+	CONSTANT("t\276",	"PC_tp",	"5.391247E-44"),		// Base Planck unit of time CODATA 2022
 
 	/* Atomic constants */
-	CONSTANT("e",		"PC_eV",	"1.6021766208E-19"),	// Electron Charge
-	CONSTANT("r\274",	"PC_Re",	"2.8179403227E-15"),	// Classical electron radius
-	CONSTANT("m\274",	"PC_me",	"9.10938356E-31"),	// Electron mass
-	CONSTANT("m\275",	"PC_mn",	"1.674927471E-27"),	// Neutron mass
-	CONSTANT("m\276",	"PC_mp",	"1.672621898E-27"),	// Proton mass
-	CONSTANT("m\277",	"PC_mu",	"1.660539040E-27"),	// Atomic mass unit
-	CONSTANT("m\231",	"PC_mMu",	"1.883531594E-28"),	// Muon mass
+	CONSTANT("e",		"PC_eV",	"1.602176634E-19"),	// Electron Charge CODATA 2022
+	CONSTANT("r\274",	"PC_Re",	"2.8179403205E-15"),	// Classical electron radius CODATA 2022
+	CONSTANT("m\274",	"PC_me",	"9.1093837139E-31"),	// Electron mass CODATA 2022
+	CONSTANT("m\275",	"PC_mn",	"1.67492750056E-27"),	// Neutron mass CODATA 2022
+	CONSTANT("m\276",	"PC_mp",	"1.67262192595E-27"),	// Proton mass CODATA 2022
+	CONSTANT("m\277",	"PC_mu",	"1.66053906892E-27"),	// Atomic mass unit CODATA 2022
+	CONSTANT("m\231",	"PC_mMu",	"1.883531627E-28"),	// Muon mass CODATA 2022
 //	CONSTANT("m\274c\232",	"PC_mec2",	"8.18710565E-14"),	// Electron mass by c^2
 //	CONSTANT("m\275c\232",	"PC_mnc2",	"1.505349739E-10"),	// Neutron mass by c^2
 //	CONSTANT("m\276c\232",	"PC_mpc2",	"1.503277593E-10"),	// Proton mass by c^2
-	CONSTANT("m\277c\232",	"PC_muc2",	"1.492418062E-10"),	// Atomic mass unit by c^2
+	CONSTANT("m\277c\232",	"PC_muc2",	"1.49241808768E-10"),	// Atomic mass unit by c^2 CODATA 2022
 //	CONSTANT("m\231c\232",	"PC_mMuc2",	"1.692833774E-11"),	// Muon mass by c^2
-	CONSTANT("\252\273",	"PC_lamC",	"2.4263102367E-12"),	// Compton wavelength of the electron
-	CONSTANT("\252\273\275","PC_lamCn",	"1.31959090481E-15"),	// Compton wavelength of the neutron
-	CONSTANT("\252\273\276","PC_lamCp",	"1.32140985396E-15"),	// Compton wavelength of the proton
-	CONSTANT("\253\274",	"PC_muE",	"-928.4764620E-26"),	// Electron magnetic moment
-	CONSTANT("\253\275",	"PC_mun",	"-0.96623650E-26"),	// Neutron magnetic moment
-	CONSTANT("\253\276",	"PC_muP",	"1.4106067873E-26"),	// Proton magnetic moment
-	CONSTANT("\253\231",	"PC_mumu",	"-4.49044826E-26"),	// Muon magnetic moment
+	CONSTANT("\252\273",	"PC_lamC",	"2.42631023538E-12"),	// Compton wavelength of the electron CODATA 2022
+	CONSTANT("\252\273\275","PC_lamCn",	"1.31959090382E-15"),	// Compton wavelength of the neutron CODATA 2022
+	CONSTANT("\252\273\276","PC_lamCp",	"1.32140985360E-15"),	// Compton wavelength of the proton CODATA 2022
+	CONSTANT("\253\274",	"PC_muE",	"-9.2847646917E-24"),	// Electron magnetic moment CODATA 2022
+	CONSTANT("\253\275",	"PC_mun",	"-9.6623653E-27"),	// Neutron magnetic moment CODATA 2022
+	CONSTANT("\253\276",	"PC_muP",	"1.41060679545E-26"),	// Proton magnetic moment CODATA 2022
+	CONSTANT("\253\231",	"PC_mumu",	"-4.49044830E-26"),	// Muon magnetic moment CODATA 2022
 
 	/* Mathematical constants */
 	CONSTANT("NaN",		"NAN",		"NaN"),
@@ -300,7 +299,7 @@ struct _constsml constsml[] = {
 	//CONSTANT("K",		"PC_khinchin",	"2.685452001065306445309714835481795693820382293994462953051152345557218859537152"),
 	CONSTANT("1/2",		"HALF",		"0.5"),
 
-	/* WGS constants */
+	/* WGS constants - no change */
 	CONSTANT("Sa",		"PC_WGS_A",	"6378137.0"),		// WGS84 standard
 	CONSTANT("Sb",		"PC_WGS_B",	"6356752.3142"),	// WGS84 standard
 	CONSTANT("Se\232",	"PC_WGS_E2",	"6.69437999014E-3"),	// WGS84 standard
@@ -309,16 +308,16 @@ struct _constsml constsml[] = {
 	CONSTANT("GM",		"PC_WGS_GM",	"3986004.418E8"),	// WGS84 standard
 	CONSTANT("\267",	"PC_WGS_OMEGA",	"7292115.0E-11"),	// WGS84 standard
 
-	/* Astronomical constants */
-	CONSTANT("M\033",	"PC_M_luna",	"7.349e22"),		// Mass of Moon NASA Horizons
-	CONSTANT("M\216",	"PC_M_sol",	"1.9891e30"),		// Mass of sun NASA Horizons
-	CONSTANT("M\256",	"PC_M_terra",	"5.9736e24"),		// Mass of Earth NASA Horizons
-	CONSTANT("R\033",	"PC_R_luna",	"1737.53E3"),		// Moon mean radius NASA Horizons
-	CONSTANT("R\216",	"PC_R_sol",	"6.960E8"),		// Sun mean radius NASA Horizons
-	CONSTANT("R\256",	"PC_R_terra",	"6371.01E3"),		// Earth mean radius NASA Horizons
-	CONSTANT("a\033",	"PC_SM_luna",	"384400E3"),		// Semi-major axis Moon NASA Horizons
-	CONSTANT("a\256",	"PC_SM_terra",	"149.5979E9"),		// Semi-major axis Earth NASA Earth fact sheet
-//	CONSTANT("H\270",	"PC_Hubble",	"70.1"),		// Hubble constant
+	/* Astronomical constants - M found from GM where appropriate using G from CODATA 2022 */
+	CONSTANT("M\033",	"PC_M_luna",	"7.34579e22"),		// Mass of Moon - GM from from ssd.jpl.nasa.gov/sats/phys_par
+	CONSTANT("M\216",	"PC_M_sol",	"1.988410e30"),		// Mass of sun - GM from https://web.archive.org/web/20191022142125/http://maia.usno.navy.mil/NSFA/NSFA_cbe.html#GMS2012
+	CONSTANT("M\256",	"PC_M_terra",	"5.97217e24"),		// Mass of Earth - GM from from ssd.jpl.nasa.gov/sats/phys_par
+	CONSTANT("R\033",	"PC_R_luna",	"1737.4E3"),		// Moon mean radius - ssd.jpl.nasa.gov/sats/phys_par
+	CONSTANT("R\216",	"PC_R_sol",	"6.957E8"),		// Sun mean radius by definition since 2015 according to https://arxiv.org/abs/1510.07674
+	CONSTANT("R\256",	"PC_R_terra",	"6371.0084E3"),		// Earth mean radius - https://ssd.jpl.nasa.gov/planets/phys_par.html
+	CONSTANT("a\033",	"PC_SM_luna",	"384400E3"),		// Semi-major axis Moon orbit - https://ssd.jpl.nasa.gov/sats/elem/
+	CONSTANT("a\256",	"PC_SM_terra",	"149.59802326E9"),		// Semi-major axis Earth orbit - https://ui.adsabs.harvard.edu/abs/1994A%26A...282..663S/abstract section 5.8.3
+//	CONSTANT("H\270",	"PC_Hubble",	"71"),		// Hubble constant - I've reduced the precision due to the Hubble tension, currently not resolved
 
 	/* These are used by internal routines */
 	SYSCONST("1",		"ONE",		"1"),			// One

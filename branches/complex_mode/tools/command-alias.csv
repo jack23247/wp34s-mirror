@@ -415,7 +415,6 @@ z⇆	z[<->]	z<>
 # M♁	# M[terra]	# M_terra
 # Nₐ	# N[sub-A]	# Na
 # p₀	# p[sub-0]	# atm
-# qₚ	# q[sub-p]	# PlanckQ
 # rₑ	# r[sub-e]	# Re
 # Rₖ	# R[sub-k]	# Rk
 # Rₘ	# R[sub-m]	# R_luna
@@ -499,7 +498,6 @@ c#	©#	[cmplx]#
 # PIon2	# π/2	# [pi]/2
 # PlanckL	# lₚ	# l[sub-p]
 # PlanckM	# Mₚ	# M[sub-p]
-# PlanckQ	# qₚ	# q[sub-p]
 # PlanckTh	# Tₚ	# T[sub-p]
 # R_luna	# Rₘ	# R[sub-m]
 # R_sol	# R☉	# R[sol]
@@ -653,8 +651,8 @@ GAMMA	Γ	[GAMMA]
 cGAMMA	©Γ	[cmplx][GAMMA]
 GAMMAP	Γₚ	[GAMMA][sub-p]
 GAMMAQ	Γₛ	[GAMMA][sub-q]
-gammaxy	γₓᵧ	[gamma][sub-x][sub-y]
 GAMMAxy	Γₓᵧ	[GAMMA][sub-x][sub-y]
+gammaxy	γₓᵧ	[gamma][sub-x][sub-y]
 Geom-p	Geomₚ	Geom[sub-p]
 Geom-u	Geomᵤ	Geom[sub-u]
 GEOMEAN	Ẁg	[x-bar]g
@@ -965,7 +963,6 @@ c||	©||	[cmplx]||
 # M[terra]	# M♁	# M_terra
 # N[sub-A]	# Nₐ	# Na
 # p[sub-0]	# p₀	# atm
-# q[sub-p]	# qₚ	# PlanckQ
 # R[sol]	# R☉	# R_sol
 # r[sub-e]	# rₑ	# Re
 # R[sub-infinity]	# R₈	# Rinf
@@ -1049,8 +1046,8 @@ c||	©||	[cmplx]||
 [GAMMA][sub-x][sub-y]	Γₓᵧ	GAMMAxy
 [infinity]?	∞?	INF?
 [integral]	∫	INTG
-[phi](x)	φ(x)	phi(x)
 [PHI](x)	Φ(x)	PHI(x)
+[phi](x)	φ(x)	phi(x)
 [PHI][^-1](p)	Φ⁸(p)	INV-PHI
 [PHI][sub-u](x)	Φᵤ(x)	Q-u
 [PI]	Π	PROD

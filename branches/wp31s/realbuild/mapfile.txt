@@ -1,23 +1,23 @@
 Archive member included because of file (symbol)
 
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__gnu_thumb1_case_uqi)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__gnu_thumb1_case_uqi)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__gnu_thumb1_case_uhi)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__gnu_thumb1_case_uhi)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__aeabi_uidiv)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__aeabi_uidiv)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__aeabi_idiv)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__aeabi_idiv)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
                               c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__aeabi_lasr)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__aeabi_lasr)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__aeabi_llsl)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__aeabi_llsl)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__aeabi_uldivmod)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__aeabi_uldivmod)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (__aeabi_lmul)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (__aeabi_lmul)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
                               c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o) (__gnu_uldivmod_helper)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
@@ -27,173 +27,173 @@ c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
                               c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o) (__clzsi2)
 windows32_realbuild/obj\libconsts.a(const_NaN.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_NaN)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_NaN)
 windows32_realbuild/obj\libconsts.a(const_inf.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_inf)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_inf)
 windows32_realbuild/obj\libconsts.a(const__inf.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const__inf)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const__inf)
 windows32_realbuild/obj\libconsts.a(const__1.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const__1)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const__1)
 windows32_realbuild/obj\libconsts.a(const__0.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (::const(void))
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (::const(void))
 windows32_realbuild/obj\libconsts.a(const_0.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0)
 windows32_realbuild/obj\libconsts.a(const_1.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_1)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_1)
 windows32_realbuild/obj\libconsts.a(const_2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_2)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_2)
 windows32_realbuild/obj\libconsts.a(const_3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_3)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_3)
 windows32_realbuild/obj\libconsts.a(const_5.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_5)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_5)
 windows32_realbuild/obj\libconsts.a(const_10.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_10)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_10)
 windows32_realbuild/obj\libconsts.a(const_20.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_20)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_20)
 windows32_realbuild/obj\libconsts.a(const_21.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_21)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_21)
 windows32_realbuild/obj\libconsts.a(const_32.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_32)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_32)
 windows32_realbuild/obj\libconsts.a(const_45.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_45)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_45)
 windows32_realbuild/obj\libconsts.a(const_50.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_50)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_50)
 windows32_realbuild/obj\libconsts.a(const_60.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_60)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_60)
 windows32_realbuild/obj\libconsts.a(const_90.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_90)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_90)
 windows32_realbuild/obj\libconsts.a(const_100.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_100)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_100)
 windows32_realbuild/obj\libconsts.a(const_180.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_180)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_180)
 windows32_realbuild/obj\libconsts.a(const_200.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_200)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_200)
 windows32_realbuild/obj\libconsts.a(const_256.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_256)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_256)
 windows32_realbuild/obj\libconsts.a(const_360.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_360)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_360)
 windows32_realbuild/obj\libconsts.a(const_400.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_400)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_400)
 windows32_realbuild/obj\libconsts.a(const_9000.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_9000)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_9000)
 windows32_realbuild/obj\libconsts.a(const_100000.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_100000)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_100000)
 windows32_realbuild/obj\libconsts.a(const_1e_32.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_1e_32)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_1e_32)
 windows32_realbuild/obj\libconsts.a(const_1e_37.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_1e_37)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_1e_37)
 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_1e_10000)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_1e_10000)
 windows32_realbuild/obj\libconsts.a(const_1e_24.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_1e_24)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_1e_24)
 windows32_realbuild/obj\libconsts.a(const_1e_14.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_1e_14)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_1e_14)
 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_hms_threshold)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_hms_threshold)
 windows32_realbuild/obj\libconsts.a(const_0_0001.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_0001)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_0001)
 windows32_realbuild/obj\libconsts.a(const_0_1.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_1)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_1)
 windows32_realbuild/obj\libconsts.a(const_0_05.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_05)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_05)
 windows32_realbuild/obj\libconsts.a(const_0_4.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_4)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_4)
 windows32_realbuild/obj\libconsts.a(const_0_5.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_5)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_5)
 windows32_realbuild/obj\libconsts.a(const_0_6.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_6)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_6)
 windows32_realbuild/obj\libconsts.a(const_0_75.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_75)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_75)
 windows32_realbuild/obj\libconsts.a(const_0_9.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_9)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_9)
 windows32_realbuild/obj\libconsts.a(const_0_995.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_0_995)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_0_995)
 windows32_realbuild/obj\libconsts.a(const_1on60.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_1on60)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_1on60)
 windows32_realbuild/obj\libconsts.a(const_9on5.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_9on5)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_9on5)
 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_root2on2)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_root2on2)
 windows32_realbuild/obj\libconsts.a(const_PI.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_PI)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_PI)
 windows32_realbuild/obj\libconsts.a(const_2PI.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_2PI)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_2PI)
 windows32_realbuild/obj\libconsts.a(const_PIon2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_PIon2)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_PIon2)
 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_PIon180)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_PIon180)
 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_PIon200)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_PIon200)
 windows32_realbuild/obj\libconsts.a(const_ln2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_ln2)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_ln2)
 windows32_realbuild/obj\libconsts.a(const_ln10.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_ln10)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_ln10)
 windows32_realbuild/obj\libconsts.a(const_egamma.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_egamma)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_egamma)
 windows32_realbuild/obj\libconsts.a(const_2pow64.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_2pow64)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_2pow64)
 windows32_realbuild/obj\libconsts.a(const_randfac.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_randfac)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_randfac)
 windows32_realbuild/obj\libconsts.a(const_gammaR.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaR)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaR)
 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC00)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC00)
 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC01)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC01)
 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC02)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC02)
 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC03)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC03)
 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC04)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC04)
 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC05)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC05)
 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC06)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC06)
 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC07)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC07)
 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC08)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC08)
 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC09)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC09)
 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC10)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC10)
 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC11)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC11)
 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC12)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC12)
 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC13)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC13)
 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC14)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC14)
 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC15)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC15)
 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC16)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC16)
 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC17)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC17)
 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC18)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC18)
 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC19)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC19)
 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC20)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC20)
 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (const_gammaC21)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (const_gammaC21)
 windows32_realbuild/obj\libdecNum34s.a(decContext.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (decContextDefault)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (decContextDefault)
 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (decNumberToString)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (decNumberToString)
 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o (decimal128FromNumber)
+                              C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o (decimal128FromNumber)
 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
                               windows32_realbuild/obj\libdecNum34s.a(decimal128.o) (decDigitsToDPD)
 
 Discarded input sections
 
- .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
- .bss           0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
- .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
+ .bss           0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
+ .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
  .data          0x00000000        0x0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .bss           0x00000000        0x0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .data          0x00000000        0x0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
@@ -478,8 +478,8 @@ cmdtab           0x000f0000         0x00010000         r
 
 Linker script and memory map
 
-LOAD C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
-LOAD C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+LOAD C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
+LOAD C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
 LOAD c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a
 LOAD windows32_realbuild/obj\libconsts.a
 LOAD windows32_realbuild/obj\libdecNum34s.a
@@ -488,316 +488,317 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
  *(.cmdtab)
  *(.implicit_consts)
 
-.fixed          0x00100000    0x167c0
+.fixed          0x00100000    0x1677c
                 0x00100000                . = ALIGN (0x4)
                 0x00100000                _sfixed = .
  *(.text*)
- .text          0x00100000       0xf0 C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
+ .text          0x00100000       0xf0 C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
                 0x00100068                resetHandler
                 0x00100068                entry
- .text          0x001000f0     0xbf6c C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
-                0x00106968                __aeabi_unwind_cpp_pr0
-                0x0010696a                __aeabi_unwind_cpp_pr1
-                0x0010696c                __aeabi_unwind_cpp_pr2
-                0x0010696e                LowLevelInit
-                0x001069e8                xcopy
-                0x001069e8                memcpy
-                0x0010c040                memset
-                0x0010c040                xset
+ .text          0x001000f0     0xbf4c C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+                0x00106960                __aeabi_unwind_cpp_pr0
+                0x00106962                __aeabi_unwind_cpp_pr1
+                0x00106964                __aeabi_unwind_cpp_pr2
+                0x00106966                LowLevelInit
+                0x001069e0                xcopy
+                0x001069e0                memcpy
+                0x0010c020                memset
+                0x0010c020                xset
  .text.unlikely
-                0x0010c05c      0x3a0 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
- .text.startup  0x0010c3fc     0x1258 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
-                0x0010c3fc                main
- .text          0x0010d654       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
-                0x0010d654                __gnu_thumb1_case_uqi
- .text          0x0010d668       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
-                0x0010d668                __gnu_thumb1_case_uhi
- .text          0x0010d67c      0x11c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
-                0x0010d67c                __aeabi_uidiv
-                0x0010d67c                __udivsi3
-                0x0010d778                __aeabi_uidivmod
- .text          0x0010d798      0x150 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
-                0x0010d798                __divsi3
-                0x0010d798                __aeabi_idiv
-                0x0010d8c8                __aeabi_idivmod
- .text          0x0010d8e8        0x4 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
-                0x0010d8e8                __aeabi_idiv0
-                0x0010d8e8                __aeabi_ldiv0
- .text          0x0010d8ec       0x1c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
-                0x0010d8ec                __aeabi_lasr
-                0x0010d8ec                __ashrdi3
- .text          0x0010d908       0x18 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
-                0x0010d908                __aeabi_llsl
-                0x0010d908                __ashldi3
- .text          0x0010d920       0x3c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
-                0x0010d920                __aeabi_uldivmod
- .text          0x0010d95c       0x4c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
-                0x0010d95c                __muldi3
-                0x0010d95c                __aeabi_lmul
- .text          0x0010d9a8       0x74 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
-                0x0010d9a8                __gnu_ldivmod_helper
-                0x0010d9e4                __gnu_uldivmod_helper
- .text          0x0010da1c      0x390 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
-                0x0010da1c                __divdi3
- .text          0x0010ddac      0x358 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
-                0x0010ddac                __udivdi3
- .text          0x0010e104       0x48 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
-                0x0010e104                __clzsi2
- .text          0x0010e14c       0x6c windows32_realbuild/obj\libdecNum34s.a(decContext.o)
-                0x0010e14c                decContextDefault
-                0x0010e1b0                decContextSetStatus
- .text          0x0010e1b8     0x3188 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
-                0x0010ef18                decNumberToString
-                0x0010f2a8                decNumberFromString
-                0x0010f5d0                decNumberCopy
-                0x0010f670                decNumberNormalize
-                0x0010f880                decNumberMultiply
-                0x0010f9b6                decNumberMin
-                0x0010f9e8                decNumberMax
-                0x0010fa1a                decNumberCompare
-                0x0010fe70                decNumberSubtract
-                0x0010fea2                decNumberAdd
-                0x0010fed2                decNumberPlus
-                0x0010ff16                decNumberMinus
-                0x0010ff5c                decNumberAbs
-                0x00110658                decNumberRemainder
-                0x0011068a                decNumberDivide
-                0x001106bc                decNumberSquareRoot
-                0x00110ee4                decNumberExp
-                0x00110f68                decNumberZero
-                0x00110f76                decGetInt
-                0x001111fc                decNumberRescale
-                0x0011122c                decNumberQuantize
-                0x0011125e                decNumberToIntegralValue
-                0x001112da                ullint_to_dn
- .text          0x00111340      0x254 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
-                0x00111340                decimal128FromNumber
-                0x001114a8                decimal128ToNumber
- .text          0x00111594      0x40c windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
-                0x00111594                decDigitsToDPD
-                0x001116c8                decimal64FromNumber
-                0x00111820                decDigitsFromDPD
-                0x001118ac                decimal64ToNumber
-                0x00111980                decimal64ToString
- .text.stub     0x001119a0       0x54 linker stubs
+                0x0010c03c      0x3a0 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+ .text.startup  0x0010c3dc     0x1254 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+                0x0010c3dc                main
+ .text          0x0010d630       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
+                0x0010d630                __gnu_thumb1_case_uqi
+ .text          0x0010d644       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
+                0x0010d644                __gnu_thumb1_case_uhi
+ .text          0x0010d658      0x11c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
+                0x0010d658                __aeabi_uidiv
+                0x0010d658                __udivsi3
+                0x0010d754                __aeabi_uidivmod
+ .text          0x0010d774      0x150 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
+                0x0010d774                __divsi3
+                0x0010d774                __aeabi_idiv
+                0x0010d8a4                __aeabi_idivmod
+ .text          0x0010d8c4        0x4 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
+                0x0010d8c4                __aeabi_idiv0
+                0x0010d8c4                __aeabi_ldiv0
+ .text          0x0010d8c8       0x1c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
+                0x0010d8c8                __aeabi_lasr
+                0x0010d8c8                __ashrdi3
+ .text          0x0010d8e4       0x18 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
+                0x0010d8e4                __aeabi_llsl
+                0x0010d8e4                __ashldi3
+ .text          0x0010d8fc       0x3c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
+                0x0010d8fc                __aeabi_uldivmod
+ .text          0x0010d938       0x4c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
+                0x0010d938                __muldi3
+                0x0010d938                __aeabi_lmul
+ .text          0x0010d984       0x74 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
+                0x0010d984                __gnu_ldivmod_helper
+                0x0010d9c0                __gnu_uldivmod_helper
+ .text          0x0010d9f8      0x390 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
+                0x0010d9f8                __divdi3
+ .text          0x0010dd88      0x358 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
+                0x0010dd88                __udivdi3
+ .text          0x0010e0e0       0x48 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
+                0x0010e0e0                __clzsi2
+ .text          0x0010e128       0x6c windows32_realbuild/obj\libdecNum34s.a(decContext.o)
+                0x0010e128                decContextDefault
+                0x0010e18c                decContextSetStatus
+ *fill*         0x0010e194        0x4 00
+ .text          0x0010e198     0x3188 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+                0x0010eef8                decNumberToString
+                0x0010f288                decNumberFromString
+                0x0010f5b0                decNumberCopy
+                0x0010f650                decNumberNormalize
+                0x0010f860                decNumberMultiply
+                0x0010f996                decNumberMin
+                0x0010f9c8                decNumberMax
+                0x0010f9fa                decNumberCompare
+                0x0010fe50                decNumberSubtract
+                0x0010fe82                decNumberAdd
+                0x0010feb2                decNumberPlus
+                0x0010fef6                decNumberMinus
+                0x0010ff3c                decNumberAbs
+                0x00110638                decNumberRemainder
+                0x0011066a                decNumberDivide
+                0x0011069c                decNumberSquareRoot
+                0x00110ec4                decNumberExp
+                0x00110f48                decNumberZero
+                0x00110f56                decGetInt
+                0x001111dc                decNumberRescale
+                0x0011120c                decNumberQuantize
+                0x0011123e                decNumberToIntegralValue
+                0x001112ba                ullint_to_dn
+ .text          0x00111320      0x254 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
+                0x00111320                decimal128FromNumber
+                0x00111488                decimal128ToNumber
+ .text          0x00111574      0x40c windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
+                0x00111574                decDigitsToDPD
+                0x001116a8                decimal64FromNumber
+                0x00111800                decDigitsFromDPD
+                0x0011188c                decimal64ToNumber
+                0x00111960                decimal64ToString
+ .text.stub     0x00111980       0x54 linker stubs
  *(.rodata*)
- .rodata        0x00111a00     0x314c C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .rodata        0x001119e0     0x3128 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
  .rodata.str1.1
-                0x00114b4c      0x1a3 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+                0x00114b08      0x1a3 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
                                 0x1b1 (size before relaxing)
- *fill*         0x00114cef        0x1 00
- .rodata        0x00114cf0        0xc windows32_realbuild/obj\libconsts.a(const_NaN.o)
-                0x00114cf0                const_NaN
- .rodata        0x00114cfc        0xc windows32_realbuild/obj\libconsts.a(const_inf.o)
-                0x00114cfc                const_inf
- .rodata        0x00114d08        0xc windows32_realbuild/obj\libconsts.a(const__inf.o)
-                0x00114d08                const__inf
- .rodata        0x00114d14        0xc windows32_realbuild/obj\libconsts.a(const__1.o)
-                0x00114d14                const__1
- .rodata        0x00114d20        0xc windows32_realbuild/obj\libconsts.a(const__0.o)
-                0x00114d20                ::const(void)
- .rodata        0x00114d2c        0xc windows32_realbuild/obj\libconsts.a(const_0.o)
-                0x00114d2c                const_0
- .rodata        0x00114d38        0xc windows32_realbuild/obj\libconsts.a(const_1.o)
-                0x00114d38                const_1
- .rodata        0x00114d44        0xc windows32_realbuild/obj\libconsts.a(const_2.o)
-                0x00114d44                const_2
- .rodata        0x00114d50        0xc windows32_realbuild/obj\libconsts.a(const_3.o)
-                0x00114d50                const_3
- .rodata        0x00114d5c        0xc windows32_realbuild/obj\libconsts.a(const_5.o)
-                0x00114d5c                const_5
- .rodata        0x00114d68        0xc windows32_realbuild/obj\libconsts.a(const_10.o)
-                0x00114d68                const_10
- .rodata        0x00114d74        0xc windows32_realbuild/obj\libconsts.a(const_20.o)
-                0x00114d74                const_20
- .rodata        0x00114d80        0xc windows32_realbuild/obj\libconsts.a(const_21.o)
-                0x00114d80                const_21
- .rodata        0x00114d8c        0xc windows32_realbuild/obj\libconsts.a(const_32.o)
-                0x00114d8c                const_32
- .rodata        0x00114d98        0xc windows32_realbuild/obj\libconsts.a(const_45.o)
-                0x00114d98                const_45
- .rodata        0x00114da4        0xc windows32_realbuild/obj\libconsts.a(const_50.o)
-                0x00114da4                const_50
- .rodata        0x00114db0        0xc windows32_realbuild/obj\libconsts.a(const_60.o)
-                0x00114db0                const_60
- .rodata        0x00114dbc        0xc windows32_realbuild/obj\libconsts.a(const_90.o)
-                0x00114dbc                const_90
- .rodata        0x00114dc8        0xc windows32_realbuild/obj\libconsts.a(const_100.o)
-                0x00114dc8                const_100
- .rodata        0x00114dd4        0xc windows32_realbuild/obj\libconsts.a(const_180.o)
-                0x00114dd4                const_180
- .rodata        0x00114de0        0xc windows32_realbuild/obj\libconsts.a(const_200.o)
-                0x00114de0                const_200
- .rodata        0x00114dec        0xc windows32_realbuild/obj\libconsts.a(const_256.o)
-                0x00114dec                const_256
- .rodata        0x00114df8        0xc windows32_realbuild/obj\libconsts.a(const_360.o)
-                0x00114df8                const_360
- .rodata        0x00114e04        0xc windows32_realbuild/obj\libconsts.a(const_400.o)
-                0x00114e04                const_400
- .rodata        0x00114e10        0xc windows32_realbuild/obj\libconsts.a(const_9000.o)
-                0x00114e10                const_9000
- .rodata        0x00114e1c        0xc windows32_realbuild/obj\libconsts.a(const_100000.o)
-                0x00114e1c                const_100000
- .rodata        0x00114e28        0xc windows32_realbuild/obj\libconsts.a(const_1e_32.o)
-                0x00114e28                const_1e_32
- .rodata        0x00114e34        0xc windows32_realbuild/obj\libconsts.a(const_1e_37.o)
-                0x00114e34                const_1e_37
- .rodata        0x00114e40        0xc windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
-                0x00114e40                const_1e_10000
- .rodata        0x00114e4c        0xc windows32_realbuild/obj\libconsts.a(const_1e_24.o)
-                0x00114e4c                const_1e_24
- .rodata        0x00114e58        0xc windows32_realbuild/obj\libconsts.a(const_1e_14.o)
-                0x00114e58                const_1e_14
- .rodata        0x00114e64       0x24 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
-                0x00114e64                const_hms_threshold
- .rodata        0x00114e88        0xc windows32_realbuild/obj\libconsts.a(const_0_0001.o)
-                0x00114e88                const_0_0001
- .rodata        0x00114e94        0xc windows32_realbuild/obj\libconsts.a(const_0_1.o)
-                0x00114e94                const_0_1
- .rodata        0x00114ea0        0xc windows32_realbuild/obj\libconsts.a(const_0_05.o)
-                0x00114ea0                const_0_05
- .rodata        0x00114eac        0xc windows32_realbuild/obj\libconsts.a(const_0_4.o)
-                0x00114eac                const_0_4
- .rodata        0x00114eb8        0xc windows32_realbuild/obj\libconsts.a(const_0_5.o)
-                0x00114eb8                const_0_5
- .rodata        0x00114ec4        0xc windows32_realbuild/obj\libconsts.a(const_0_6.o)
-                0x00114ec4                const_0_6
- .rodata        0x00114ed0        0xc windows32_realbuild/obj\libconsts.a(const_0_75.o)
-                0x00114ed0                const_0_75
- .rodata        0x00114edc        0xc windows32_realbuild/obj\libconsts.a(const_0_9.o)
-                0x00114edc                const_0_9
- .rodata        0x00114ee8        0xc windows32_realbuild/obj\libconsts.a(const_0_995.o)
-                0x00114ee8                const_0_995
- .rodata        0x00114ef4       0x24 windows32_realbuild/obj\libconsts.a(const_1on60.o)
-                0x00114ef4                const_1on60
- .rodata        0x00114f18        0xc windows32_realbuild/obj\libconsts.a(const_9on5.o)
-                0x00114f18                const_9on5
- .rodata        0x00114f24       0x24 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
-                0x00114f24                const_root2on2
- .rodata        0x00114f48       0x24 windows32_realbuild/obj\libconsts.a(const_PI.o)
-                0x00114f48                const_PI
- .rodata        0x00114f6c      0x138 windows32_realbuild/obj\libconsts.a(const_2PI.o)
-                0x00114f6c                const_2PI
- .rodata        0x001150a4       0x24 windows32_realbuild/obj\libconsts.a(const_PIon2.o)
-                0x001150a4                const_PIon2
- .rodata        0x001150c8       0x24 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
-                0x001150c8                const_PIon180
- .rodata        0x001150ec       0x24 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
-                0x001150ec                const_PIon200
- .rodata        0x00115110       0x24 windows32_realbuild/obj\libconsts.a(const_ln2.o)
-                0x00115110                const_ln2
- .rodata        0x00115134       0x24 windows32_realbuild/obj\libconsts.a(const_ln10.o)
-                0x00115134                const_ln10
- .rodata        0x00115158       0x24 windows32_realbuild/obj\libconsts.a(const_egamma.o)
-                0x00115158                const_egamma
- .rodata        0x0011517c       0x18 windows32_realbuild/obj\libconsts.a(const_2pow64.o)
-                0x0011517c                const_2pow64
- .rodata        0x00115194       0x1c windows32_realbuild/obj\libconsts.a(const_randfac.o)
-                0x00115194                const_randfac
- .rodata        0x001151b0       0x10 windows32_realbuild/obj\libconsts.a(const_gammaR.o)
-                0x001151b0                const_gammaR
- .rodata        0x001151c0       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
-                0x001151c0                const_gammaC00
- .rodata        0x001151e4       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
-                0x001151e4                const_gammaC01
- .rodata        0x00115208       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
-                0x00115208                const_gammaC02
- .rodata        0x0011522c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
-                0x0011522c                const_gammaC03
- .rodata        0x00115250       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
-                0x00115250                const_gammaC04
- .rodata        0x00115274       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
-                0x00115274                const_gammaC05
- .rodata        0x00115298       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
-                0x00115298                const_gammaC06
- .rodata        0x001152bc       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
-                0x001152bc                const_gammaC07
- .rodata        0x001152e0       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
-                0x001152e0                const_gammaC08
- .rodata        0x00115304       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
-                0x00115304                const_gammaC09
- .rodata        0x00115328       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
-                0x00115328                const_gammaC10
- .rodata        0x0011534c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
-                0x0011534c                const_gammaC11
- .rodata        0x00115370       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
-                0x00115370                const_gammaC12
- .rodata        0x00115394       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
-                0x00115394                const_gammaC13
- .rodata        0x001153b8       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
-                0x001153b8                const_gammaC14
- .rodata        0x001153dc       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
-                0x001153dc                const_gammaC15
- .rodata        0x00115400       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
-                0x00115400                const_gammaC16
- .rodata        0x00115424       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
-                0x00115424                const_gammaC17
- .rodata        0x00115448       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
-                0x00115448                const_gammaC18
- .rodata        0x0011546c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
-                0x0011546c                const_gammaC19
- .rodata        0x00115490       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
-                0x00115490                const_gammaC20
- .rodata        0x001154b4       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
-                0x001154b4                const_gammaC21
- .rodata        0x001154d8       0x48 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
-                0x001154d8                powers
+ *fill*         0x00114cab        0x1 00
+ .rodata        0x00114cac        0xc windows32_realbuild/obj\libconsts.a(const_NaN.o)
+                0x00114cac                const_NaN
+ .rodata        0x00114cb8        0xc windows32_realbuild/obj\libconsts.a(const_inf.o)
+                0x00114cb8                const_inf
+ .rodata        0x00114cc4        0xc windows32_realbuild/obj\libconsts.a(const__inf.o)
+                0x00114cc4                const__inf
+ .rodata        0x00114cd0        0xc windows32_realbuild/obj\libconsts.a(const__1.o)
+                0x00114cd0                const__1
+ .rodata        0x00114cdc        0xc windows32_realbuild/obj\libconsts.a(const__0.o)
+                0x00114cdc                ::const(void)
+ .rodata        0x00114ce8        0xc windows32_realbuild/obj\libconsts.a(const_0.o)
+                0x00114ce8                const_0
+ .rodata        0x00114cf4        0xc windows32_realbuild/obj\libconsts.a(const_1.o)
+                0x00114cf4                const_1
+ .rodata        0x00114d00        0xc windows32_realbuild/obj\libconsts.a(const_2.o)
+                0x00114d00                const_2
+ .rodata        0x00114d0c        0xc windows32_realbuild/obj\libconsts.a(const_3.o)
+                0x00114d0c                const_3
+ .rodata        0x00114d18        0xc windows32_realbuild/obj\libconsts.a(const_5.o)
+                0x00114d18                const_5
+ .rodata        0x00114d24        0xc windows32_realbuild/obj\libconsts.a(const_10.o)
+                0x00114d24                const_10
+ .rodata        0x00114d30        0xc windows32_realbuild/obj\libconsts.a(const_20.o)
+                0x00114d30                const_20
+ .rodata        0x00114d3c        0xc windows32_realbuild/obj\libconsts.a(const_21.o)
+                0x00114d3c                const_21
+ .rodata        0x00114d48        0xc windows32_realbuild/obj\libconsts.a(const_32.o)
+                0x00114d48                const_32
+ .rodata        0x00114d54        0xc windows32_realbuild/obj\libconsts.a(const_45.o)
+                0x00114d54                const_45
+ .rodata        0x00114d60        0xc windows32_realbuild/obj\libconsts.a(const_50.o)
+                0x00114d60                const_50
+ .rodata        0x00114d6c        0xc windows32_realbuild/obj\libconsts.a(const_60.o)
+                0x00114d6c                const_60
+ .rodata        0x00114d78        0xc windows32_realbuild/obj\libconsts.a(const_90.o)
+                0x00114d78                const_90
+ .rodata        0x00114d84        0xc windows32_realbuild/obj\libconsts.a(const_100.o)
+                0x00114d84                const_100
+ .rodata        0x00114d90        0xc windows32_realbuild/obj\libconsts.a(const_180.o)
+                0x00114d90                const_180
+ .rodata        0x00114d9c        0xc windows32_realbuild/obj\libconsts.a(const_200.o)
+                0x00114d9c                const_200
+ .rodata        0x00114da8        0xc windows32_realbuild/obj\libconsts.a(const_256.o)
+                0x00114da8                const_256
+ .rodata        0x00114db4        0xc windows32_realbuild/obj\libconsts.a(const_360.o)
+                0x00114db4                const_360
+ .rodata        0x00114dc0        0xc windows32_realbuild/obj\libconsts.a(const_400.o)
+                0x00114dc0                const_400
+ .rodata        0x00114dcc        0xc windows32_realbuild/obj\libconsts.a(const_9000.o)
+                0x00114dcc                const_9000
+ .rodata        0x00114dd8        0xc windows32_realbuild/obj\libconsts.a(const_100000.o)
+                0x00114dd8                const_100000
+ .rodata        0x00114de4        0xc windows32_realbuild/obj\libconsts.a(const_1e_32.o)
+                0x00114de4                const_1e_32
+ .rodata        0x00114df0        0xc windows32_realbuild/obj\libconsts.a(const_1e_37.o)
+                0x00114df0                const_1e_37
+ .rodata        0x00114dfc        0xc windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
+                0x00114dfc                const_1e_10000
+ .rodata        0x00114e08        0xc windows32_realbuild/obj\libconsts.a(const_1e_24.o)
+                0x00114e08                const_1e_24
+ .rodata        0x00114e14        0xc windows32_realbuild/obj\libconsts.a(const_1e_14.o)
+                0x00114e14                const_1e_14
+ .rodata        0x00114e20       0x24 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
+                0x00114e20                const_hms_threshold
+ .rodata        0x00114e44        0xc windows32_realbuild/obj\libconsts.a(const_0_0001.o)
+                0x00114e44                const_0_0001
+ .rodata        0x00114e50        0xc windows32_realbuild/obj\libconsts.a(const_0_1.o)
+                0x00114e50                const_0_1
+ .rodata        0x00114e5c        0xc windows32_realbuild/obj\libconsts.a(const_0_05.o)
+                0x00114e5c                const_0_05
+ .rodata        0x00114e68        0xc windows32_realbuild/obj\libconsts.a(const_0_4.o)
+                0x00114e68                const_0_4
+ .rodata        0x00114e74        0xc windows32_realbuild/obj\libconsts.a(const_0_5.o)
+                0x00114e74                const_0_5
+ .rodata        0x00114e80        0xc windows32_realbuild/obj\libconsts.a(const_0_6.o)
+                0x00114e80                const_0_6
+ .rodata        0x00114e8c        0xc windows32_realbuild/obj\libconsts.a(const_0_75.o)
+                0x00114e8c                const_0_75
+ .rodata        0x00114e98        0xc windows32_realbuild/obj\libconsts.a(const_0_9.o)
+                0x00114e98                const_0_9
+ .rodata        0x00114ea4        0xc windows32_realbuild/obj\libconsts.a(const_0_995.o)
+                0x00114ea4                const_0_995
+ .rodata        0x00114eb0       0x24 windows32_realbuild/obj\libconsts.a(const_1on60.o)
+                0x00114eb0                const_1on60
+ .rodata        0x00114ed4        0xc windows32_realbuild/obj\libconsts.a(const_9on5.o)
+                0x00114ed4                const_9on5
+ .rodata        0x00114ee0       0x24 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
+                0x00114ee0                const_root2on2
+ .rodata        0x00114f04       0x24 windows32_realbuild/obj\libconsts.a(const_PI.o)
+                0x00114f04                const_PI
+ .rodata        0x00114f28      0x138 windows32_realbuild/obj\libconsts.a(const_2PI.o)
+                0x00114f28                const_2PI
+ .rodata        0x00115060       0x24 windows32_realbuild/obj\libconsts.a(const_PIon2.o)
+                0x00115060                const_PIon2
+ .rodata        0x00115084       0x24 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
+                0x00115084                const_PIon180
+ .rodata        0x001150a8       0x24 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
+                0x001150a8                const_PIon200
+ .rodata        0x001150cc       0x24 windows32_realbuild/obj\libconsts.a(const_ln2.o)
+                0x001150cc                const_ln2
+ .rodata        0x001150f0       0x24 windows32_realbuild/obj\libconsts.a(const_ln10.o)
+                0x001150f0                const_ln10
+ .rodata        0x00115114       0x24 windows32_realbuild/obj\libconsts.a(const_egamma.o)
+                0x00115114                const_egamma
+ .rodata        0x00115138       0x18 windows32_realbuild/obj\libconsts.a(const_2pow64.o)
+                0x00115138                const_2pow64
+ .rodata        0x00115150       0x1c windows32_realbuild/obj\libconsts.a(const_randfac.o)
+                0x00115150                const_randfac
+ .rodata        0x0011516c       0x10 windows32_realbuild/obj\libconsts.a(const_gammaR.o)
+                0x0011516c                const_gammaR
+ .rodata        0x0011517c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
+                0x0011517c                const_gammaC00
+ .rodata        0x001151a0       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
+                0x001151a0                const_gammaC01
+ .rodata        0x001151c4       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
+                0x001151c4                const_gammaC02
+ .rodata        0x001151e8       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
+                0x001151e8                const_gammaC03
+ .rodata        0x0011520c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
+                0x0011520c                const_gammaC04
+ .rodata        0x00115230       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
+                0x00115230                const_gammaC05
+ .rodata        0x00115254       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
+                0x00115254                const_gammaC06
+ .rodata        0x00115278       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
+                0x00115278                const_gammaC07
+ .rodata        0x0011529c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
+                0x0011529c                const_gammaC08
+ .rodata        0x001152c0       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
+                0x001152c0                const_gammaC09
+ .rodata        0x001152e4       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
+                0x001152e4                const_gammaC10
+ .rodata        0x00115308       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
+                0x00115308                const_gammaC11
+ .rodata        0x0011532c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
+                0x0011532c                const_gammaC12
+ .rodata        0x00115350       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
+                0x00115350                const_gammaC13
+ .rodata        0x00115374       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
+                0x00115374                const_gammaC14
+ .rodata        0x00115398       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
+                0x00115398                const_gammaC15
+ .rodata        0x001153bc       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
+                0x001153bc                const_gammaC16
+ .rodata        0x001153e0       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
+                0x001153e0                const_gammaC17
+ .rodata        0x00115404       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
+                0x00115404                const_gammaC18
+ .rodata        0x00115428       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
+                0x00115428                const_gammaC19
+ .rodata        0x0011544c       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
+                0x0011544c                const_gammaC20
+ .rodata        0x00115470       0x24 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
+                0x00115470                const_gammaC21
+ .rodata        0x00115494       0x48 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+                0x00115494                powers
  .rodata.str1.1
-                0x00115520       0x23 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+                0x001154dc       0x23 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
                                  0x27 (size before relaxing)
- *fill*         0x00115543        0x1 00
- .rodata        0x00115544        0x4 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
- .rodata        0x00115548      0x118 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
-                0x00115560                COMBMSD
-                0x001155e0                COMBEXP
+ *fill*         0x001154ff        0x1 00
+ .rodata        0x00115500        0x4 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
+ .rodata        0x00115504      0x118 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
+                0x0011551c                COMBMSD
+                0x0011559c                COMBEXP
  *(.xrom)
- .xrom          0x00115660     0x115e C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
-                0x001167c0                . = ALIGN (0x4)
- *fill*         0x001167be        0x2 00
-                0x001167c0                _efixed = .
+ .xrom          0x0011561c     0x115e C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+                0x0011677c                . = ALIGN (0x4)
+ *fill*         0x0011677a        0x2 00
+                0x0011677c                _efixed = .
 
-.glue_7         0x001167c0        0x0
+.glue_7         0x0011677c        0x0
  .glue_7        0x00000000        0x0 linker stubs
 
-.glue_7t        0x001167c0        0x0
+.glue_7t        0x0011677c        0x0
  .glue_7t       0x00000000        0x0 linker stubs
 
-.vfp11_veneer   0x001167c0        0x0
+.vfp11_veneer   0x0011677c        0x0
  .vfp11_veneer  0x00000000        0x0 linker stubs
 
-.v4_bx          0x001167c0        0x0
+.v4_bx          0x0011677c        0x0
  .v4_bx         0x00000000        0x0 linker stubs
 
-.revision       0x001167c0       0x40
+.revision       0x0011677c       0x84
  *(.revision)
- .revision      0x001167c0        0x4 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
-                0x001167c0                SvnRevision
+ .revision      0x0011677c        0x4 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+                0x0011677c                SvnRevision
                 0x00116800                . = ALIGN (0x100)
- *fill*         0x001167c4       0x3c 00
+ *fill*         0x00116780       0x80 00
                 0x00116800                UserFlash = .
 
 .backupflash    0x0011f800      0x298
                 0x00009000                UserFlashSize = (. - UserFlash)
  *(.backup_flash)
- .backupflash   0x0011f800      0x298 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .backupflash   0x0011f800      0x298 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
 
 .bss            0x00200000      0x110
                 0x00200000                . = ALIGN (0x4)
                 0x00200000                _szero = .
  *(.bss)
- .bss           0x00200000      0x110 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .bss           0x00200000      0x110 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
 
 .slcdcmem       0x00200110       0x30
                 0x00200110                . = ALIGN (0x4)
  *(.slcdcmem)
- .slcdcmem      0x00200110       0x30 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .slcdcmem      0x00200110       0x30 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
                 0x00200140                . = ALIGN (0x4)
                 0x00200140                _ezero = .
 
 .volatileram    0x00200140      0x210
                 0x00200140                . = ALIGN (0x4)
  *(.volatileram)
- .volatileram   0x00200140      0x210 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .volatileram   0x00200140      0x210 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
                 0x00200350                . = ALIGN (0x4)
 
 .persistentram  0x00300000      0x7c8
@@ -805,7 +806,7 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
                 0x00300000                _spersistentram = .
  *(.persistentram)
  .persistentram
-                0x00300000      0x7c8 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+                0x00300000      0x7c8 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
                 0x003007c8                . = ALIGN (0x4)
                 0x003007c8                _epersistentram = .
                 0x00201000                _sstack = 0x201000
@@ -819,9 +820,9 @@ OUTPUT(realbuild/calc elf32-littlearm)
 .ARM.attributes
                 0x00000000       0x2e
  .ARM.attributes
-                0x00000000       0x22 C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
+                0x00000000       0x22 C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
  .ARM.attributes
-                0x00000022       0x32 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+                0x00000022       0x32 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
  .ARM.attributes
                 0x00000054       0x18 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .ARM.attributes
@@ -1012,7 +1013,7 @@ OUTPUT(realbuild/calc elf32-littlearm)
                 0x0000119c       0x32 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .comment        0x00000000       0x11
- .comment       0x00000000       0x11 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .comment       0x00000000       0x11 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
                                  0x12 (size before relaxing)
  .comment       0x00000000       0x12 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
  .comment       0x00000000       0x12 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
@@ -1100,205 +1101,205 @@ OUTPUT(realbuild/calc elf32-littlearm)
  .comment       0x00000000       0x12 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
  .comment       0x00000000       0x12 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
-.debug_line     0x00000000     0x7710
- .debug_line    0x00000000       0x7e C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
- .debug_line    0x0000007e     0x4274 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
- .debug_line    0x000042f2       0x75 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
- .debug_line    0x00004367       0x76 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
- .debug_line    0x000043dd       0x9a c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
- .debug_line    0x00004477       0xa6 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
- .debug_line    0x0000451d       0x6d c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
- .debug_line    0x0000458a       0x79 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
- .debug_line    0x00004603       0x78 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
- .debug_line    0x0000467b       0x70 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
- .debug_line    0x000046eb       0x9e c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
- .debug_line    0x00004789       0x75 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
- .debug_line    0x000047fe      0x103 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
- .debug_line    0x00004901       0xe0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
- .debug_line    0x000049e1       0x7a c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
- .debug_line    0x00004a5b       0x4c windows32_realbuild/obj\libconsts.a(const_NaN.o)
- .debug_line    0x00004aa7       0x4c windows32_realbuild/obj\libconsts.a(const_inf.o)
- .debug_line    0x00004af3       0x4d windows32_realbuild/obj\libconsts.a(const__inf.o)
- .debug_line    0x00004b40       0x4b windows32_realbuild/obj\libconsts.a(const__1.o)
- .debug_line    0x00004b8b       0x4b windows32_realbuild/obj\libconsts.a(const__0.o)
- .debug_line    0x00004bd6       0x4a windows32_realbuild/obj\libconsts.a(const_0.o)
- .debug_line    0x00004c20       0x4a windows32_realbuild/obj\libconsts.a(const_1.o)
- .debug_line    0x00004c6a       0x4a windows32_realbuild/obj\libconsts.a(const_2.o)
- .debug_line    0x00004cb4       0x4a windows32_realbuild/obj\libconsts.a(const_3.o)
- .debug_line    0x00004cfe       0x4a windows32_realbuild/obj\libconsts.a(const_5.o)
- .debug_line    0x00004d48       0x4b windows32_realbuild/obj\libconsts.a(const_10.o)
- .debug_line    0x00004d93       0x4b windows32_realbuild/obj\libconsts.a(const_20.o)
- .debug_line    0x00004dde       0x4b windows32_realbuild/obj\libconsts.a(const_21.o)
- .debug_line    0x00004e29       0x4b windows32_realbuild/obj\libconsts.a(const_32.o)
- .debug_line    0x00004e74       0x4b windows32_realbuild/obj\libconsts.a(const_45.o)
- .debug_line    0x00004ebf       0x4b windows32_realbuild/obj\libconsts.a(const_50.o)
- .debug_line    0x00004f0a       0x4b windows32_realbuild/obj\libconsts.a(const_60.o)
- .debug_line    0x00004f55       0x4b windows32_realbuild/obj\libconsts.a(const_90.o)
- .debug_line    0x00004fa0       0x4c windows32_realbuild/obj\libconsts.a(const_100.o)
- .debug_line    0x00004fec       0x4c windows32_realbuild/obj\libconsts.a(const_180.o)
- .debug_line    0x00005038       0x4c windows32_realbuild/obj\libconsts.a(const_200.o)
- .debug_line    0x00005084       0x4c windows32_realbuild/obj\libconsts.a(const_256.o)
- .debug_line    0x000050d0       0x4c windows32_realbuild/obj\libconsts.a(const_360.o)
- .debug_line    0x0000511c       0x4c windows32_realbuild/obj\libconsts.a(const_400.o)
- .debug_line    0x00005168       0x4d windows32_realbuild/obj\libconsts.a(const_9000.o)
- .debug_line    0x000051b5       0x4f windows32_realbuild/obj\libconsts.a(const_100000.o)
- .debug_line    0x00005204       0x4e windows32_realbuild/obj\libconsts.a(const_1e_32.o)
- .debug_line    0x00005252       0x4e windows32_realbuild/obj\libconsts.a(const_1e_37.o)
- .debug_line    0x000052a0       0x51 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
- .debug_line    0x000052f1       0x4e windows32_realbuild/obj\libconsts.a(const_1e_24.o)
- .debug_line    0x0000533f       0x4e windows32_realbuild/obj\libconsts.a(const_1e_14.o)
- .debug_line    0x0000538d       0x56 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
- .debug_line    0x000053e3       0x4f windows32_realbuild/obj\libconsts.a(const_0_0001.o)
- .debug_line    0x00005432       0x4c windows32_realbuild/obj\libconsts.a(const_0_1.o)
- .debug_line    0x0000547e       0x4d windows32_realbuild/obj\libconsts.a(const_0_05.o)
- .debug_line    0x000054cb       0x4c windows32_realbuild/obj\libconsts.a(const_0_4.o)
- .debug_line    0x00005517       0x4c windows32_realbuild/obj\libconsts.a(const_0_5.o)
- .debug_line    0x00005563       0x4c windows32_realbuild/obj\libconsts.a(const_0_6.o)
- .debug_line    0x000055af       0x4d windows32_realbuild/obj\libconsts.a(const_0_75.o)
- .debug_line    0x000055fc       0x4c windows32_realbuild/obj\libconsts.a(const_0_9.o)
- .debug_line    0x00005648       0x4e windows32_realbuild/obj\libconsts.a(const_0_995.o)
- .debug_line    0x00005696       0x4e windows32_realbuild/obj\libconsts.a(const_1on60.o)
- .debug_line    0x000056e4       0x4d windows32_realbuild/obj\libconsts.a(const_9on5.o)
- .debug_line    0x00005731       0x51 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
- .debug_line    0x00005782       0x4b windows32_realbuild/obj\libconsts.a(const_PI.o)
- .debug_line    0x000057cd       0x4c windows32_realbuild/obj\libconsts.a(const_2PI.o)
- .debug_line    0x00005819       0x4e windows32_realbuild/obj\libconsts.a(const_PIon2.o)
- .debug_line    0x00005867       0x50 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
- .debug_line    0x000058b7       0x50 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
- .debug_line    0x00005907       0x4c windows32_realbuild/obj\libconsts.a(const_ln2.o)
- .debug_line    0x00005953       0x4d windows32_realbuild/obj\libconsts.a(const_ln10.o)
- .debug_line    0x000059a0       0x4f windows32_realbuild/obj\libconsts.a(const_egamma.o)
- .debug_line    0x000059ef       0x4f windows32_realbuild/obj\libconsts.a(const_2pow64.o)
- .debug_line    0x00005a3e       0x50 windows32_realbuild/obj\libconsts.a(const_randfac.o)
- .debug_line    0x00005a8e       0x4f windows32_realbuild/obj\libconsts.a(const_gammaR.o)
- .debug_line    0x00005add       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
- .debug_line    0x00005b2e       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
- .debug_line    0x00005b7f       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
- .debug_line    0x00005bd0       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
- .debug_line    0x00005c21       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
- .debug_line    0x00005c72       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
- .debug_line    0x00005cc3       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
- .debug_line    0x00005d14       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
- .debug_line    0x00005d65       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
- .debug_line    0x00005db6       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
- .debug_line    0x00005e07       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
- .debug_line    0x00005e58       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
- .debug_line    0x00005ea9       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
- .debug_line    0x00005efa       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
- .debug_line    0x00005f4b       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
- .debug_line    0x00005f9c       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
- .debug_line    0x00005fed       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
- .debug_line    0x0000603e       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
- .debug_line    0x0000608f       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
- .debug_line    0x000060e0       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
- .debug_line    0x00006131       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
- .debug_line    0x00006182       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
- .debug_line    0x000061d3       0x6b windows32_realbuild/obj\libdecNum34s.a(decContext.o)
- .debug_line    0x0000623e     0x118d windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
- .debug_line    0x000073cb      0x12d windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
- .debug_line    0x000074f8      0x218 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
+.debug_line     0x00000000     0x76f5
+ .debug_line    0x00000000       0x7e C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
+ .debug_line    0x0000007e     0x4259 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+ .debug_line    0x000042d7       0x75 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
+ .debug_line    0x0000434c       0x76 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
+ .debug_line    0x000043c2       0x9a c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
+ .debug_line    0x0000445c       0xa6 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
+ .debug_line    0x00004502       0x6d c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
+ .debug_line    0x0000456f       0x79 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
+ .debug_line    0x000045e8       0x78 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
+ .debug_line    0x00004660       0x70 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x000046d0       0x9e c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
+ .debug_line    0x0000476e       0x75 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
+ .debug_line    0x000047e3      0x103 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
+ .debug_line    0x000048e6       0xe0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
+ .debug_line    0x000049c6       0x7a c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
+ .debug_line    0x00004a40       0x4c windows32_realbuild/obj\libconsts.a(const_NaN.o)
+ .debug_line    0x00004a8c       0x4c windows32_realbuild/obj\libconsts.a(const_inf.o)
+ .debug_line    0x00004ad8       0x4d windows32_realbuild/obj\libconsts.a(const__inf.o)
+ .debug_line    0x00004b25       0x4b windows32_realbuild/obj\libconsts.a(const__1.o)
+ .debug_line    0x00004b70       0x4b windows32_realbuild/obj\libconsts.a(const__0.o)
+ .debug_line    0x00004bbb       0x4a windows32_realbuild/obj\libconsts.a(const_0.o)
+ .debug_line    0x00004c05       0x4a windows32_realbuild/obj\libconsts.a(const_1.o)
+ .debug_line    0x00004c4f       0x4a windows32_realbuild/obj\libconsts.a(const_2.o)
+ .debug_line    0x00004c99       0x4a windows32_realbuild/obj\libconsts.a(const_3.o)
+ .debug_line    0x00004ce3       0x4a windows32_realbuild/obj\libconsts.a(const_5.o)
+ .debug_line    0x00004d2d       0x4b windows32_realbuild/obj\libconsts.a(const_10.o)
+ .debug_line    0x00004d78       0x4b windows32_realbuild/obj\libconsts.a(const_20.o)
+ .debug_line    0x00004dc3       0x4b windows32_realbuild/obj\libconsts.a(const_21.o)
+ .debug_line    0x00004e0e       0x4b windows32_realbuild/obj\libconsts.a(const_32.o)
+ .debug_line    0x00004e59       0x4b windows32_realbuild/obj\libconsts.a(const_45.o)
+ .debug_line    0x00004ea4       0x4b windows32_realbuild/obj\libconsts.a(const_50.o)
+ .debug_line    0x00004eef       0x4b windows32_realbuild/obj\libconsts.a(const_60.o)
+ .debug_line    0x00004f3a       0x4b windows32_realbuild/obj\libconsts.a(const_90.o)
+ .debug_line    0x00004f85       0x4c windows32_realbuild/obj\libconsts.a(const_100.o)
+ .debug_line    0x00004fd1       0x4c windows32_realbuild/obj\libconsts.a(const_180.o)
+ .debug_line    0x0000501d       0x4c windows32_realbuild/obj\libconsts.a(const_200.o)
+ .debug_line    0x00005069       0x4c windows32_realbuild/obj\libconsts.a(const_256.o)
+ .debug_line    0x000050b5       0x4c windows32_realbuild/obj\libconsts.a(const_360.o)
+ .debug_line    0x00005101       0x4c windows32_realbuild/obj\libconsts.a(const_400.o)
+ .debug_line    0x0000514d       0x4d windows32_realbuild/obj\libconsts.a(const_9000.o)
+ .debug_line    0x0000519a       0x4f windows32_realbuild/obj\libconsts.a(const_100000.o)
+ .debug_line    0x000051e9       0x4e windows32_realbuild/obj\libconsts.a(const_1e_32.o)
+ .debug_line    0x00005237       0x4e windows32_realbuild/obj\libconsts.a(const_1e_37.o)
+ .debug_line    0x00005285       0x51 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
+ .debug_line    0x000052d6       0x4e windows32_realbuild/obj\libconsts.a(const_1e_24.o)
+ .debug_line    0x00005324       0x4e windows32_realbuild/obj\libconsts.a(const_1e_14.o)
+ .debug_line    0x00005372       0x56 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
+ .debug_line    0x000053c8       0x4f windows32_realbuild/obj\libconsts.a(const_0_0001.o)
+ .debug_line    0x00005417       0x4c windows32_realbuild/obj\libconsts.a(const_0_1.o)
+ .debug_line    0x00005463       0x4d windows32_realbuild/obj\libconsts.a(const_0_05.o)
+ .debug_line    0x000054b0       0x4c windows32_realbuild/obj\libconsts.a(const_0_4.o)
+ .debug_line    0x000054fc       0x4c windows32_realbuild/obj\libconsts.a(const_0_5.o)
+ .debug_line    0x00005548       0x4c windows32_realbuild/obj\libconsts.a(const_0_6.o)
+ .debug_line    0x00005594       0x4d windows32_realbuild/obj\libconsts.a(const_0_75.o)
+ .debug_line    0x000055e1       0x4c windows32_realbuild/obj\libconsts.a(const_0_9.o)
+ .debug_line    0x0000562d       0x4e windows32_realbuild/obj\libconsts.a(const_0_995.o)
+ .debug_line    0x0000567b       0x4e windows32_realbuild/obj\libconsts.a(const_1on60.o)
+ .debug_line    0x000056c9       0x4d windows32_realbuild/obj\libconsts.a(const_9on5.o)
+ .debug_line    0x00005716       0x51 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
+ .debug_line    0x00005767       0x4b windows32_realbuild/obj\libconsts.a(const_PI.o)
+ .debug_line    0x000057b2       0x4c windows32_realbuild/obj\libconsts.a(const_2PI.o)
+ .debug_line    0x000057fe       0x4e windows32_realbuild/obj\libconsts.a(const_PIon2.o)
+ .debug_line    0x0000584c       0x50 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
+ .debug_line    0x0000589c       0x50 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
+ .debug_line    0x000058ec       0x4c windows32_realbuild/obj\libconsts.a(const_ln2.o)
+ .debug_line    0x00005938       0x4d windows32_realbuild/obj\libconsts.a(const_ln10.o)
+ .debug_line    0x00005985       0x4f windows32_realbuild/obj\libconsts.a(const_egamma.o)
+ .debug_line    0x000059d4       0x4f windows32_realbuild/obj\libconsts.a(const_2pow64.o)
+ .debug_line    0x00005a23       0x50 windows32_realbuild/obj\libconsts.a(const_randfac.o)
+ .debug_line    0x00005a73       0x4f windows32_realbuild/obj\libconsts.a(const_gammaR.o)
+ .debug_line    0x00005ac2       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
+ .debug_line    0x00005b13       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
+ .debug_line    0x00005b64       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
+ .debug_line    0x00005bb5       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
+ .debug_line    0x00005c06       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
+ .debug_line    0x00005c57       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
+ .debug_line    0x00005ca8       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
+ .debug_line    0x00005cf9       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
+ .debug_line    0x00005d4a       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
+ .debug_line    0x00005d9b       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
+ .debug_line    0x00005dec       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
+ .debug_line    0x00005e3d       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
+ .debug_line    0x00005e8e       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
+ .debug_line    0x00005edf       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
+ .debug_line    0x00005f30       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
+ .debug_line    0x00005f81       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
+ .debug_line    0x00005fd2       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
+ .debug_line    0x00006023       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
+ .debug_line    0x00006074       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
+ .debug_line    0x000060c5       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
+ .debug_line    0x00006116       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
+ .debug_line    0x00006167       0x51 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
+ .debug_line    0x000061b8       0x6b windows32_realbuild/obj\libdecNum34s.a(decContext.o)
+ .debug_line    0x00006223     0x118d windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+ .debug_line    0x000073b0      0x12d windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
+ .debug_line    0x000074dd      0x218 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
-.debug_info     0x00000000    0x201aa
- .debug_info    0x00000000       0x72 C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
- .debug_info    0x00000072    0x16d32 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
- .debug_info    0x00016da4       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
- .debug_info    0x00016e45       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
- .debug_info    0x00016ee6       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
- .debug_info    0x00016f87       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
- .debug_info    0x00017028       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
- .debug_info    0x000170c9       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
- .debug_info    0x0001716a       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
- .debug_info    0x0001720b       0x9b c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
- .debug_info    0x000172a6      0x202 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
- .debug_info    0x000174a8       0xea c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
- .debug_info    0x00017592      0x687 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
- .debug_info    0x00017c19      0x64a c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
- .debug_info    0x00018263       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
- .debug_info    0x00018304       0xe7 windows32_realbuild/obj\libconsts.a(const_NaN.o)
- .debug_info    0x000183eb       0xe7 windows32_realbuild/obj\libconsts.a(const_inf.o)
- .debug_info    0x000184d2       0xe7 windows32_realbuild/obj\libconsts.a(const__inf.o)
- .debug_info    0x000185b9       0xe7 windows32_realbuild/obj\libconsts.a(const__1.o)
- .debug_info    0x000186a0       0xe7 windows32_realbuild/obj\libconsts.a(const__0.o)
- .debug_info    0x00018787       0xe7 windows32_realbuild/obj\libconsts.a(const_0.o)
- .debug_info    0x0001886e       0xe7 windows32_realbuild/obj\libconsts.a(const_1.o)
- .debug_info    0x00018955       0xe7 windows32_realbuild/obj\libconsts.a(const_2.o)
- .debug_info    0x00018a3c       0xe7 windows32_realbuild/obj\libconsts.a(const_3.o)
- .debug_info    0x00018b23       0xe7 windows32_realbuild/obj\libconsts.a(const_5.o)
- .debug_info    0x00018c0a       0xe7 windows32_realbuild/obj\libconsts.a(const_10.o)
- .debug_info    0x00018cf1       0xe7 windows32_realbuild/obj\libconsts.a(const_20.o)
- .debug_info    0x00018dd8       0xe7 windows32_realbuild/obj\libconsts.a(const_21.o)
- .debug_info    0x00018ebf       0xe7 windows32_realbuild/obj\libconsts.a(const_32.o)
- .debug_info    0x00018fa6       0xe7 windows32_realbuild/obj\libconsts.a(const_45.o)
- .debug_info    0x0001908d       0xe7 windows32_realbuild/obj\libconsts.a(const_50.o)
- .debug_info    0x00019174       0xe7 windows32_realbuild/obj\libconsts.a(const_60.o)
- .debug_info    0x0001925b       0xe7 windows32_realbuild/obj\libconsts.a(const_90.o)
- .debug_info    0x00019342       0xe7 windows32_realbuild/obj\libconsts.a(const_100.o)
- .debug_info    0x00019429       0xe7 windows32_realbuild/obj\libconsts.a(const_180.o)
- .debug_info    0x00019510       0xe7 windows32_realbuild/obj\libconsts.a(const_200.o)
- .debug_info    0x000195f7       0xe7 windows32_realbuild/obj\libconsts.a(const_256.o)
- .debug_info    0x000196de       0xe7 windows32_realbuild/obj\libconsts.a(const_360.o)
- .debug_info    0x000197c5       0xe7 windows32_realbuild/obj\libconsts.a(const_400.o)
- .debug_info    0x000198ac       0xe7 windows32_realbuild/obj\libconsts.a(const_9000.o)
- .debug_info    0x00019993       0xe7 windows32_realbuild/obj\libconsts.a(const_100000.o)
- .debug_info    0x00019a7a       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_32.o)
- .debug_info    0x00019b61       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_37.o)
- .debug_info    0x00019c48       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
- .debug_info    0x00019d2f       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_24.o)
- .debug_info    0x00019e16       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_14.o)
- .debug_info    0x00019efd       0xe7 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
- .debug_info    0x00019fe4       0xe7 windows32_realbuild/obj\libconsts.a(const_0_0001.o)
- .debug_info    0x0001a0cb       0xe7 windows32_realbuild/obj\libconsts.a(const_0_1.o)
- .debug_info    0x0001a1b2       0xe7 windows32_realbuild/obj\libconsts.a(const_0_05.o)
- .debug_info    0x0001a299       0xe7 windows32_realbuild/obj\libconsts.a(const_0_4.o)
- .debug_info    0x0001a380       0xe7 windows32_realbuild/obj\libconsts.a(const_0_5.o)
- .debug_info    0x0001a467       0xe7 windows32_realbuild/obj\libconsts.a(const_0_6.o)
- .debug_info    0x0001a54e       0xe7 windows32_realbuild/obj\libconsts.a(const_0_75.o)
- .debug_info    0x0001a635       0xe7 windows32_realbuild/obj\libconsts.a(const_0_9.o)
- .debug_info    0x0001a71c       0xe7 windows32_realbuild/obj\libconsts.a(const_0_995.o)
- .debug_info    0x0001a803       0xe7 windows32_realbuild/obj\libconsts.a(const_1on60.o)
- .debug_info    0x0001a8ea       0xe7 windows32_realbuild/obj\libconsts.a(const_9on5.o)
- .debug_info    0x0001a9d1       0xe7 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
- .debug_info    0x0001aab8       0xe7 windows32_realbuild/obj\libconsts.a(const_PI.o)
- .debug_info    0x0001ab9f       0xe8 windows32_realbuild/obj\libconsts.a(const_2PI.o)
- .debug_info    0x0001ac87       0xe7 windows32_realbuild/obj\libconsts.a(const_PIon2.o)
- .debug_info    0x0001ad6e       0xe7 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
- .debug_info    0x0001ae55       0xe7 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
- .debug_info    0x0001af3c       0xe7 windows32_realbuild/obj\libconsts.a(const_ln2.o)
- .debug_info    0x0001b023       0xe7 windows32_realbuild/obj\libconsts.a(const_ln10.o)
- .debug_info    0x0001b10a       0xe7 windows32_realbuild/obj\libconsts.a(const_egamma.o)
- .debug_info    0x0001b1f1       0xe7 windows32_realbuild/obj\libconsts.a(const_2pow64.o)
- .debug_info    0x0001b2d8       0xe7 windows32_realbuild/obj\libconsts.a(const_randfac.o)
- .debug_info    0x0001b3bf       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaR.o)
- .debug_info    0x0001b4a6       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
- .debug_info    0x0001b58d       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
- .debug_info    0x0001b674       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
- .debug_info    0x0001b75b       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
- .debug_info    0x0001b842       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
- .debug_info    0x0001b929       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
- .debug_info    0x0001ba10       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
- .debug_info    0x0001baf7       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
- .debug_info    0x0001bbde       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
- .debug_info    0x0001bcc5       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
- .debug_info    0x0001bdac       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
- .debug_info    0x0001be93       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
- .debug_info    0x0001bf7a       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
- .debug_info    0x0001c061       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
- .debug_info    0x0001c148       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
- .debug_info    0x0001c22f       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
- .debug_info    0x0001c316       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
- .debug_info    0x0001c3fd       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
- .debug_info    0x0001c4e4       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
- .debug_info    0x0001c5cb       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
- .debug_info    0x0001c6b2       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
- .debug_info    0x0001c799       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
- .debug_info    0x0001c880      0x1ce windows32_realbuild/obj\libdecNum34s.a(decContext.o)
- .debug_info    0x0001ca4e     0x2c56 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
- .debug_info    0x0001f6a4      0x418 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
- .debug_info    0x0001fabc      0x6ee windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
+.debug_info     0x00000000    0x201d3
+ .debug_info    0x00000000       0x67 C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
+ .debug_info    0x00000067    0x16d66 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+ .debug_info    0x00016dcd       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
+ .debug_info    0x00016e6e       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
+ .debug_info    0x00016f0f       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
+ .debug_info    0x00016fb0       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
+ .debug_info    0x00017051       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
+ .debug_info    0x000170f2       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
+ .debug_info    0x00017193       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
+ .debug_info    0x00017234       0x9b c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x000172cf      0x202 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
+ .debug_info    0x000174d1       0xea c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
+ .debug_info    0x000175bb      0x687 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
+ .debug_info    0x00017c42      0x64a c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
+ .debug_info    0x0001828c       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
+ .debug_info    0x0001832d       0xe7 windows32_realbuild/obj\libconsts.a(const_NaN.o)
+ .debug_info    0x00018414       0xe7 windows32_realbuild/obj\libconsts.a(const_inf.o)
+ .debug_info    0x000184fb       0xe7 windows32_realbuild/obj\libconsts.a(const__inf.o)
+ .debug_info    0x000185e2       0xe7 windows32_realbuild/obj\libconsts.a(const__1.o)
+ .debug_info    0x000186c9       0xe7 windows32_realbuild/obj\libconsts.a(const__0.o)
+ .debug_info    0x000187b0       0xe7 windows32_realbuild/obj\libconsts.a(const_0.o)
+ .debug_info    0x00018897       0xe7 windows32_realbuild/obj\libconsts.a(const_1.o)
+ .debug_info    0x0001897e       0xe7 windows32_realbuild/obj\libconsts.a(const_2.o)
+ .debug_info    0x00018a65       0xe7 windows32_realbuild/obj\libconsts.a(const_3.o)
+ .debug_info    0x00018b4c       0xe7 windows32_realbuild/obj\libconsts.a(const_5.o)
+ .debug_info    0x00018c33       0xe7 windows32_realbuild/obj\libconsts.a(const_10.o)
+ .debug_info    0x00018d1a       0xe7 windows32_realbuild/obj\libconsts.a(const_20.o)
+ .debug_info    0x00018e01       0xe7 windows32_realbuild/obj\libconsts.a(const_21.o)
+ .debug_info    0x00018ee8       0xe7 windows32_realbuild/obj\libconsts.a(const_32.o)
+ .debug_info    0x00018fcf       0xe7 windows32_realbuild/obj\libconsts.a(const_45.o)
+ .debug_info    0x000190b6       0xe7 windows32_realbuild/obj\libconsts.a(const_50.o)
+ .debug_info    0x0001919d       0xe7 windows32_realbuild/obj\libconsts.a(const_60.o)
+ .debug_info    0x00019284       0xe7 windows32_realbuild/obj\libconsts.a(const_90.o)
+ .debug_info    0x0001936b       0xe7 windows32_realbuild/obj\libconsts.a(const_100.o)
+ .debug_info    0x00019452       0xe7 windows32_realbuild/obj\libconsts.a(const_180.o)
+ .debug_info    0x00019539       0xe7 windows32_realbuild/obj\libconsts.a(const_200.o)
+ .debug_info    0x00019620       0xe7 windows32_realbuild/obj\libconsts.a(const_256.o)
+ .debug_info    0x00019707       0xe7 windows32_realbuild/obj\libconsts.a(const_360.o)
+ .debug_info    0x000197ee       0xe7 windows32_realbuild/obj\libconsts.a(const_400.o)
+ .debug_info    0x000198d5       0xe7 windows32_realbuild/obj\libconsts.a(const_9000.o)
+ .debug_info    0x000199bc       0xe7 windows32_realbuild/obj\libconsts.a(const_100000.o)
+ .debug_info    0x00019aa3       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_32.o)
+ .debug_info    0x00019b8a       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_37.o)
+ .debug_info    0x00019c71       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
+ .debug_info    0x00019d58       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_24.o)
+ .debug_info    0x00019e3f       0xe7 windows32_realbuild/obj\libconsts.a(const_1e_14.o)
+ .debug_info    0x00019f26       0xe7 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
+ .debug_info    0x0001a00d       0xe7 windows32_realbuild/obj\libconsts.a(const_0_0001.o)
+ .debug_info    0x0001a0f4       0xe7 windows32_realbuild/obj\libconsts.a(const_0_1.o)
+ .debug_info    0x0001a1db       0xe7 windows32_realbuild/obj\libconsts.a(const_0_05.o)
+ .debug_info    0x0001a2c2       0xe7 windows32_realbuild/obj\libconsts.a(const_0_4.o)
+ .debug_info    0x0001a3a9       0xe7 windows32_realbuild/obj\libconsts.a(const_0_5.o)
+ .debug_info    0x0001a490       0xe7 windows32_realbuild/obj\libconsts.a(const_0_6.o)
+ .debug_info    0x0001a577       0xe7 windows32_realbuild/obj\libconsts.a(const_0_75.o)
+ .debug_info    0x0001a65e       0xe7 windows32_realbuild/obj\libconsts.a(const_0_9.o)
+ .debug_info    0x0001a745       0xe7 windows32_realbuild/obj\libconsts.a(const_0_995.o)
+ .debug_info    0x0001a82c       0xe7 windows32_realbuild/obj\libconsts.a(const_1on60.o)
+ .debug_info    0x0001a913       0xe7 windows32_realbuild/obj\libconsts.a(const_9on5.o)
+ .debug_info    0x0001a9fa       0xe7 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
+ .debug_info    0x0001aae1       0xe7 windows32_realbuild/obj\libconsts.a(const_PI.o)
+ .debug_info    0x0001abc8       0xe8 windows32_realbuild/obj\libconsts.a(const_2PI.o)
+ .debug_info    0x0001acb0       0xe7 windows32_realbuild/obj\libconsts.a(const_PIon2.o)
+ .debug_info    0x0001ad97       0xe7 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
+ .debug_info    0x0001ae7e       0xe7 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
+ .debug_info    0x0001af65       0xe7 windows32_realbuild/obj\libconsts.a(const_ln2.o)
+ .debug_info    0x0001b04c       0xe7 windows32_realbuild/obj\libconsts.a(const_ln10.o)
+ .debug_info    0x0001b133       0xe7 windows32_realbuild/obj\libconsts.a(const_egamma.o)
+ .debug_info    0x0001b21a       0xe7 windows32_realbuild/obj\libconsts.a(const_2pow64.o)
+ .debug_info    0x0001b301       0xe7 windows32_realbuild/obj\libconsts.a(const_randfac.o)
+ .debug_info    0x0001b3e8       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaR.o)
+ .debug_info    0x0001b4cf       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
+ .debug_info    0x0001b5b6       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
+ .debug_info    0x0001b69d       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
+ .debug_info    0x0001b784       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
+ .debug_info    0x0001b86b       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
+ .debug_info    0x0001b952       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
+ .debug_info    0x0001ba39       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
+ .debug_info    0x0001bb20       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
+ .debug_info    0x0001bc07       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
+ .debug_info    0x0001bcee       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
+ .debug_info    0x0001bdd5       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
+ .debug_info    0x0001bebc       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
+ .debug_info    0x0001bfa3       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
+ .debug_info    0x0001c08a       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
+ .debug_info    0x0001c171       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
+ .debug_info    0x0001c258       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
+ .debug_info    0x0001c33f       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
+ .debug_info    0x0001c426       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
+ .debug_info    0x0001c50d       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
+ .debug_info    0x0001c5f4       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
+ .debug_info    0x0001c6db       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
+ .debug_info    0x0001c7c2       0xe7 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
+ .debug_info    0x0001c8a9      0x1ce windows32_realbuild/obj\libdecNum34s.a(decContext.o)
+ .debug_info    0x0001ca77     0x2c56 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+ .debug_info    0x0001f6cd      0x418 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
+ .debug_info    0x0001fae5      0x6ee windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .debug_abbrev   0x00000000     0x3e58
- .debug_abbrev  0x00000000       0x14 C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
- .debug_abbrev  0x00000014      0x876 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .debug_abbrev  0x00000000       0x14 C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
+ .debug_abbrev  0x00000014      0x876 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
  .debug_abbrev  0x0000088a       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .debug_abbrev  0x0000089e       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
  .debug_abbrev  0x000008b2       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
@@ -1396,9 +1397,9 @@ OUTPUT(realbuild/calc elf32-littlearm)
 
 .debug_aranges  0x00000000      0x260
  .debug_aranges
-                0x00000000       0x20 C:\Users\njdow\AppData\Local\Temp\cc6rBDmv.o
+                0x00000000       0x20 C:\Users\njdow\AppData\Local\Temp\cciaA87p.o
  .debug_aranges
-                0x00000020       0x20 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+                0x00000020       0x20 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
  .debug_aranges
                 0x00000040       0x20 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .debug_aranges
@@ -1434,201 +1435,201 @@ OUTPUT(realbuild/calc elf32-littlearm)
  .debug_aranges
                 0x00000240       0x20 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
-.debug_loc      0x00000000    0x1bbcd
- .debug_loc     0x00000000    0x14857 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
- .debug_loc     0x00014857       0xed c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
- .debug_loc     0x00014944      0x198 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
- .debug_loc     0x00014adc      0xcf1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
- .debug_loc     0x000157cd      0xd8d c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
- .debug_loc     0x0001655a       0x5b windows32_realbuild/obj\libdecNum34s.a(decContext.o)
- .debug_loc     0x000165b5     0x4b95 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
- .debug_loc     0x0001b14a      0x2fc windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
- .debug_loc     0x0001b446      0x787 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
+.debug_loc      0x00000000    0x1bb9d
+ .debug_loc     0x00000000    0x14827 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+ .debug_loc     0x00014827       0xed c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
+ .debug_loc     0x00014914      0x198 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
+ .debug_loc     0x00014aac      0xcf1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
+ .debug_loc     0x0001579d      0xd8d c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
+ .debug_loc     0x0001652a       0x5b windows32_realbuild/obj\libdecNum34s.a(decContext.o)
+ .debug_loc     0x00016585     0x4b95 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+ .debug_loc     0x0001b11a      0x2fc windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
+ .debug_loc     0x0001b416      0x787 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
-.debug_ranges   0x00000000     0x1608
- .debug_ranges  0x00000000      0xfe8 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
- .debug_ranges  0x00000fe8       0x50 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
- .debug_ranges  0x00001038      0x120 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
- .debug_ranges  0x00001158       0xf0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
- .debug_ranges  0x00001248      0x3a0 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
- .debug_ranges  0x000015e8       0x20 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
+.debug_ranges   0x00000000     0x1548
+ .debug_ranges  0x00000000      0xf28 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+ .debug_ranges  0x00000f28       0x50 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
+ .debug_ranges  0x00000f78      0x120 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
+ .debug_ranges  0x00001098       0xf0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
+ .debug_ranges  0x00001188      0x3a0 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+ .debug_ranges  0x00001528       0x20 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
-.debug_str      0x00000000     0x6150
- .debug_str     0x00000000     0x544e C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
-                               0x58dc (size before relaxing)
- .debug_str     0x0000544e       0xd8 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
+.debug_str      0x00000000     0x6121
+ .debug_str     0x00000000     0x5435 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
+                               0x58c3 (size before relaxing)
+ .debug_str     0x00005435       0xd8 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
                                 0x188 (size before relaxing)
- .debug_str     0x00005526       0x75 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
+ .debug_str     0x0000550d       0x75 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
                                  0xe4 (size before relaxing)
- .debug_str     0x0000559b       0x3c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
+ .debug_str     0x00005582       0x3c c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
                                 0x1bb (size before relaxing)
- .debug_str     0x000055d7        0xa c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
+ .debug_str     0x000055be        0xa c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
                                 0x1bc (size before relaxing)
- .debug_str     0x000055e1       0x5c windows32_realbuild/obj\libconsts.a(const_NaN.o)
-                                0x109 (size before relaxing)
- .debug_str     0x0000563d        0xc windows32_realbuild/obj\libconsts.a(const_inf.o)
-                                0x109 (size before relaxing)
- .debug_str     0x00005649        0xd windows32_realbuild/obj\libconsts.a(const__inf.o)
-                                0x10b (size before relaxing)
- .debug_str     0x00005656        0xb windows32_realbuild/obj\libconsts.a(const__1.o)
-                                0x107 (size before relaxing)
- .debug_str     0x00005661        0xb windows32_realbuild/obj\libconsts.a(const__0.o)
-                                0x107 (size before relaxing)
- .debug_str     0x0000566c        0xa windows32_realbuild/obj\libconsts.a(const_0.o)
-                                0x105 (size before relaxing)
- .debug_str     0x00005676        0xa windows32_realbuild/obj\libconsts.a(const_1.o)
-                                0x105 (size before relaxing)
- .debug_str     0x00005680        0xa windows32_realbuild/obj\libconsts.a(const_2.o)
-                                0x105 (size before relaxing)
- .debug_str     0x0000568a        0xa windows32_realbuild/obj\libconsts.a(const_3.o)
-                                0x105 (size before relaxing)
- .debug_str     0x00005694        0xa windows32_realbuild/obj\libconsts.a(const_5.o)
-                                0x105 (size before relaxing)
- .debug_str     0x0000569e        0xb windows32_realbuild/obj\libconsts.a(const_10.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056a9        0xb windows32_realbuild/obj\libconsts.a(const_20.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056b4        0xb windows32_realbuild/obj\libconsts.a(const_21.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056bf        0xb windows32_realbuild/obj\libconsts.a(const_32.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056ca        0xb windows32_realbuild/obj\libconsts.a(const_45.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056d5        0xb windows32_realbuild/obj\libconsts.a(const_50.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056e0        0xb windows32_realbuild/obj\libconsts.a(const_60.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056eb        0xb windows32_realbuild/obj\libconsts.a(const_90.o)
-                                0x107 (size before relaxing)
- .debug_str     0x000056f6        0xc windows32_realbuild/obj\libconsts.a(const_100.o)
-                                0x109 (size before relaxing)
- .debug_str     0x00005702        0xc windows32_realbuild/obj\libconsts.a(const_180.o)
-                                0x109 (size before relaxing)
- .debug_str     0x0000570e        0xc windows32_realbuild/obj\libconsts.a(const_200.o)
-                                0x109 (size before relaxing)
- .debug_str     0x0000571a        0xc windows32_realbuild/obj\libconsts.a(const_256.o)
-                                0x109 (size before relaxing)
- .debug_str     0x00005726        0xc windows32_realbuild/obj\libconsts.a(const_360.o)
-                                0x109 (size before relaxing)
- .debug_str     0x00005732        0xc windows32_realbuild/obj\libconsts.a(const_400.o)
-                                0x109 (size before relaxing)
- .debug_str     0x0000573e        0xd windows32_realbuild/obj\libconsts.a(const_9000.o)
-                                0x10b (size before relaxing)
- .debug_str     0x0000574b        0xf windows32_realbuild/obj\libconsts.a(const_100000.o)
-                                0x10f (size before relaxing)
- .debug_str     0x0000575a        0xe windows32_realbuild/obj\libconsts.a(const_1e_32.o)
-                                0x10d (size before relaxing)
- .debug_str     0x00005768        0xe windows32_realbuild/obj\libconsts.a(const_1e_37.o)
-                                0x10d (size before relaxing)
- .debug_str     0x00005776       0x11 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005787        0xe windows32_realbuild/obj\libconsts.a(const_1e_24.o)
-                                0x10d (size before relaxing)
- .debug_str     0x00005795        0xe windows32_realbuild/obj\libconsts.a(const_1e_14.o)
-                                0x10d (size before relaxing)
- .debug_str     0x000057a3       0x16 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
-                                0x11d (size before relaxing)
- .debug_str     0x000057b9        0xf windows32_realbuild/obj\libconsts.a(const_0_0001.o)
-                                0x10f (size before relaxing)
- .debug_str     0x000057c8        0xc windows32_realbuild/obj\libconsts.a(const_0_1.o)
-                                0x109 (size before relaxing)
- .debug_str     0x000057d4        0xd windows32_realbuild/obj\libconsts.a(const_0_05.o)
-                                0x10b (size before relaxing)
- .debug_str     0x000057e1        0xc windows32_realbuild/obj\libconsts.a(const_0_4.o)
-                                0x109 (size before relaxing)
- .debug_str     0x000057ed        0xc windows32_realbuild/obj\libconsts.a(const_0_5.o)
-                                0x109 (size before relaxing)
- .debug_str     0x000057f9        0xc windows32_realbuild/obj\libconsts.a(const_0_6.o)
-                                0x109 (size before relaxing)
- .debug_str     0x00005805        0xd windows32_realbuild/obj\libconsts.a(const_0_75.o)
-                                0x10b (size before relaxing)
- .debug_str     0x00005812        0xc windows32_realbuild/obj\libconsts.a(const_0_9.o)
-                                0x109 (size before relaxing)
- .debug_str     0x0000581e        0xe windows32_realbuild/obj\libconsts.a(const_0_995.o)
-                                0x10d (size before relaxing)
- .debug_str     0x0000582c        0xe windows32_realbuild/obj\libconsts.a(const_1on60.o)
-                                0x10d (size before relaxing)
- .debug_str     0x0000583a        0xd windows32_realbuild/obj\libconsts.a(const_9on5.o)
-                                0x10b (size before relaxing)
- .debug_str     0x00005847       0x11 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005858        0xb windows32_realbuild/obj\libconsts.a(const_PI.o)
-                                0x107 (size before relaxing)
- .debug_str     0x00005863        0xc windows32_realbuild/obj\libconsts.a(const_2PI.o)
-                                0x109 (size before relaxing)
- .debug_str     0x0000586f        0xe windows32_realbuild/obj\libconsts.a(const_PIon2.o)
-                                0x10d (size before relaxing)
- .debug_str     0x0000587d       0x10 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
-                                0x111 (size before relaxing)
- .debug_str     0x0000588d       0x10 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
-                                0x111 (size before relaxing)
- .debug_str     0x0000589d        0xc windows32_realbuild/obj\libconsts.a(const_ln2.o)
-                                0x109 (size before relaxing)
- .debug_str     0x000058a9        0xd windows32_realbuild/obj\libconsts.a(const_ln10.o)
-                                0x10b (size before relaxing)
- .debug_str     0x000058b6        0xf windows32_realbuild/obj\libconsts.a(const_egamma.o)
-                                0x10f (size before relaxing)
- .debug_str     0x000058c5        0xf windows32_realbuild/obj\libconsts.a(const_2pow64.o)
-                                0x10f (size before relaxing)
- .debug_str     0x000058d4       0x10 windows32_realbuild/obj\libconsts.a(const_randfac.o)
-                                0x111 (size before relaxing)
- .debug_str     0x000058e4        0xf windows32_realbuild/obj\libconsts.a(const_gammaR.o)
-                                0x10f (size before relaxing)
- .debug_str     0x000058f3       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005904       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005915       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005926       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005937       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005948       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005959       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
-                                0x113 (size before relaxing)
- .debug_str     0x0000596a       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
-                                0x113 (size before relaxing)
- .debug_str     0x0000597b       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
-                                0x113 (size before relaxing)
- .debug_str     0x0000598c       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
-                                0x113 (size before relaxing)
- .debug_str     0x0000599d       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
-                                0x113 (size before relaxing)
- .debug_str     0x000059ae       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
-                                0x113 (size before relaxing)
- .debug_str     0x000059bf       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
-                                0x113 (size before relaxing)
- .debug_str     0x000059d0       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
-                                0x113 (size before relaxing)
- .debug_str     0x000059e1       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
-                                0x113 (size before relaxing)
- .debug_str     0x000059f2       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005a03       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005a14       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005a25       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005a36       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005a47       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005a58       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
-                                0x113 (size before relaxing)
- .debug_str     0x00005a69       0x7f windows32_realbuild/obj\libdecNum34s.a(decContext.o)
-                                0x1cb (size before relaxing)
- .debug_str     0x00005ae8      0x587 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
-                                0x7ef (size before relaxing)
- .debug_str     0x0000606f       0x66 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
-                                0x232 (size before relaxing)
- .debug_str     0x000060d5       0x7b windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
-                                0x2bb (size before relaxing)
+ .debug_str     0x000055c8       0x51 windows32_realbuild/obj\libconsts.a(const_NaN.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x00005619        0xc windows32_realbuild/obj\libconsts.a(const_inf.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x00005625        0xd windows32_realbuild/obj\libconsts.a(const__inf.o)
+                                0x100 (size before relaxing)
+ .debug_str     0x00005632        0xb windows32_realbuild/obj\libconsts.a(const__1.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x0000563d        0xb windows32_realbuild/obj\libconsts.a(const__0.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x00005648        0xa windows32_realbuild/obj\libconsts.a(const_0.o)
+                                 0xfa (size before relaxing)
+ .debug_str     0x00005652        0xa windows32_realbuild/obj\libconsts.a(const_1.o)
+                                 0xfa (size before relaxing)
+ .debug_str     0x0000565c        0xa windows32_realbuild/obj\libconsts.a(const_2.o)
+                                 0xfa (size before relaxing)
+ .debug_str     0x00005666        0xa windows32_realbuild/obj\libconsts.a(const_3.o)
+                                 0xfa (size before relaxing)
+ .debug_str     0x00005670        0xa windows32_realbuild/obj\libconsts.a(const_5.o)
+                                 0xfa (size before relaxing)
+ .debug_str     0x0000567a        0xb windows32_realbuild/obj\libconsts.a(const_10.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x00005685        0xb windows32_realbuild/obj\libconsts.a(const_20.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x00005690        0xb windows32_realbuild/obj\libconsts.a(const_21.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x0000569b        0xb windows32_realbuild/obj\libconsts.a(const_32.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x000056a6        0xb windows32_realbuild/obj\libconsts.a(const_45.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x000056b1        0xb windows32_realbuild/obj\libconsts.a(const_50.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x000056bc        0xb windows32_realbuild/obj\libconsts.a(const_60.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x000056c7        0xb windows32_realbuild/obj\libconsts.a(const_90.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x000056d2        0xc windows32_realbuild/obj\libconsts.a(const_100.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000056de        0xc windows32_realbuild/obj\libconsts.a(const_180.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000056ea        0xc windows32_realbuild/obj\libconsts.a(const_200.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000056f6        0xc windows32_realbuild/obj\libconsts.a(const_256.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x00005702        0xc windows32_realbuild/obj\libconsts.a(const_360.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x0000570e        0xc windows32_realbuild/obj\libconsts.a(const_400.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x0000571a        0xd windows32_realbuild/obj\libconsts.a(const_9000.o)
+                                0x100 (size before relaxing)
+ .debug_str     0x00005727        0xf windows32_realbuild/obj\libconsts.a(const_100000.o)
+                                0x104 (size before relaxing)
+ .debug_str     0x00005736        0xe windows32_realbuild/obj\libconsts.a(const_1e_32.o)
+                                0x102 (size before relaxing)
+ .debug_str     0x00005744        0xe windows32_realbuild/obj\libconsts.a(const_1e_37.o)
+                                0x102 (size before relaxing)
+ .debug_str     0x00005752       0x11 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005763        0xe windows32_realbuild/obj\libconsts.a(const_1e_24.o)
+                                0x102 (size before relaxing)
+ .debug_str     0x00005771        0xe windows32_realbuild/obj\libconsts.a(const_1e_14.o)
+                                0x102 (size before relaxing)
+ .debug_str     0x0000577f       0x16 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
+                                0x112 (size before relaxing)
+ .debug_str     0x00005795        0xf windows32_realbuild/obj\libconsts.a(const_0_0001.o)
+                                0x104 (size before relaxing)
+ .debug_str     0x000057a4        0xc windows32_realbuild/obj\libconsts.a(const_0_1.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000057b0        0xd windows32_realbuild/obj\libconsts.a(const_0_05.o)
+                                0x100 (size before relaxing)
+ .debug_str     0x000057bd        0xc windows32_realbuild/obj\libconsts.a(const_0_4.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000057c9        0xc windows32_realbuild/obj\libconsts.a(const_0_5.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000057d5        0xc windows32_realbuild/obj\libconsts.a(const_0_6.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000057e1        0xd windows32_realbuild/obj\libconsts.a(const_0_75.o)
+                                0x100 (size before relaxing)
+ .debug_str     0x000057ee        0xc windows32_realbuild/obj\libconsts.a(const_0_9.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x000057fa        0xe windows32_realbuild/obj\libconsts.a(const_0_995.o)
+                                0x102 (size before relaxing)
+ .debug_str     0x00005808        0xe windows32_realbuild/obj\libconsts.a(const_1on60.o)
+                                0x102 (size before relaxing)
+ .debug_str     0x00005816        0xd windows32_realbuild/obj\libconsts.a(const_9on5.o)
+                                0x100 (size before relaxing)
+ .debug_str     0x00005823       0x11 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005834        0xb windows32_realbuild/obj\libconsts.a(const_PI.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x0000583f        0xc windows32_realbuild/obj\libconsts.a(const_2PI.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x0000584b        0xe windows32_realbuild/obj\libconsts.a(const_PIon2.o)
+                                0x102 (size before relaxing)
+ .debug_str     0x00005859       0x10 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
+                                0x106 (size before relaxing)
+ .debug_str     0x00005869       0x10 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
+                                0x106 (size before relaxing)
+ .debug_str     0x00005879        0xc windows32_realbuild/obj\libconsts.a(const_ln2.o)
+                                 0xfe (size before relaxing)
+ .debug_str     0x00005885        0xd windows32_realbuild/obj\libconsts.a(const_ln10.o)
+                                0x100 (size before relaxing)
+ .debug_str     0x00005892        0xf windows32_realbuild/obj\libconsts.a(const_egamma.o)
+                                0x104 (size before relaxing)
+ .debug_str     0x000058a1        0xf windows32_realbuild/obj\libconsts.a(const_2pow64.o)
+                                0x104 (size before relaxing)
+ .debug_str     0x000058b0       0x10 windows32_realbuild/obj\libconsts.a(const_randfac.o)
+                                0x106 (size before relaxing)
+ .debug_str     0x000058c0        0xf windows32_realbuild/obj\libconsts.a(const_gammaR.o)
+                                0x104 (size before relaxing)
+ .debug_str     0x000058cf       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x000058e0       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x000058f1       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005902       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005913       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005924       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005935       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005946       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005957       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005968       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005979       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x0000598a       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x0000599b       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x000059ac       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x000059bd       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x000059ce       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x000059df       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x000059f0       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005a01       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005a12       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005a23       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005a34       0x11 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00005a45       0x74 windows32_realbuild/obj\libdecNum34s.a(decContext.o)
+                                0x1c0 (size before relaxing)
+ .debug_str     0x00005ab9      0x587 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
+                                0x7e4 (size before relaxing)
+ .debug_str     0x00006040       0x66 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
+                                0x227 (size before relaxing)
+ .debug_str     0x000060a6       0x7b windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
+                                0x2b0 (size before relaxing)
 
 .debug_frame    0x00000000     0x3b84
- .debug_frame   0x00000000     0x3398 C:\Users\njdow\AppData\Local\Temp\ccqNbh4U.o
+ .debug_frame   0x00000000     0x3398 C:\Users\njdow\AppData\Local\Temp\ccFmlCIF.o
  .debug_frame   0x00003398       0x20 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
  .debug_frame   0x000033b8       0x20 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
  .debug_frame   0x000033d8       0x30 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)

@@ -1,5 +1,5 @@
-.fixed          0x00100000    0x1f1e4
-.revision       0x0011f1e4       0x1c
+.fixed          0x00100000    0x1f1d8
+.revision       0x0011f1d8       0x28
                 0x0011f200                UserFlash = .
                 0x00000600                UserFlashSize = (. - UserFlash)
 .backupflash    0x0011f800      0x800

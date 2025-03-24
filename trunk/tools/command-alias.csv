@@ -314,8 +314,8 @@ z⇆	z[<->]	z<>
 ©Γ	[cmplx][GAMMA]	cGAMMA
 Γₚ	[GAMMA][sub-p]	GAMMAP
 Γₛ	[GAMMA][sub-q]	GAMMAQ
-γₓᵧ	[gamma][sub-x][sub-y]	gammaxy
 Γₓᵧ	[GAMMA][sub-x][sub-y]	GAMMAxy
+γₓᵧ	[gamma][sub-x][sub-y]	gammaxy
 ΔDAYS	[DELTA]DAYS	DDAYS
 Δ%	[DELTA]%	%CH
 ε	[epsilon]	epsilon
@@ -342,8 +342,8 @@ z⇆	z[<->]	z<>
 Σ+	[SIGMA]+	SIGMA+
 Σ-	[SIGMA]-	SIGMA-
 Φᵤ(x)	[PHI][sub-u](x)	Q-u
-Φ(x)	[PHI](x)	PHI(x)
 φ(x)	[phi](x)	phi(x)
+Φ(x)	[PHI](x)	PHI(x)
 Φ⁸(p)	[PHI][^-1](p)	INV-PHI
 χ²	[chi][^2]	CHI2
 χ²INV	[chi][^2]INV	INV-CHI2
@@ -422,7 +422,6 @@ z⇆	z[<->]	z<>
 # M♁	# M[terra]	# M_terra
 # Nₐ	# N[sub-A]	# Na
 # p₀	# p[sub-0]	# atm
-# qₚ	# q[sub-p]	# PlanckQ
 # rₑ	# r[sub-e]	# Re
 # Rₖ	# R[sub-k]	# Rk
 # Rₘ	# R[sub-m]	# R_luna
@@ -506,7 +505,6 @@ c#	©#	[cmplx]#
 # PIon2	# π/2	# [pi]/2
 # PlanckL	# lₚ	# l[sub-p]
 # PlanckM	# Mₚ	# M[sub-p]
-# PlanckQ	# qₚ	# q[sub-p]
 # PlanckTh	# Tₚ	# T[sub-p]
 # R_luna	# Rₘ	# R[sub-m]
 # R_sol	# R☉	# R[sol]
@@ -979,7 +977,6 @@ c||	©||	[cmplx]||
 # M[terra]	# M♁	# M_terra
 # N[sub-A]	# Nₐ	# Na
 # p[sub-0]	# p₀	# atm
-# q[sub-p]	# qₚ	# PlanckQ
 # R[sol]	# R☉	# R_sol
 # r[sub-e]	# rₑ	# Re
 # R[sub-infinity]	# R₈	# Rinf
@@ -1059,12 +1056,12 @@ c||	©||	[cmplx]||
 [cmplx][GAMMA]	©Γ	cGAMMA
 [GAMMA][sub-p]	Γₚ	GAMMAP
 [GAMMA][sub-q]	Γₛ	GAMMAQ
-[gamma][sub-x][sub-y]	γₓᵧ	gammaxy
 [GAMMA][sub-x][sub-y]	Γₓᵧ	GAMMAxy
+[gamma][sub-x][sub-y]	γₓᵧ	gammaxy
 [infinity]?	∞?	INF?
 [integral]	∫	INTG
-[PHI](x)	Φ(x)	PHI(x)
 [phi](x)	φ(x)	phi(x)
+[PHI](x)	Φ(x)	PHI(x)
 [PHI][^-1](p)	Φ⁸(p)	INV-PHI
 [PHI][sub-u](x)	Φᵤ(x)	Q-u
 [PI]	Π	PROD
