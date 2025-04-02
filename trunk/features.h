@@ -40,6 +40,20 @@
 #undef XTAL
 #endif
 
+// Definitions for a slightly improved user experience
+// Apply to all builds except when INFRARED is defined
+// to save memory
+// Feel free to override these definitions below
+
+#if !defined(REALBUILD) || (defined(REALBUILD) && !defined(XTAL))
+#define FULL_NUMBER_GROUPING_TS
+#define WARNINGS_IN_UPPER_LINE_ONLY
+#define SHOW_LARGE_EXPONENT 1
+#define LARGE_EXPONENT_ENTRY
+#define INCLUDE_SIGFIG_MODE
+#endif
+
+
 // Define this to support a STOPWATCH function like the StopWatch on the HP-41C
 // Time Module or the HP-55
 #if !defined(REALBUILD) || (defined(XTAL) /* && !defined(INFRARED) */)
@@ -173,7 +187,7 @@
 #define FULL_NUMBER_GROUPING
 
 // When viewing the full X register, don't group digits if thousands separator is turned off (only applies if FULL_NUMBER_GROUPING is enabled).
-//#define FULL_NUMBER_GROUPING_TS
+// #define FULL_NUMBER_GROUPING_TS
 
 // Switch the seven-segment display to fraction mode as soon as two decimal marks are entered
 #define PRETTY_FRACTION_ENTRY
@@ -211,10 +225,10 @@
 //          1:               large exponents always displayed
 //          2:               large exponents displayed if flag L is set
 //          3:               large exponents displayed if flag L is cleared
-//#define SHOW_LARGE_EXPONENT 1
+// #define SHOW_LARGE_EXPONENT 1
 
 // Allow entering four-digit exponents in double precision mode
-//#define LARGE_EXPONENT_ENTRY
+// #define LARGE_EXPONENT_ENTRY
 
 // Rules about negative exponents in single precision mode with flag D cleared
 // Values: -1: Use value from register 0 (for debugging only!)
@@ -317,10 +331,10 @@
 
 // Show warnings (bad digit, too long entry, too big or small number) in the
 // upper line only so the number being entered is never hidden.
-//#define WARNINGS_IN_UPPER_LINE_ONLY
+// #define WARNINGS_IN_UPPER_LINE_ONLY
 
-// Chamge ALL display mode to limited significant figures mode
-//#define INCLUDE_SIGFIG_MODE
+// Add limited significant figures display mode
+// #define INCLUDE_SIGFIG_MODE
 
 // Enable Y-register display (not just for complex results)
 #define INCLUDE_YREG_CODE

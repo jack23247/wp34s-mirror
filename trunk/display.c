@@ -1124,8 +1124,10 @@ static void set_int_x(const long long int value, char *res) {
 		}
 	}
 
+#ifdef LONG_INTMODE_ENTRY
 	/* If data entry in progress get sign from CmdLineIntSign */
 	if (CmdLineIntFlag) sign = CmdLineIntSign;
+#endif
 
 	/* At this point i is the number of digits in the output */
 	if (res) {

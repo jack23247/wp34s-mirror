@@ -1,25 +1,25 @@
 Archive member included because of file (symbol)
 
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__gnu_thumb1_case_uqi)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__gnu_thumb1_case_uqi)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__gnu_thumb1_case_uhi)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__gnu_thumb1_case_uhi)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__aeabi_uidiv)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__aeabi_uidiv)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__aeabi_idiv)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__aeabi_idiv)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_dvmd_tls.o)
                               c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_lshrdi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__aeabi_llsr)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__aeabi_llsr)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashrdi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__aeabi_lasr)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__aeabi_lasr)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_ashldi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__aeabi_llsl)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__aeabi_llsl)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__aeabi_uldivmod)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__aeabi_uldivmod)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (__aeabi_lmul)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (__aeabi_lmul)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
                               c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_aeabi_uldivmod.o) (__gnu_uldivmod_helper)
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
@@ -29,175 +29,175 @@ c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a
 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_clzsi2.o)
                               c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o) (__clzsi2)
 windows32_realbuild/obj\libconsts.a(const_NaN.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_NaN)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_NaN)
 windows32_realbuild/obj\libconsts.a(const_inf.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_inf)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_inf)
 windows32_realbuild/obj\libconsts.a(const__inf.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const__inf)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const__inf)
 windows32_realbuild/obj\libconsts.a(const__1.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const__1)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const__1)
 windows32_realbuild/obj\libconsts.a(const__0.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (::const(void))
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (::const(void))
 windows32_realbuild/obj\libconsts.a(const_0.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0)
 windows32_realbuild/obj\libconsts.a(const_1.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_1)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_1)
 windows32_realbuild/obj\libconsts.a(const_2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_2)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_2)
 windows32_realbuild/obj\libconsts.a(const_3.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_3)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_3)
 windows32_realbuild/obj\libconsts.a(const_5.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_5)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_5)
 windows32_realbuild/obj\libconsts.a(const_10.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_10)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_10)
 windows32_realbuild/obj\libconsts.a(const_20.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_20)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_20)
 windows32_realbuild/obj\libconsts.a(const_21.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_21)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_21)
 windows32_realbuild/obj\libconsts.a(const_32.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_32)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_32)
 windows32_realbuild/obj\libconsts.a(const_45.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_45)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_45)
 windows32_realbuild/obj\libconsts.a(const_50.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_50)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_50)
 windows32_realbuild/obj\libconsts.a(const_60.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_60)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_60)
 windows32_realbuild/obj\libconsts.a(const_90.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_90)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_90)
 windows32_realbuild/obj\libconsts.a(const_100.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_100)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_100)
 windows32_realbuild/obj\libconsts.a(const_180.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_180)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_180)
 windows32_realbuild/obj\libconsts.a(const_200.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_200)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_200)
 windows32_realbuild/obj\libconsts.a(const_256.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_256)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_256)
 windows32_realbuild/obj\libconsts.a(const_360.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_360)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_360)
 windows32_realbuild/obj\libconsts.a(const_400.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_400)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_400)
 windows32_realbuild/obj\libconsts.a(const_9000.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_9000)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_9000)
 windows32_realbuild/obj\libconsts.a(const_36000.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_36000)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_36000)
 windows32_realbuild/obj\libconsts.a(const_100000.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_100000)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_100000)
 windows32_realbuild/obj\libconsts.a(const_1e_32.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_1e_32)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_1e_32)
 windows32_realbuild/obj\libconsts.a(const_1e_37.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_1e_37)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_1e_37)
 windows32_realbuild/obj\libconsts.a(const_1e_10000.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_1e_10000)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_1e_10000)
 windows32_realbuild/obj\libconsts.a(const_1e_24.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_1e_24)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_1e_24)
 windows32_realbuild/obj\libconsts.a(const_1e_14.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_1e_14)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_1e_14)
 windows32_realbuild/obj\libconsts.a(const_hms_threshold.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_hms_threshold)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_hms_threshold)
 windows32_realbuild/obj\libconsts.a(const_0_0001.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_0001)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_0001)
 windows32_realbuild/obj\libconsts.a(const_0_1.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_1)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_1)
 windows32_realbuild/obj\libconsts.a(const_0_05.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_05)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_05)
 windows32_realbuild/obj\libconsts.a(const_0_4.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_4)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_4)
 windows32_realbuild/obj\libconsts.a(const_0_5.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_5)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_5)
 windows32_realbuild/obj\libconsts.a(const_0_6.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_6)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_6)
 windows32_realbuild/obj\libconsts.a(const_0_75.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_75)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_75)
 windows32_realbuild/obj\libconsts.a(const_0_9.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_9)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_9)
 windows32_realbuild/obj\libconsts.a(const_0_995.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_0_995)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_0_995)
 windows32_realbuild/obj\libconsts.a(const_1on60.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_1on60)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_1on60)
 windows32_realbuild/obj\libconsts.a(const_9on5.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_9on5)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_9on5)
 windows32_realbuild/obj\libconsts.a(const_root2on2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_root2on2)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_root2on2)
 windows32_realbuild/obj\libconsts.a(const_PI.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_PI)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_PI)
 windows32_realbuild/obj\libconsts.a(const_2PI.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_2PI)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_2PI)
 windows32_realbuild/obj\libconsts.a(const_PIon2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_PIon2)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_PIon2)
 windows32_realbuild/obj\libconsts.a(const_PIon180.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_PIon180)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_PIon180)
 windows32_realbuild/obj\libconsts.a(const_PIon200.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_PIon200)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_PIon200)
 windows32_realbuild/obj\libconsts.a(const_ln2.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_ln2)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_ln2)
 windows32_realbuild/obj\libconsts.a(const_ln10.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_ln10)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_ln10)
 windows32_realbuild/obj\libconsts.a(const_egamma.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_egamma)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_egamma)
 windows32_realbuild/obj\libconsts.a(const_2pow64.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_2pow64)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_2pow64)
 windows32_realbuild/obj\libconsts.a(const_randfac.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_randfac)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_randfac)
 windows32_realbuild/obj\libconsts.a(const_gammaR.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaR)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaR)
 windows32_realbuild/obj\libconsts.a(const_gammaC00.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC00)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC00)
 windows32_realbuild/obj\libconsts.a(const_gammaC01.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC01)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC01)
 windows32_realbuild/obj\libconsts.a(const_gammaC02.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC02)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC02)
 windows32_realbuild/obj\libconsts.a(const_gammaC03.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC03)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC03)
 windows32_realbuild/obj\libconsts.a(const_gammaC04.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC04)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC04)
 windows32_realbuild/obj\libconsts.a(const_gammaC05.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC05)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC05)
 windows32_realbuild/obj\libconsts.a(const_gammaC06.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC06)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC06)
 windows32_realbuild/obj\libconsts.a(const_gammaC07.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC07)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC07)
 windows32_realbuild/obj\libconsts.a(const_gammaC08.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC08)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC08)
 windows32_realbuild/obj\libconsts.a(const_gammaC09.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC09)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC09)
 windows32_realbuild/obj\libconsts.a(const_gammaC10.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC10)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC10)
 windows32_realbuild/obj\libconsts.a(const_gammaC11.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC11)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC11)
 windows32_realbuild/obj\libconsts.a(const_gammaC12.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC12)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC12)
 windows32_realbuild/obj\libconsts.a(const_gammaC13.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC13)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC13)
 windows32_realbuild/obj\libconsts.a(const_gammaC14.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC14)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC14)
 windows32_realbuild/obj\libconsts.a(const_gammaC15.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC15)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC15)
 windows32_realbuild/obj\libconsts.a(const_gammaC16.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC16)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC16)
 windows32_realbuild/obj\libconsts.a(const_gammaC17.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC17)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC17)
 windows32_realbuild/obj\libconsts.a(const_gammaC18.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC18)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC18)
 windows32_realbuild/obj\libconsts.a(const_gammaC19.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC19)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC19)
 windows32_realbuild/obj\libconsts.a(const_gammaC20.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC20)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC20)
 windows32_realbuild/obj\libconsts.a(const_gammaC21.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (const_gammaC21)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (const_gammaC21)
 windows32_realbuild/obj\libdecNum34s.a(decContext.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (decContextDefault)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (decContextDefault)
 windows32_realbuild/obj\libdecNum34s.a(decNumber.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (decNumberToString)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (decNumberToString)
 windows32_realbuild/obj\libdecNum34s.a(decimal128.o)
-                              C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o (decimal128FromNumber)
+                              C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o (decimal128FromNumber)
 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
                               windows32_realbuild/obj\libdecNum34s.a(decimal128.o) (decDigitsToDPD)
 
 Discarded input sections
 
- .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
- .bss           0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
- .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
+ .bss           0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
+ .data          0x00000000        0x0 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .data          0x00000000        0x0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .bss           0x00000000        0x0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .data          0x00000000        0x0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
@@ -487,15 +487,15 @@ cmdtab           0x000f0000         0x00010000         r
 
 Linker script and memory map
 
-LOAD C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
-LOAD C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+LOAD C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
+LOAD C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
 LOAD c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a
 LOAD windows32_realbuild/obj\libconsts.a
 LOAD windows32_realbuild/obj\libdecNum34s.a
 
 .cmdtab         0x000f0000     0x2072
  *(.cmdtab)
- .cmdtab        0x000f0000     0x2072 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .cmdtab        0x000f0000     0x2072 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x000f0000                command_info
                 0x000f0048                multicmds_ct
                 0x000f00b6                argcmds_ct
@@ -509,10 +509,10 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
                 0x00100000                . = ALIGN (0x4)
                 0x00100000                _sfixed = .
  *(.text*)
- .text          0x00100000       0xf0 C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
+ .text          0x00100000       0xf0 C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
                 0x00100068                resetHandler
                 0x00100068                entry
- .text          0x001000f0    0x11f98 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .text          0x001000f0    0x11f98 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x001087e0                __aeabi_unwind_cpp_pr0
                 0x001087e2                __aeabi_unwind_cpp_pr1
                 0x001087e4                __aeabi_unwind_cpp_pr2
@@ -522,8 +522,8 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
                 0x0011206c                memset
                 0x0011206c                xset
  .text.unlikely
-                0x00112088      0x564 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
- .text.startup  0x001125ec     0x19a0 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+                0x00112088      0x564 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
+ .text.startup  0x001125ec     0x19a0 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x001125ec                main
  .text          0x00113f8c       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
                 0x00113f8c                __gnu_thumb1_case_uqi
@@ -601,9 +601,9 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
                 0x001182d0                decimal64ToString
  .text.stub     0x001182f0       0x54 linker stubs
  *(.rodata*)
- .rodata        0x00118350     0x348c C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .rodata        0x00118350     0x348c C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .rodata.str1.1
-                0x0011b7dc      0x245 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+                0x0011b7dc      0x245 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                                 0x253 (size before relaxing)
  *fill*         0x0011ba21        0x3 00
  .rodata        0x0011ba24        0xc windows32_realbuild/obj\libconsts.a(const_NaN.o)
@@ -773,7 +773,7 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
                 0x0011c2a0                COMBMSD
                 0x0011c320                COMBEXP
  *(.xrom)
- .xrom          0x0011c3a0     0x193e C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .xrom          0x0011c3a0     0x193e C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x0011dce0                . = ALIGN (0x4)
  *fill*         0x0011dcde        0x2 00
                 0x0011dce0                _efixed = .
@@ -792,7 +792,7 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
 
 .revision       0x0011dce0       0x20
  *(.revision)
- .revision      0x0011dce0        0x4 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .revision      0x0011dce0        0x4 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x0011dce0                SvnRevision
                 0x0011dd00                . = ALIGN (0x100)
  *fill*         0x0011dce4       0x1c 00
@@ -801,25 +801,25 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
 .backupflash    0x0011f800      0x800
                 0x00001b00                UserFlashSize = (. - UserFlash)
  *(.backup_flash)
- .backupflash   0x0011f800      0x800 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .backupflash   0x0011f800      0x800 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
 
 .bss            0x00200000      0x1a0
                 0x00200000                . = ALIGN (0x4)
                 0x00200000                _szero = .
  *(.bss)
- .bss           0x00200000      0x1a0 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .bss           0x00200000      0x1a0 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
 
 .slcdcmem       0x002001a0       0x30
                 0x002001a0                . = ALIGN (0x4)
  *(.slcdcmem)
- .slcdcmem      0x002001a0       0x30 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .slcdcmem      0x002001a0       0x30 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x002001d0                . = ALIGN (0x4)
                 0x002001d0                _ezero = .
 
 .volatileram    0x002001d0      0x210
                 0x002001d0                . = ALIGN (0x4)
  *(.volatileram)
- .volatileram   0x002001d0      0x210 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .volatileram   0x002001d0      0x210 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x002003e0                . = ALIGN (0x4)
 
 .persistentram  0x00300000      0x800
@@ -827,7 +827,7 @@ LOAD windows32_realbuild/obj\libdecNum34s.a
                 0x00300000                _spersistentram = .
  *(.persistentram)
  .persistentram
-                0x00300000      0x800 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+                0x00300000      0x800 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                 0x00300800                . = ALIGN (0x4)
                 0x00300800                _epersistentram = .
                 0x00201000                _sstack = 0x201000
@@ -841,9 +841,9 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
 .ARM.attributes
                 0x00000000       0x2e
  .ARM.attributes
-                0x00000000       0x22 C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
+                0x00000000       0x22 C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
  .ARM.attributes
-                0x00000022       0x32 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+                0x00000022       0x32 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .ARM.attributes
                 0x00000054       0x18 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .ARM.attributes
@@ -1038,7 +1038,7 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
                 0x000011e6       0x32 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .comment        0x00000000       0x11
- .comment       0x00000000       0x11 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .comment       0x00000000       0x11 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                                  0x12 (size before relaxing)
  .comment       0x00000000       0x12 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
  .comment       0x00000000       0x12 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
@@ -1128,8 +1128,8 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
  .comment       0x00000000       0x12 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .debug_line     0x00000000     0x96e9
- .debug_line    0x00000000       0x7e C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
- .debug_line    0x0000007e     0x6187 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .debug_line    0x00000000       0x7e C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
+ .debug_line    0x0000007e     0x6187 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .debug_line    0x00006205       0x75 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .debug_line    0x0000627a       0x76 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
  .debug_line    0x000062f0       0x9a c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
@@ -1228,8 +1228,8 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
  .debug_line    0x000094d1      0x218 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .debug_info     0x00000000    0x2874c
- .debug_info    0x00000000       0x5e C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
- .debug_info    0x0000005e    0x1f160 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .debug_info    0x00000000       0x5e C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
+ .debug_info    0x0000005e    0x1f160 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .debug_info    0x0001f1be       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .debug_info    0x0001f25f       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
  .debug_info    0x0001f300       0xa1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
@@ -1328,8 +1328,8 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
  .debug_info    0x0002805e      0x6ee windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .debug_abbrev   0x00000000     0x3f96
- .debug_abbrev  0x00000000       0x14 C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
- .debug_abbrev  0x00000014      0x914 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .debug_abbrev  0x00000000       0x14 C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
+ .debug_abbrev  0x00000014      0x914 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .debug_abbrev  0x00000928       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .debug_abbrev  0x0000093c       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uhi.o)
  .debug_abbrev  0x00000950       0x14 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
@@ -1429,9 +1429,9 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
 
 .debug_aranges  0x00000000      0x280
  .debug_aranges
-                0x00000000       0x20 C:\Users\njdow\AppData\Local\Temp\cckDajjH.o
+                0x00000000       0x20 C:\Users\njdow\AppData\Local\Temp\ccqLN2jd.o
  .debug_aranges
-                0x00000020       0x20 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+                0x00000020       0x20 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .debug_aranges
                 0x00000040       0x20 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_thumb1_case_uqi.o)
  .debug_aranges
@@ -1470,7 +1470,7 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
                 0x00000260       0x20 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .debug_loc      0x00000000    0x25359
- .debug_loc     0x00000000    0x1dfe3 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .debug_loc     0x00000000    0x1dfe3 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .debug_loc     0x0001dfe3       0xed c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
  .debug_loc     0x0001e0d0      0x198 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(bpabi.o)
  .debug_loc     0x0001e268      0xcf1 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
@@ -1481,7 +1481,7 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
  .debug_loc     0x00024bd2      0x787 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .debug_ranges   0x00000000     0x1db8
- .debug_ranges  0x00000000     0x1798 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .debug_ranges  0x00000000     0x1798 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .debug_ranges  0x00001798       0x50 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
  .debug_ranges  0x000017e8      0x120 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divdi3.o)
  .debug_ranges  0x00001908       0xf0 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivdi3.o)
@@ -1489,7 +1489,7 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
  .debug_ranges  0x00001d98       0x20 windows32_realbuild/obj\libdecNum34s.a(decimal64.o)
 
 .debug_str      0x00000000     0x78af
- .debug_str     0x00000000     0x6bdd C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .debug_str     0x00000000     0x6bdd C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
                                0x7231 (size before relaxing)
  .debug_str     0x00006bdd       0xd3 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)
                                 0x188 (size before relaxing)
@@ -1665,7 +1665,7 @@ OUTPUT(realbuild/calc_xtal elf32-littlearm)
                                 0x2a7 (size before relaxing)
 
 .debug_frame    0x00000000     0x51c0
- .debug_frame   0x00000000     0x49d4 C:\Users\njdow\AppData\Local\Temp\ccvMW3A8.o
+ .debug_frame   0x00000000     0x49d4 C:\Users\njdow\AppData\Local\Temp\ccwfWCm3.o
  .debug_frame   0x000049d4       0x20 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_udivsi3.o)
  .debug_frame   0x000049f4       0x20 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_divsi3.o)
  .debug_frame   0x00004a14       0x30 c:/program files (x86)/yagarto/bin/../lib/gcc/arm-none-eabi/4.6.0/thumb\libgcc.a(_muldi3.o)

@@ -1887,761 +1887,763 @@ maxlibsteps=9999
 0x6b00	arg	[integral]	max=104,indirect
 0x6b00	alias-a	INTG	max=104,indirect
 0x6c00	arg	ALL	max=12,indirect
-0x6d00	arg	FIX	max=12,indirect
-0x6e00	arg	SCI	max=12,indirect
-0x6f00	arg	ENG	max=12,indirect
-0x7000	arg	DISP	max=12,indirect
-0x7100	arg	SF	max=128,indirect,stack
-0x7200	arg	CF	max=128,indirect,stack
-0x7300	arg	FF	max=128,indirect,stack
-0x7400	arg	FS?	max=128,indirect,stack
-0x7500	arg	FC?	max=128,indirect,stack
-0x7600	arg	FS?C	max=128,indirect,stack
-0x7700	arg	FS?S	max=128,indirect,stack
-0x7800	arg	FS?F	max=128,indirect,stack
-0x7900	arg	FC?C	max=128,indirect,stack
-0x7a00	arg	FC?S	max=128,indirect,stack
-0x7b00	arg	FC?F	max=128,indirect,stack
-0x7c00	arg	WSIZE	max=65,indirect
-0x7d00	arg	RL	max=64,indirect
-0x7e00	arg	RR	max=64,indirect
-0x7f00	arg	RLC	max=65,indirect
-0x8000	arg	RRC	max=65,indirect
-0x8100	arg	SL	max=65,indirect
-0x8200	arg	SR	max=65,indirect
-0x8300	arg	ASR	max=65,indirect
-0x8400	arg	SB	max=64,indirect
-0x8500	arg	CB	max=64,indirect
-0x8600	arg	FB	max=64,indirect
-0x8700	arg	BS?	max=64,indirect
-0x8800	arg	BC?	max=64,indirect
-0x8900	arg	MASKL	max=65,indirect
-0x8a00	arg	MASKR	max=65,indirect
-0x8b00	arg	BASE	max=17,indirect
-0x8c00	cmd	kg[->]lb
-0x8c00	alias-c	kg>lb
-0x8c01	cmd	lb[->]kg
-0x8c01	alias-c	lb>kg
-0x8c02	cmd	kg[->]stone
-0x8c02	alias-c	kg>stone
-0x8c03	cmd	stone[->]kg
-0x8c03	alias-c	stone>kg
-0x8c04	cmd	kg[->]cwt
-0x8c04	alias-c	kg>cwt
-0x8c05	cmd	cwt[->]kg
-0x8c05	alias-c	cwt>kg
-0x8c06	cmd	kg[->]s.cwt
-0x8c06	alias-c	kg>s.cwt
-0x8c07	cmd	s.cwt[->]kg
-0x8c07	alias-c	s.cwt>kg
-0x8c08	cmd	g[->]oz
-0x8c08	alias-c	g>oz
-0x8c09	cmd	oz[->]g
-0x8c09	alias-c	oz>g
-0x8c0a	cmd	g[->]tr.oz
-0x8c0a	alias-c	g>tr.oz
-0x8c0b	cmd	tr.oz[->]g
-0x8c0b	alias-c	tr.oz>g
-0x8c0c	cmd	l[->]galUK
-0x8c0c	alias-c	l>galUK
-0x8c0d	cmd	galUK[->]l
-0x8c0d	alias-c	galUK>l
-0x8c0e	cmd	l[->]galUS
-0x8c0e	alias-c	l>galUS
-0x8c0f	cmd	galUS[->]l
-0x8c0f	alias-c	galUS>l
-0x8c10	cmd	l[->]cft
-0x8c10	alias-c	l>cft
-0x8c11	cmd	cft[->]l
-0x8c11	alias-c	cft>l
-0x8c12	cmd	ml[->]flozUK
-0x8c12	alias-c	ml>flozUK
-0x8c13	cmd	flozUK[->]ml
-0x8c13	alias-c	flozUK>ml
-0x8c14	cmd	ml[->]flozUS
-0x8c14	alias-c	ml>flozUS
-0x8c15	cmd	flozUS[->]ml
-0x8c15	alias-c	flozUS>ml
-0x8c16	cmd	cm[->]inches
-0x8c16	alias-c	cm>inches
-0x8c17	cmd	inches[->]cm
-0x8c17	alias-c	inches>cm
-0x8c18	cmd	m[->]fathom
-0x8c18	alias-c	m>fathom
-0x8c19	cmd	fathom[->]m
-0x8c19	alias-c	fathom>m
-0x8c1a	cmd	m[->]feet
-0x8c1a	alias-c	m>feet
-0x8c1b	cmd	feet[->]m
-0x8c1b	alias-c	feet>m
-0x8c1c	cmd	m[->]feetUS
-0x8c1c	alias-c	m>feetUS
-0x8c1d	cmd	feetUS[->]m
-0x8c1d	alias-c	feetUS>m
-0x8c1e	cmd	m[->]yards
-0x8c1e	alias-c	m>yards
-0x8c1f	cmd	yards[->]m
-0x8c1f	alias-c	yards>m
-0x8c20	cmd	km[->]miles
-0x8c20	alias-c	km>miles
-0x8c21	cmd	miles[->]km
-0x8c21	alias-c	miles>km
-0x8c22	cmd	km[->]l.y.
-0x8c22	alias-c	km>l.y.
-0x8c23	cmd	l.y.[->]km
-0x8c23	alias-c	l.y.>km
-0x8c24	cmd	km[->]pc
-0x8c24	alias-c	km>pc
-0x8c25	cmd	pc[->]km
-0x8c25	alias-c	pc>km
-0x8c26	cmd	km[->]AU
-0x8c26	alias-c	km>AU
-0x8c27	cmd	AU[->]km
-0x8c27	alias-c	AU>km
-0x8c28	cmd	km[->]nmi
-0x8c28	alias-c	km>nmi
-0x8c29	cmd	nmi[->]km
-0x8c29	alias-c	nmi>km
-0x8c2a	cmd	ha[->]acres
-0x8c2a	alias-c	ha>acres
-0x8c2b	cmd	acres[->]ha
-0x8c2b	alias-c	acres>ha
-0x8c2c	cmd	ha[->]acreUS
-0x8c2c	alias-c	ha>acreUS
-0x8c2d	cmd	acreUS[->]ha
-0x8c2d	alias-c	acreUS>ha
-0x8c2e	cmd	N[->]lbf
-0x8c2e	alias-c	N>lbf
-0x8c2f	cmd	lbf[->]N
-0x8c2f	alias-c	lbf>N
-0x8c30	cmd	J[->]Btu
-0x8c30	alias-c	J>Btu
-0x8c31	cmd	Btu[->]J
-0x8c31	alias-c	Btu>J
-0x8c32	cmd	J[->]cal
-0x8c32	alias-c	J>cal
-0x8c33	cmd	cal[->]J
-0x8c33	alias-c	cal>J
-0x8c34	cmd	J[->]kWh
-0x8c34	alias-c	J>kWh
-0x8c35	cmd	kWh[->]J
-0x8c35	alias-c	kWh>J
-0x8c36	cmd	Pa[->]atm
-0x8c36	alias-c	Pa>atm
-0x8c37	cmd	atm[->]Pa
-0x8c37	alias-c	atm>Pa
-0x8c38	cmd	Pa[->]bar
-0x8c38	alias-c	Pa>bar
-0x8c39	cmd	bar[->]Pa
-0x8c39	alias-c	bar>Pa
-0x8c3a	cmd	Pa[->]mmHg
-0x8c3a	alias-c	Pa>mmHg
-0x8c3b	cmd	mmHg[->]Pa
-0x8c3b	alias-c	mmHg>Pa
-0x8c3c	cmd	Pa[->]psi
-0x8c3c	alias-c	Pa>psi
-0x8c3d	cmd	psi[->]Pa
-0x8c3d	alias-c	psi>Pa
-0x8c3e	cmd	Pa[->]inHg
-0x8c3e	alias-c	Pa>inHg
-0x8c3f	cmd	inHg[->]Pa
-0x8c3f	alias-c	inHg>Pa
-0x8c40	cmd	Pa[->]torr
-0x8c40	alias-c	Pa>torr
-0x8c41	cmd	torr[->]Pa
-0x8c41	alias-c	torr>Pa
-0x8c42	cmd	W[->]hp(I)
-0x8c42	alias-c	W>hp(I)
-0x8c43	cmd	hp(I)[->]W
-0x8c43	alias-c	hp(I)>W
-0x8c44	cmd	W[->]hp(M)
-0x8c44	alias-c	W>hp(M)
-0x8c45	cmd	hp(M)[->]W
-0x8c45	alias-c	hp(M)>W
-0x8c46	cmd	W[->]hp(E)
-0x8c46	alias-c	W>hp(E)
-0x8c47	cmd	hp(E)[->]W
-0x8c47	alias-c	hp(E)>W
-0x8c48	cmd	t[->]tons
-0x8c48	alias-c	t>tons
-0x8c49	cmd	tons[->]t
-0x8c49	alias-c	tons>t
-0x8c4a	cmd	t[->]s.tons
-0x8c4a	alias-c	t>s.tons
-0x8c4b	cmd	s.tons[->]t
-0x8c4b	alias-c	s.tons>t
-0x8d00	arg	PSE	max=100,indirect
-0x8e00	arg	KEY?	max=128,indirect,stack
-0x8f00	arg	[alpha]XEQ	max=128,indirect,stack
-0x8f00	alias-a	aXEQ	max=128,indirect,stack
-0x9000	arg	[alpha]GTO	max=128,indirect,stack
-0x9000	alias-a	aGTO	max=128,indirect,stack
-0x9100	arg	SDL	max=128,indirect
-0x9200	arg	SDR	max=128,indirect
-0x9300	arg	VW[alpha]+	max=128,indirect,stack
-0x9300	alias-a	VWa+	max=128,indirect,stack
-0x9400	arg	RM	max=7,indirect
-0x9500	arg	RSD	max=35,indirect
-0x9600	arg	RDP	max=100,indirect
-0x9700	arg	STOM	max=128,indirect,stack
-0x9800	arg	RCLM	max=128,indirect,stack
-0x9900	arg	PUTK	max=128,indirect,stack
-0x9a00	arg	KTP?	max=128,indirect,stack
-0x9b00	arg	MSG	max=26,indirect
-0x9c00	arg	LocR	max=128,indirect
-0x9d00	arg	REGS	max=101,indirect
-0x9e00	arg	iRCL	max=128,indirect,stack
-0x9f00	arg	sRCL	max=128,indirect,stack
-0xa000	arg	dRCL	max=128,indirect,stack
-0xa100	arg	xMSET	max=64,indirect,xrom
-0xa200	arg	xMCLR	max=64,indirect,xrom
-0xa300	arg	xIN	max=256,xrom
-0xa400	arg	xOUT	max=256,xrom
-0xa500	arg	CNVG?	max=32
-0xa600	cmd	[<->] XXXX
-0xa600	alias-c	<> XXXX
-0xa601	cmd	[<->] YXXX
-0xa601	alias-c	<> YXXX
-0xa602	cmd	[<->] ZXXX
-0xa602	alias-c	<> ZXXX
-0xa603	cmd	[<->] TXXX
-0xa603	alias-c	<> TXXX
-0xa604	cmd	[<->] XYXX
-0xa604	alias-c	<> XYXX
-0xa605	cmd	[<->] YYXX
-0xa605	alias-c	<> YYXX
-0xa606	cmd	[<->] ZYXX
-0xa606	alias-c	<> ZYXX
-0xa607	cmd	[<->] TYXX
-0xa607	alias-c	<> TYXX
-0xa608	cmd	[<->] XZXX
-0xa608	alias-c	<> XZXX
-0xa609	cmd	[<->] YZXX
-0xa609	alias-c	<> YZXX
-0xa60a	cmd	[<->] ZZXX
-0xa60a	alias-c	<> ZZXX
-0xa60b	cmd	[<->] TZXX
-0xa60b	alias-c	<> TZXX
-0xa60c	cmd	[<->] XTXX
-0xa60c	alias-c	<> XTXX
-0xa60d	cmd	[<->] YTXX
-0xa60d	alias-c	<> YTXX
-0xa60e	cmd	[<->] ZTXX
-0xa60e	alias-c	<> ZTXX
-0xa60f	cmd	[<->] TTXX
-0xa60f	alias-c	<> TTXX
-0xa610	cmd	[<->] XXYX
-0xa610	alias-c	<> XXYX
-0xa611	cmd	[<->] YXYX
-0xa611	alias-c	<> YXYX
-0xa612	cmd	[<->] ZXYX
-0xa612	alias-c	<> ZXYX
-0xa613	cmd	[<->] TXYX
-0xa613	alias-c	<> TXYX
-0xa614	cmd	[<->] XYYX
-0xa614	alias-c	<> XYYX
-0xa615	cmd	[<->] YYYX
-0xa615	alias-c	<> YYYX
-0xa616	cmd	[<->] ZYYX
-0xa616	alias-c	<> ZYYX
-0xa617	cmd	[<->] TYYX
-0xa617	alias-c	<> TYYX
-0xa618	cmd	[<->] XZYX
-0xa618	alias-c	<> XZYX
-0xa619	cmd	[<->] YZYX
-0xa619	alias-c	<> YZYX
-0xa61a	cmd	[<->] ZZYX
-0xa61a	alias-c	<> ZZYX
-0xa61b	cmd	[<->] TZYX
-0xa61b	alias-c	<> TZYX
-0xa61c	cmd	[<->] XTYX
-0xa61c	alias-c	<> XTYX
-0xa61d	cmd	[<->] YTYX
-0xa61d	alias-c	<> YTYX
-0xa61e	cmd	[<->] ZTYX
-0xa61e	alias-c	<> ZTYX
-0xa61f	cmd	[<->] TTYX
-0xa61f	alias-c	<> TTYX
-0xa620	cmd	[<->] XXZX
-0xa620	alias-c	<> XXZX
-0xa621	cmd	[<->] YXZX
-0xa621	alias-c	<> YXZX
-0xa622	cmd	[<->] ZXZX
-0xa622	alias-c	<> ZXZX
-0xa623	cmd	[<->] TXZX
-0xa623	alias-c	<> TXZX
-0xa624	cmd	[<->] XYZX
-0xa624	alias-c	<> XYZX
-0xa625	cmd	[<->] YYZX
-0xa625	alias-c	<> YYZX
-0xa626	cmd	[<->] ZYZX
-0xa626	alias-c	<> ZYZX
-0xa627	cmd	[<->] TYZX
-0xa627	alias-c	<> TYZX
-0xa628	cmd	[<->] XZZX
-0xa628	alias-c	<> XZZX
-0xa629	cmd	[<->] YZZX
-0xa629	alias-c	<> YZZX
-0xa62a	cmd	[<->] ZZZX
-0xa62a	alias-c	<> ZZZX
-0xa62b	cmd	[<->] TZZX
-0xa62b	alias-c	<> TZZX
-0xa62c	cmd	[<->] XTZX
-0xa62c	alias-c	<> XTZX
-0xa62d	cmd	[<->] YTZX
-0xa62d	alias-c	<> YTZX
-0xa62e	cmd	[<->] ZTZX
-0xa62e	alias-c	<> ZTZX
-0xa62f	cmd	[<->] TTZX
-0xa62f	alias-c	<> TTZX
-0xa630	cmd	[<->] XXTX
-0xa630	alias-c	<> XXTX
-0xa631	cmd	[<->] YXTX
-0xa631	alias-c	<> YXTX
-0xa632	cmd	[<->] ZXTX
-0xa632	alias-c	<> ZXTX
-0xa633	cmd	[<->] TXTX
-0xa633	alias-c	<> TXTX
-0xa634	cmd	[<->] XYTX
-0xa634	alias-c	<> XYTX
-0xa635	cmd	[<->] YYTX
-0xa635	alias-c	<> YYTX
-0xa636	cmd	[<->] ZYTX
-0xa636	alias-c	<> ZYTX
-0xa637	cmd	[<->] TYTX
-0xa637	alias-c	<> TYTX
-0xa638	cmd	[<->] XZTX
-0xa638	alias-c	<> XZTX
-0xa639	cmd	[<->] YZTX
-0xa639	alias-c	<> YZTX
-0xa63a	cmd	[<->] ZZTX
-0xa63a	alias-c	<> ZZTX
-0xa63b	cmd	[<->] TZTX
-0xa63b	alias-c	<> TZTX
-0xa63c	cmd	[<->] XTTX
-0xa63c	alias-c	<> XTTX
-0xa63d	cmd	[<->] YTTX
-0xa63d	alias-c	<> YTTX
-0xa63e	cmd	[<->] ZTTX
-0xa63e	alias-c	<> ZTTX
-0xa63f	cmd	[<->] TTTX
-0xa63f	alias-c	<> TTTX
-0xa640	cmd	[<->] XXXY
-0xa640	alias-c	<> XXXY
-0xa641	cmd	[<->] YXXY
-0xa641	alias-c	<> YXXY
-0xa642	cmd	[<->] ZXXY
-0xa642	alias-c	<> ZXXY
-0xa643	cmd	[<->] TXXY
-0xa643	alias-c	<> TXXY
-0xa644	cmd	[<->] XYXY
-0xa644	alias-c	<> XYXY
-0xa645	cmd	[<->] YYXY
-0xa645	alias-c	<> YYXY
-0xa646	cmd	[<->] ZYXY
-0xa646	alias-c	<> ZYXY
-0xa647	cmd	[<->] TYXY
-0xa647	alias-c	<> TYXY
-0xa648	cmd	[<->] XZXY
-0xa648	alias-c	<> XZXY
-0xa649	cmd	[<->] YZXY
-0xa649	alias-c	<> YZXY
-0xa64a	cmd	[<->] ZZXY
-0xa64a	alias-c	<> ZZXY
-0xa64b	cmd	[<->] TZXY
-0xa64b	alias-c	<> TZXY
-0xa64c	cmd	[<->] XTXY
-0xa64c	alias-c	<> XTXY
-0xa64d	cmd	[<->] YTXY
-0xa64d	alias-c	<> YTXY
-0xa64e	cmd	[<->] ZTXY
-0xa64e	alias-c	<> ZTXY
-0xa64f	cmd	[<->] TTXY
-0xa64f	alias-c	<> TTXY
-0xa650	cmd	[<->] XXYY
-0xa650	alias-c	<> XXYY
-0xa651	cmd	[<->] YXYY
-0xa651	alias-c	<> YXYY
-0xa652	cmd	[<->] ZXYY
-0xa652	alias-c	<> ZXYY
-0xa653	cmd	[<->] TXYY
-0xa653	alias-c	<> TXYY
-0xa654	cmd	[<->] XYYY
-0xa654	alias-c	<> XYYY
-0xa655	cmd	[<->] YYYY
-0xa655	alias-c	<> YYYY
-0xa656	cmd	[<->] ZYYY
-0xa656	alias-c	<> ZYYY
-0xa657	cmd	[<->] TYYY
-0xa657	alias-c	<> TYYY
-0xa658	cmd	[<->] XZYY
-0xa658	alias-c	<> XZYY
-0xa659	cmd	[<->] YZYY
-0xa659	alias-c	<> YZYY
-0xa65a	cmd	[<->] ZZYY
-0xa65a	alias-c	<> ZZYY
-0xa65b	cmd	[<->] TZYY
-0xa65b	alias-c	<> TZYY
-0xa65c	cmd	[<->] XTYY
-0xa65c	alias-c	<> XTYY
-0xa65d	cmd	[<->] YTYY
-0xa65d	alias-c	<> YTYY
-0xa65e	cmd	[<->] ZTYY
-0xa65e	alias-c	<> ZTYY
-0xa65f	cmd	[<->] TTYY
-0xa65f	alias-c	<> TTYY
-0xa660	cmd	[<->] XXZY
-0xa660	alias-c	<> XXZY
-0xa661	cmd	[<->] YXZY
-0xa661	alias-c	<> YXZY
-0xa662	cmd	[<->] ZXZY
-0xa662	alias-c	<> ZXZY
-0xa663	cmd	[<->] TXZY
-0xa663	alias-c	<> TXZY
-0xa664	cmd	[<->] XYZY
-0xa664	alias-c	<> XYZY
-0xa665	cmd	[<->] YYZY
-0xa665	alias-c	<> YYZY
-0xa666	cmd	[<->] ZYZY
-0xa666	alias-c	<> ZYZY
-0xa667	cmd	[<->] TYZY
-0xa667	alias-c	<> TYZY
-0xa668	cmd	[<->] XZZY
-0xa668	alias-c	<> XZZY
-0xa669	cmd	[<->] YZZY
-0xa669	alias-c	<> YZZY
-0xa66a	cmd	[<->] ZZZY
-0xa66a	alias-c	<> ZZZY
-0xa66b	cmd	[<->] TZZY
-0xa66b	alias-c	<> TZZY
-0xa66c	cmd	[<->] XTZY
-0xa66c	alias-c	<> XTZY
-0xa66d	cmd	[<->] YTZY
-0xa66d	alias-c	<> YTZY
-0xa66e	cmd	[<->] ZTZY
-0xa66e	alias-c	<> ZTZY
-0xa66f	cmd	[<->] TTZY
-0xa66f	alias-c	<> TTZY
-0xa670	cmd	[<->] XXTY
-0xa670	alias-c	<> XXTY
-0xa671	cmd	[<->] YXTY
-0xa671	alias-c	<> YXTY
-0xa672	cmd	[<->] ZXTY
-0xa672	alias-c	<> ZXTY
-0xa673	cmd	[<->] TXTY
-0xa673	alias-c	<> TXTY
-0xa674	cmd	[<->] XYTY
-0xa674	alias-c	<> XYTY
-0xa675	cmd	[<->] YYTY
-0xa675	alias-c	<> YYTY
-0xa676	cmd	[<->] ZYTY
-0xa676	alias-c	<> ZYTY
-0xa677	cmd	[<->] TYTY
-0xa677	alias-c	<> TYTY
-0xa678	cmd	[<->] XZTY
-0xa678	alias-c	<> XZTY
-0xa679	cmd	[<->] YZTY
-0xa679	alias-c	<> YZTY
-0xa67a	cmd	[<->] ZZTY
-0xa67a	alias-c	<> ZZTY
-0xa67b	cmd	[<->] TZTY
-0xa67b	alias-c	<> TZTY
-0xa67c	cmd	[<->] XTTY
-0xa67c	alias-c	<> XTTY
-0xa67d	cmd	[<->] YTTY
-0xa67d	alias-c	<> YTTY
-0xa67e	cmd	[<->] ZTTY
-0xa67e	alias-c	<> ZTTY
-0xa67f	cmd	[<->] TTTY
-0xa67f	alias-c	<> TTTY
-0xa680	cmd	[<->] XXXZ
-0xa680	alias-c	<> XXXZ
-0xa681	cmd	[<->] YXXZ
-0xa681	alias-c	<> YXXZ
-0xa682	cmd	[<->] ZXXZ
-0xa682	alias-c	<> ZXXZ
-0xa683	cmd	[<->] TXXZ
-0xa683	alias-c	<> TXXZ
-0xa684	cmd	[<->] XYXZ
-0xa684	alias-c	<> XYXZ
-0xa685	cmd	[<->] YYXZ
-0xa685	alias-c	<> YYXZ
-0xa686	cmd	[<->] ZYXZ
-0xa686	alias-c	<> ZYXZ
-0xa687	cmd	[<->] TYXZ
-0xa687	alias-c	<> TYXZ
-0xa688	cmd	[<->] XZXZ
-0xa688	alias-c	<> XZXZ
-0xa689	cmd	[<->] YZXZ
-0xa689	alias-c	<> YZXZ
-0xa68a	cmd	[<->] ZZXZ
-0xa68a	alias-c	<> ZZXZ
-0xa68b	cmd	[<->] TZXZ
-0xa68b	alias-c	<> TZXZ
-0xa68c	cmd	[<->] XTXZ
-0xa68c	alias-c	<> XTXZ
-0xa68d	cmd	[<->] YTXZ
-0xa68d	alias-c	<> YTXZ
-0xa68e	cmd	[<->] ZTXZ
-0xa68e	alias-c	<> ZTXZ
-0xa68f	cmd	[<->] TTXZ
-0xa68f	alias-c	<> TTXZ
-0xa690	cmd	[<->] XXYZ
-0xa690	alias-c	<> XXYZ
-0xa691	cmd	[<->] YXYZ
-0xa691	alias-c	<> YXYZ
-0xa692	cmd	[<->] ZXYZ
-0xa692	alias-c	<> ZXYZ
-0xa693	cmd	[<->] TXYZ
-0xa693	alias-c	<> TXYZ
-0xa694	cmd	[<->] XYYZ
-0xa694	alias-c	<> XYYZ
-0xa695	cmd	[<->] YYYZ
-0xa695	alias-c	<> YYYZ
-0xa696	cmd	[<->] ZYYZ
-0xa696	alias-c	<> ZYYZ
-0xa697	cmd	[<->] TYYZ
-0xa697	alias-c	<> TYYZ
-0xa698	cmd	[<->] XZYZ
-0xa698	alias-c	<> XZYZ
-0xa699	cmd	[<->] YZYZ
-0xa699	alias-c	<> YZYZ
-0xa69a	cmd	[<->] ZZYZ
-0xa69a	alias-c	<> ZZYZ
-0xa69b	cmd	[<->] TZYZ
-0xa69b	alias-c	<> TZYZ
-0xa69c	cmd	[<->] XTYZ
-0xa69c	alias-c	<> XTYZ
-0xa69d	cmd	[<->] YTYZ
-0xa69d	alias-c	<> YTYZ
-0xa69e	cmd	[<->] ZTYZ
-0xa69e	alias-c	<> ZTYZ
-0xa69f	cmd	[<->] TTYZ
-0xa69f	alias-c	<> TTYZ
-0xa6a0	cmd	[<->] XXZZ
-0xa6a0	alias-c	<> XXZZ
-0xa6a1	cmd	[<->] YXZZ
-0xa6a1	alias-c	<> YXZZ
-0xa6a2	cmd	[<->] ZXZZ
-0xa6a2	alias-c	<> ZXZZ
-0xa6a3	cmd	[<->] TXZZ
-0xa6a3	alias-c	<> TXZZ
-0xa6a4	cmd	[<->] XYZZ
-0xa6a4	alias-c	<> XYZZ
-0xa6a5	cmd	[<->] YYZZ
-0xa6a5	alias-c	<> YYZZ
-0xa6a6	cmd	[<->] ZYZZ
-0xa6a6	alias-c	<> ZYZZ
-0xa6a7	cmd	[<->] TYZZ
-0xa6a7	alias-c	<> TYZZ
-0xa6a8	cmd	[<->] XZZZ
-0xa6a8	alias-c	<> XZZZ
-0xa6a9	cmd	[<->] YZZZ
-0xa6a9	alias-c	<> YZZZ
-0xa6aa	cmd	[<->] ZZZZ
-0xa6aa	alias-c	<> ZZZZ
-0xa6ab	cmd	[<->] TZZZ
-0xa6ab	alias-c	<> TZZZ
-0xa6ac	cmd	[<->] XTZZ
-0xa6ac	alias-c	<> XTZZ
-0xa6ad	cmd	[<->] YTZZ
-0xa6ad	alias-c	<> YTZZ
-0xa6ae	cmd	[<->] ZTZZ
-0xa6ae	alias-c	<> ZTZZ
-0xa6af	cmd	[<->] TTZZ
-0xa6af	alias-c	<> TTZZ
-0xa6b0	cmd	[<->] XXTZ
-0xa6b0	alias-c	<> XXTZ
-0xa6b1	cmd	[<->] YXTZ
-0xa6b1	alias-c	<> YXTZ
-0xa6b2	cmd	[<->] ZXTZ
-0xa6b2	alias-c	<> ZXTZ
-0xa6b3	cmd	[<->] TXTZ
-0xa6b3	alias-c	<> TXTZ
-0xa6b4	cmd	[<->] XYTZ
-0xa6b4	alias-c	<> XYTZ
-0xa6b5	cmd	[<->] YYTZ
-0xa6b5	alias-c	<> YYTZ
-0xa6b6	cmd	[<->] ZYTZ
-0xa6b6	alias-c	<> ZYTZ
-0xa6b7	cmd	[<->] TYTZ
-0xa6b7	alias-c	<> TYTZ
-0xa6b8	cmd	[<->] XZTZ
-0xa6b8	alias-c	<> XZTZ
-0xa6b9	cmd	[<->] YZTZ
-0xa6b9	alias-c	<> YZTZ
-0xa6ba	cmd	[<->] ZZTZ
-0xa6ba	alias-c	<> ZZTZ
-0xa6bb	cmd	[<->] TZTZ
-0xa6bb	alias-c	<> TZTZ
-0xa6bc	cmd	[<->] XTTZ
-0xa6bc	alias-c	<> XTTZ
-0xa6bd	cmd	[<->] YTTZ
-0xa6bd	alias-c	<> YTTZ
-0xa6be	cmd	[<->] ZTTZ
-0xa6be	alias-c	<> ZTTZ
-0xa6bf	cmd	[<->] TTTZ
-0xa6bf	alias-c	<> TTTZ
-0xa6c0	cmd	[<->] XXXT
-0xa6c0	alias-c	<> XXXT
-0xa6c1	cmd	[<->] YXXT
-0xa6c1	alias-c	<> YXXT
-0xa6c2	cmd	[<->] ZXXT
-0xa6c2	alias-c	<> ZXXT
-0xa6c3	cmd	[<->] TXXT
-0xa6c3	alias-c	<> TXXT
-0xa6c4	cmd	[<->] XYXT
-0xa6c4	alias-c	<> XYXT
-0xa6c5	cmd	[<->] YYXT
-0xa6c5	alias-c	<> YYXT
-0xa6c6	cmd	[<->] ZYXT
-0xa6c6	alias-c	<> ZYXT
-0xa6c7	cmd	[<->] TYXT
-0xa6c7	alias-c	<> TYXT
-0xa6c8	cmd	[<->] XZXT
-0xa6c8	alias-c	<> XZXT
-0xa6c9	cmd	[<->] YZXT
-0xa6c9	alias-c	<> YZXT
-0xa6ca	cmd	[<->] ZZXT
-0xa6ca	alias-c	<> ZZXT
-0xa6cb	cmd	[<->] TZXT
-0xa6cb	alias-c	<> TZXT
-0xa6cc	cmd	[<->] XTXT
-0xa6cc	alias-c	<> XTXT
-0xa6cd	cmd	[<->] YTXT
-0xa6cd	alias-c	<> YTXT
-0xa6ce	cmd	[<->] ZTXT
-0xa6ce	alias-c	<> ZTXT
-0xa6cf	cmd	[<->] TTXT
-0xa6cf	alias-c	<> TTXT
-0xa6d0	cmd	[<->] XXYT
-0xa6d0	alias-c	<> XXYT
-0xa6d1	cmd	[<->] YXYT
-0xa6d1	alias-c	<> YXYT
-0xa6d2	cmd	[<->] ZXYT
-0xa6d2	alias-c	<> ZXYT
-0xa6d3	cmd	[<->] TXYT
-0xa6d3	alias-c	<> TXYT
-0xa6d4	cmd	[<->] XYYT
-0xa6d4	alias-c	<> XYYT
-0xa6d5	cmd	[<->] YYYT
-0xa6d5	alias-c	<> YYYT
-0xa6d6	cmd	[<->] ZYYT
-0xa6d6	alias-c	<> ZYYT
-0xa6d7	cmd	[<->] TYYT
-0xa6d7	alias-c	<> TYYT
-0xa6d8	cmd	[<->] XZYT
-0xa6d8	alias-c	<> XZYT
-0xa6d9	cmd	[<->] YZYT
-0xa6d9	alias-c	<> YZYT
-0xa6da	cmd	[<->] ZZYT
-0xa6da	alias-c	<> ZZYT
-0xa6db	cmd	[<->] TZYT
-0xa6db	alias-c	<> TZYT
-0xa6dc	cmd	[<->] XTYT
-0xa6dc	alias-c	<> XTYT
-0xa6dd	cmd	[<->] YTYT
-0xa6dd	alias-c	<> YTYT
-0xa6de	cmd	[<->] ZTYT
-0xa6de	alias-c	<> ZTYT
-0xa6df	cmd	[<->] TTYT
-0xa6df	alias-c	<> TTYT
-0xa6e0	cmd	[<->] XXZT
-0xa6e0	alias-c	<> XXZT
-0xa6e1	cmd	[<->] YXZT
-0xa6e1	alias-c	<> YXZT
-0xa6e2	cmd	[<->] ZXZT
-0xa6e2	alias-c	<> ZXZT
-0xa6e3	cmd	[<->] TXZT
-0xa6e3	alias-c	<> TXZT
-0xa6e4	cmd	[<->] XYZT
-0xa6e4	alias-c	<> XYZT
-0xa6e5	cmd	[<->] YYZT
-0xa6e5	alias-c	<> YYZT
-0xa6e6	cmd	[<->] ZYZT
-0xa6e6	alias-c	<> ZYZT
-0xa6e7	cmd	[<->] TYZT
-0xa6e7	alias-c	<> TYZT
-0xa6e8	cmd	[<->] XZZT
-0xa6e8	alias-c	<> XZZT
-0xa6e9	cmd	[<->] YZZT
-0xa6e9	alias-c	<> YZZT
-0xa6ea	cmd	[<->] ZZZT
-0xa6ea	alias-c	<> ZZZT
-0xa6eb	cmd	[<->] TZZT
-0xa6eb	alias-c	<> TZZT
-0xa6ec	cmd	[<->] XTZT
-0xa6ec	alias-c	<> XTZT
-0xa6ed	cmd	[<->] YTZT
-0xa6ed	alias-c	<> YTZT
-0xa6ee	cmd	[<->] ZTZT
-0xa6ee	alias-c	<> ZTZT
-0xa6ef	cmd	[<->] TTZT
-0xa6ef	alias-c	<> TTZT
-0xa6f0	cmd	[<->] XXTT
-0xa6f0	alias-c	<> XXTT
-0xa6f1	cmd	[<->] YXTT
-0xa6f1	alias-c	<> YXTT
-0xa6f2	cmd	[<->] ZXTT
-0xa6f2	alias-c	<> ZXTT
-0xa6f3	cmd	[<->] TXTT
-0xa6f3	alias-c	<> TXTT
-0xa6f4	cmd	[<->] XYTT
-0xa6f4	alias-c	<> XYTT
-0xa6f5	cmd	[<->] YYTT
-0xa6f5	alias-c	<> YYTT
-0xa6f6	cmd	[<->] ZYTT
-0xa6f6	alias-c	<> ZYTT
-0xa6f7	cmd	[<->] TYTT
-0xa6f7	alias-c	<> TYTT
-0xa6f8	cmd	[<->] XZTT
-0xa6f8	alias-c	<> XZTT
-0xa6f9	cmd	[<->] YZTT
-0xa6f9	alias-c	<> YZTT
-0xa6fa	cmd	[<->] ZZTT
-0xa6fa	alias-c	<> ZZTT
-0xa6fb	cmd	[<->] TZTT
-0xa6fb	alias-c	<> TZTT
-0xa6fc	cmd	[<->] XTTT
-0xa6fc	alias-c	<> XTTT
-0xa6fd	cmd	[<->] YTTT
-0xa6fd	alias-c	<> YTTT
-0xa6fe	cmd	[<->] ZTTT
-0xa6fe	alias-c	<> ZTTT
-0xa6ff	cmd	[<->] TTTT
-0xa6ff	alias-c	<> TTTT
-0xa700	arg	#	max=256
-0xa800	arg	[cmplx]#	max=256
-0xa800	alias-a	c#	max=256
-0xa900	arg	CNST	max=88,indirect
-0xaa00	arg	[cmplx]CNST	max=88,indirect
-0xaa00	alias-a	cCNST	max=88,indirect
-0xab00	arg	[print]r	max=128,indirect,stack
-0xab00	alias-a	P.r	max=128,indirect,stack
-0xac00	arg	[print]#	max=128,indirect
-0xac00	alias-a	P.#	max=128,indirect
-0xad00	arg	[print]CHR	max=128,indirect
-0xad00	alias-a	P.CHR	max=128,indirect
-0xae00	arg	[print]TAB	max=128,indirect
-0xae00	alias-a	P.TAB	max=128,indirect
-0xaf00	arg	[print]MODE	max=4,indirect
-0xaf00	alias-a	P.MODE	max=4,indirect
-0xb000	arg	[print]DLAY	max=32,indirect
-0xb000	alias-a	P.DLAY	max=32,indirect
-0xb100	arg	[print][cmplx]r[sub-x][sub-y]	max=128,indirect,stack,complex
-0xb100	alias-a	P.crect	max=128,indirect,stack,complex
-0xb200	arg	gDIM	max=128,indirect,local
-0xb300	arg	gDIM?	max=128,indirect,local
-0xb400	arg	gSET	max=128,indirect,local
-0xb500	arg	gCLR	max=128,indirect,local
-0xb600	arg	gFLP	max=128,indirect,local
-0xb700	arg	gPIX?	max=128,indirect,local
-0xb800	arg	gPLOT	max=128,indirect,local
-0xb900	arg	[print]PLOT	max=128,indirect,local
-0xb900	alias-a	P.PLOT	max=128,indirect,local
-0xba00	arg	CASE	max=128,indirect,stack
-0xbb00	arg	[cmplx]VIEW	max=128,indirect,stack,complex
-0xbb00	alias-a	cVIEW	max=128,indirect,stack,complex
+0x6d00	arg	SCI	max=12,indirect
+0x6e00	arg	ENG	max=12,indirect
+0x6f00	arg	FIX	max=12,indirect
+0x7000	arg	SIG	max=8,indirect
+0x7100	arg	SIG0	max=8,indirect
+0x7200	arg	DISP	max=12,indirect
+0x7300	arg	SF	max=128,indirect,stack
+0x7400	arg	CF	max=128,indirect,stack
+0x7500	arg	FF	max=128,indirect,stack
+0x7600	arg	FS?	max=128,indirect,stack
+0x7700	arg	FC?	max=128,indirect,stack
+0x7800	arg	FS?C	max=128,indirect,stack
+0x7900	arg	FS?S	max=128,indirect,stack
+0x7a00	arg	FS?F	max=128,indirect,stack
+0x7b00	arg	FC?C	max=128,indirect,stack
+0x7c00	arg	FC?S	max=128,indirect,stack
+0x7d00	arg	FC?F	max=128,indirect,stack
+0x7e00	arg	WSIZE	max=65,indirect
+0x7f00	arg	RL	max=64,indirect
+0x8000	arg	RR	max=64,indirect
+0x8100	arg	RLC	max=65,indirect
+0x8200	arg	RRC	max=65,indirect
+0x8300	arg	SL	max=65,indirect
+0x8400	arg	SR	max=65,indirect
+0x8500	arg	ASR	max=65,indirect
+0x8600	arg	SB	max=64,indirect
+0x8700	arg	CB	max=64,indirect
+0x8800	arg	FB	max=64,indirect
+0x8900	arg	BS?	max=64,indirect
+0x8a00	arg	BC?	max=64,indirect
+0x8b00	arg	MASKL	max=65,indirect
+0x8c00	arg	MASKR	max=65,indirect
+0x8d00	arg	BASE	max=17,indirect
+0x8e00	cmd	kg[->]lb
+0x8e00	alias-c	kg>lb
+0x8e01	cmd	lb[->]kg
+0x8e01	alias-c	lb>kg
+0x8e02	cmd	kg[->]stone
+0x8e02	alias-c	kg>stone
+0x8e03	cmd	stone[->]kg
+0x8e03	alias-c	stone>kg
+0x8e04	cmd	kg[->]cwt
+0x8e04	alias-c	kg>cwt
+0x8e05	cmd	cwt[->]kg
+0x8e05	alias-c	cwt>kg
+0x8e06	cmd	kg[->]s.cwt
+0x8e06	alias-c	kg>s.cwt
+0x8e07	cmd	s.cwt[->]kg
+0x8e07	alias-c	s.cwt>kg
+0x8e08	cmd	g[->]oz
+0x8e08	alias-c	g>oz
+0x8e09	cmd	oz[->]g
+0x8e09	alias-c	oz>g
+0x8e0a	cmd	g[->]tr.oz
+0x8e0a	alias-c	g>tr.oz
+0x8e0b	cmd	tr.oz[->]g
+0x8e0b	alias-c	tr.oz>g
+0x8e0c	cmd	l[->]galUK
+0x8e0c	alias-c	l>galUK
+0x8e0d	cmd	galUK[->]l
+0x8e0d	alias-c	galUK>l
+0x8e0e	cmd	l[->]galUS
+0x8e0e	alias-c	l>galUS
+0x8e0f	cmd	galUS[->]l
+0x8e0f	alias-c	galUS>l
+0x8e10	cmd	l[->]cft
+0x8e10	alias-c	l>cft
+0x8e11	cmd	cft[->]l
+0x8e11	alias-c	cft>l
+0x8e12	cmd	ml[->]flozUK
+0x8e12	alias-c	ml>flozUK
+0x8e13	cmd	flozUK[->]ml
+0x8e13	alias-c	flozUK>ml
+0x8e14	cmd	ml[->]flozUS
+0x8e14	alias-c	ml>flozUS
+0x8e15	cmd	flozUS[->]ml
+0x8e15	alias-c	flozUS>ml
+0x8e16	cmd	cm[->]inches
+0x8e16	alias-c	cm>inches
+0x8e17	cmd	inches[->]cm
+0x8e17	alias-c	inches>cm
+0x8e18	cmd	m[->]fathom
+0x8e18	alias-c	m>fathom
+0x8e19	cmd	fathom[->]m
+0x8e19	alias-c	fathom>m
+0x8e1a	cmd	m[->]feet
+0x8e1a	alias-c	m>feet
+0x8e1b	cmd	feet[->]m
+0x8e1b	alias-c	feet>m
+0x8e1c	cmd	m[->]feetUS
+0x8e1c	alias-c	m>feetUS
+0x8e1d	cmd	feetUS[->]m
+0x8e1d	alias-c	feetUS>m
+0x8e1e	cmd	m[->]yards
+0x8e1e	alias-c	m>yards
+0x8e1f	cmd	yards[->]m
+0x8e1f	alias-c	yards>m
+0x8e20	cmd	km[->]miles
+0x8e20	alias-c	km>miles
+0x8e21	cmd	miles[->]km
+0x8e21	alias-c	miles>km
+0x8e22	cmd	km[->]l.y.
+0x8e22	alias-c	km>l.y.
+0x8e23	cmd	l.y.[->]km
+0x8e23	alias-c	l.y.>km
+0x8e24	cmd	km[->]pc
+0x8e24	alias-c	km>pc
+0x8e25	cmd	pc[->]km
+0x8e25	alias-c	pc>km
+0x8e26	cmd	km[->]AU
+0x8e26	alias-c	km>AU
+0x8e27	cmd	AU[->]km
+0x8e27	alias-c	AU>km
+0x8e28	cmd	km[->]nmi
+0x8e28	alias-c	km>nmi
+0x8e29	cmd	nmi[->]km
+0x8e29	alias-c	nmi>km
+0x8e2a	cmd	ha[->]acres
+0x8e2a	alias-c	ha>acres
+0x8e2b	cmd	acres[->]ha
+0x8e2b	alias-c	acres>ha
+0x8e2c	cmd	ha[->]acreUS
+0x8e2c	alias-c	ha>acreUS
+0x8e2d	cmd	acreUS[->]ha
+0x8e2d	alias-c	acreUS>ha
+0x8e2e	cmd	N[->]lbf
+0x8e2e	alias-c	N>lbf
+0x8e2f	cmd	lbf[->]N
+0x8e2f	alias-c	lbf>N
+0x8e30	cmd	J[->]Btu
+0x8e30	alias-c	J>Btu
+0x8e31	cmd	Btu[->]J
+0x8e31	alias-c	Btu>J
+0x8e32	cmd	J[->]cal
+0x8e32	alias-c	J>cal
+0x8e33	cmd	cal[->]J
+0x8e33	alias-c	cal>J
+0x8e34	cmd	J[->]kWh
+0x8e34	alias-c	J>kWh
+0x8e35	cmd	kWh[->]J
+0x8e35	alias-c	kWh>J
+0x8e36	cmd	Pa[->]atm
+0x8e36	alias-c	Pa>atm
+0x8e37	cmd	atm[->]Pa
+0x8e37	alias-c	atm>Pa
+0x8e38	cmd	Pa[->]bar
+0x8e38	alias-c	Pa>bar
+0x8e39	cmd	bar[->]Pa
+0x8e39	alias-c	bar>Pa
+0x8e3a	cmd	Pa[->]mmHg
+0x8e3a	alias-c	Pa>mmHg
+0x8e3b	cmd	mmHg[->]Pa
+0x8e3b	alias-c	mmHg>Pa
+0x8e3c	cmd	Pa[->]psi
+0x8e3c	alias-c	Pa>psi
+0x8e3d	cmd	psi[->]Pa
+0x8e3d	alias-c	psi>Pa
+0x8e3e	cmd	Pa[->]inHg
+0x8e3e	alias-c	Pa>inHg
+0x8e3f	cmd	inHg[->]Pa
+0x8e3f	alias-c	inHg>Pa
+0x8e40	cmd	Pa[->]torr
+0x8e40	alias-c	Pa>torr
+0x8e41	cmd	torr[->]Pa
+0x8e41	alias-c	torr>Pa
+0x8e42	cmd	W[->]hp(I)
+0x8e42	alias-c	W>hp(I)
+0x8e43	cmd	hp(I)[->]W
+0x8e43	alias-c	hp(I)>W
+0x8e44	cmd	W[->]hp(M)
+0x8e44	alias-c	W>hp(M)
+0x8e45	cmd	hp(M)[->]W
+0x8e45	alias-c	hp(M)>W
+0x8e46	cmd	W[->]hp(E)
+0x8e46	alias-c	W>hp(E)
+0x8e47	cmd	hp(E)[->]W
+0x8e47	alias-c	hp(E)>W
+0x8e48	cmd	t[->]tons
+0x8e48	alias-c	t>tons
+0x8e49	cmd	tons[->]t
+0x8e49	alias-c	tons>t
+0x8e4a	cmd	t[->]s.tons
+0x8e4a	alias-c	t>s.tons
+0x8e4b	cmd	s.tons[->]t
+0x8e4b	alias-c	s.tons>t
+0x8f00	arg	PSE	max=100,indirect
+0x9000	arg	KEY?	max=128,indirect,stack
+0x9100	arg	[alpha]XEQ	max=128,indirect,stack
+0x9100	alias-a	aXEQ	max=128,indirect,stack
+0x9200	arg	[alpha]GTO	max=128,indirect,stack
+0x9200	alias-a	aGTO	max=128,indirect,stack
+0x9300	arg	SDL	max=128,indirect
+0x9400	arg	SDR	max=128,indirect
+0x9500	arg	VW[alpha]+	max=128,indirect,stack
+0x9500	alias-a	VWa+	max=128,indirect,stack
+0x9600	arg	RM	max=7,indirect
+0x9700	arg	RSD	max=35,indirect
+0x9800	arg	RDP	max=100,indirect
+0x9900	arg	STOM	max=128,indirect,stack
+0x9a00	arg	RCLM	max=128,indirect,stack
+0x9b00	arg	PUTK	max=128,indirect,stack
+0x9c00	arg	KTP?	max=128,indirect,stack
+0x9d00	arg	MSG	max=26,indirect
+0x9e00	arg	LocR	max=128,indirect
+0x9f00	arg	REGS	max=101,indirect
+0xa000	arg	iRCL	max=128,indirect,stack
+0xa100	arg	sRCL	max=128,indirect,stack
+0xa200	arg	dRCL	max=128,indirect,stack
+0xa300	arg	xMSET	max=64,indirect,xrom
+0xa400	arg	xMCLR	max=64,indirect,xrom
+0xa500	arg	xIN	max=256,xrom
+0xa600	arg	xOUT	max=256,xrom
+0xa700	arg	CNVG?	max=32
+0xa800	cmd	[<->] XXXX
+0xa800	alias-c	<> XXXX
+0xa801	cmd	[<->] YXXX
+0xa801	alias-c	<> YXXX
+0xa802	cmd	[<->] ZXXX
+0xa802	alias-c	<> ZXXX
+0xa803	cmd	[<->] TXXX
+0xa803	alias-c	<> TXXX
+0xa804	cmd	[<->] XYXX
+0xa804	alias-c	<> XYXX
+0xa805	cmd	[<->] YYXX
+0xa805	alias-c	<> YYXX
+0xa806	cmd	[<->] ZYXX
+0xa806	alias-c	<> ZYXX
+0xa807	cmd	[<->] TYXX
+0xa807	alias-c	<> TYXX
+0xa808	cmd	[<->] XZXX
+0xa808	alias-c	<> XZXX
+0xa809	cmd	[<->] YZXX
+0xa809	alias-c	<> YZXX
+0xa80a	cmd	[<->] ZZXX
+0xa80a	alias-c	<> ZZXX
+0xa80b	cmd	[<->] TZXX
+0xa80b	alias-c	<> TZXX
+0xa80c	cmd	[<->] XTXX
+0xa80c	alias-c	<> XTXX
+0xa80d	cmd	[<->] YTXX
+0xa80d	alias-c	<> YTXX
+0xa80e	cmd	[<->] ZTXX
+0xa80e	alias-c	<> ZTXX
+0xa80f	cmd	[<->] TTXX
+0xa80f	alias-c	<> TTXX
+0xa810	cmd	[<->] XXYX
+0xa810	alias-c	<> XXYX
+0xa811	cmd	[<->] YXYX
+0xa811	alias-c	<> YXYX
+0xa812	cmd	[<->] ZXYX
+0xa812	alias-c	<> ZXYX
+0xa813	cmd	[<->] TXYX
+0xa813	alias-c	<> TXYX
+0xa814	cmd	[<->] XYYX
+0xa814	alias-c	<> XYYX
+0xa815	cmd	[<->] YYYX
+0xa815	alias-c	<> YYYX
+0xa816	cmd	[<->] ZYYX
+0xa816	alias-c	<> ZYYX
+0xa817	cmd	[<->] TYYX
+0xa817	alias-c	<> TYYX
+0xa818	cmd	[<->] XZYX
+0xa818	alias-c	<> XZYX
+0xa819	cmd	[<->] YZYX
+0xa819	alias-c	<> YZYX
+0xa81a	cmd	[<->] ZZYX
+0xa81a	alias-c	<> ZZYX
+0xa81b	cmd	[<->] TZYX
+0xa81b	alias-c	<> TZYX
+0xa81c	cmd	[<->] XTYX
+0xa81c	alias-c	<> XTYX
+0xa81d	cmd	[<->] YTYX
+0xa81d	alias-c	<> YTYX
+0xa81e	cmd	[<->] ZTYX
+0xa81e	alias-c	<> ZTYX
+0xa81f	cmd	[<->] TTYX
+0xa81f	alias-c	<> TTYX
+0xa820	cmd	[<->] XXZX
+0xa820	alias-c	<> XXZX
+0xa821	cmd	[<->] YXZX
+0xa821	alias-c	<> YXZX
+0xa822	cmd	[<->] ZXZX
+0xa822	alias-c	<> ZXZX
+0xa823	cmd	[<->] TXZX
+0xa823	alias-c	<> TXZX
+0xa824	cmd	[<->] XYZX
+0xa824	alias-c	<> XYZX
+0xa825	cmd	[<->] YYZX
+0xa825	alias-c	<> YYZX
+0xa826	cmd	[<->] ZYZX
+0xa826	alias-c	<> ZYZX
+0xa827	cmd	[<->] TYZX
+0xa827	alias-c	<> TYZX
+0xa828	cmd	[<->] XZZX
+0xa828	alias-c	<> XZZX
+0xa829	cmd	[<->] YZZX
+0xa829	alias-c	<> YZZX
+0xa82a	cmd	[<->] ZZZX
+0xa82a	alias-c	<> ZZZX
+0xa82b	cmd	[<->] TZZX
+0xa82b	alias-c	<> TZZX
+0xa82c	cmd	[<->] XTZX
+0xa82c	alias-c	<> XTZX
+0xa82d	cmd	[<->] YTZX
+0xa82d	alias-c	<> YTZX
+0xa82e	cmd	[<->] ZTZX
+0xa82e	alias-c	<> ZTZX
+0xa82f	cmd	[<->] TTZX
+0xa82f	alias-c	<> TTZX
+0xa830	cmd	[<->] XXTX
+0xa830	alias-c	<> XXTX
+0xa831	cmd	[<->] YXTX
+0xa831	alias-c	<> YXTX
+0xa832	cmd	[<->] ZXTX
+0xa832	alias-c	<> ZXTX
+0xa833	cmd	[<->] TXTX
+0xa833	alias-c	<> TXTX
+0xa834	cmd	[<->] XYTX
+0xa834	alias-c	<> XYTX
+0xa835	cmd	[<->] YYTX
+0xa835	alias-c	<> YYTX
+0xa836	cmd	[<->] ZYTX
+0xa836	alias-c	<> ZYTX
+0xa837	cmd	[<->] TYTX
+0xa837	alias-c	<> TYTX
+0xa838	cmd	[<->] XZTX
+0xa838	alias-c	<> XZTX
+0xa839	cmd	[<->] YZTX
+0xa839	alias-c	<> YZTX
+0xa83a	cmd	[<->] ZZTX
+0xa83a	alias-c	<> ZZTX
+0xa83b	cmd	[<->] TZTX
+0xa83b	alias-c	<> TZTX
+0xa83c	cmd	[<->] XTTX
+0xa83c	alias-c	<> XTTX
+0xa83d	cmd	[<->] YTTX
+0xa83d	alias-c	<> YTTX
+0xa83e	cmd	[<->] ZTTX
+0xa83e	alias-c	<> ZTTX
+0xa83f	cmd	[<->] TTTX
+0xa83f	alias-c	<> TTTX
+0xa840	cmd	[<->] XXXY
+0xa840	alias-c	<> XXXY
+0xa841	cmd	[<->] YXXY
+0xa841	alias-c	<> YXXY
+0xa842	cmd	[<->] ZXXY
+0xa842	alias-c	<> ZXXY
+0xa843	cmd	[<->] TXXY
+0xa843	alias-c	<> TXXY
+0xa844	cmd	[<->] XYXY
+0xa844	alias-c	<> XYXY
+0xa845	cmd	[<->] YYXY
+0xa845	alias-c	<> YYXY
+0xa846	cmd	[<->] ZYXY
+0xa846	alias-c	<> ZYXY
+0xa847	cmd	[<->] TYXY
+0xa847	alias-c	<> TYXY
+0xa848	cmd	[<->] XZXY
+0xa848	alias-c	<> XZXY
+0xa849	cmd	[<->] YZXY
+0xa849	alias-c	<> YZXY
+0xa84a	cmd	[<->] ZZXY
+0xa84a	alias-c	<> ZZXY
+0xa84b	cmd	[<->] TZXY
+0xa84b	alias-c	<> TZXY
+0xa84c	cmd	[<->] XTXY
+0xa84c	alias-c	<> XTXY
+0xa84d	cmd	[<->] YTXY
+0xa84d	alias-c	<> YTXY
+0xa84e	cmd	[<->] ZTXY
+0xa84e	alias-c	<> ZTXY
+0xa84f	cmd	[<->] TTXY
+0xa84f	alias-c	<> TTXY
+0xa850	cmd	[<->] XXYY
+0xa850	alias-c	<> XXYY
+0xa851	cmd	[<->] YXYY
+0xa851	alias-c	<> YXYY
+0xa852	cmd	[<->] ZXYY
+0xa852	alias-c	<> ZXYY
+0xa853	cmd	[<->] TXYY
+0xa853	alias-c	<> TXYY
+0xa854	cmd	[<->] XYYY
+0xa854	alias-c	<> XYYY
+0xa855	cmd	[<->] YYYY
+0xa855	alias-c	<> YYYY
+0xa856	cmd	[<->] ZYYY
+0xa856	alias-c	<> ZYYY
+0xa857	cmd	[<->] TYYY
+0xa857	alias-c	<> TYYY
+0xa858	cmd	[<->] XZYY
+0xa858	alias-c	<> XZYY
+0xa859	cmd	[<->] YZYY
+0xa859	alias-c	<> YZYY
+0xa85a	cmd	[<->] ZZYY
+0xa85a	alias-c	<> ZZYY
+0xa85b	cmd	[<->] TZYY
+0xa85b	alias-c	<> TZYY
+0xa85c	cmd	[<->] XTYY
+0xa85c	alias-c	<> XTYY
+0xa85d	cmd	[<->] YTYY
+0xa85d	alias-c	<> YTYY
+0xa85e	cmd	[<->] ZTYY
+0xa85e	alias-c	<> ZTYY
+0xa85f	cmd	[<->] TTYY
+0xa85f	alias-c	<> TTYY
+0xa860	cmd	[<->] XXZY
+0xa860	alias-c	<> XXZY
+0xa861	cmd	[<->] YXZY
+0xa861	alias-c	<> YXZY
+0xa862	cmd	[<->] ZXZY
+0xa862	alias-c	<> ZXZY
+0xa863	cmd	[<->] TXZY
+0xa863	alias-c	<> TXZY
+0xa864	cmd	[<->] XYZY
+0xa864	alias-c	<> XYZY
+0xa865	cmd	[<->] YYZY
+0xa865	alias-c	<> YYZY
+0xa866	cmd	[<->] ZYZY
+0xa866	alias-c	<> ZYZY
+0xa867	cmd	[<->] TYZY
+0xa867	alias-c	<> TYZY
+0xa868	cmd	[<->] XZZY
+0xa868	alias-c	<> XZZY
+0xa869	cmd	[<->] YZZY
+0xa869	alias-c	<> YZZY
+0xa86a	cmd	[<->] ZZZY
+0xa86a	alias-c	<> ZZZY
+0xa86b	cmd	[<->] TZZY
+0xa86b	alias-c	<> TZZY
+0xa86c	cmd	[<->] XTZY
+0xa86c	alias-c	<> XTZY
+0xa86d	cmd	[<->] YTZY
+0xa86d	alias-c	<> YTZY
+0xa86e	cmd	[<->] ZTZY
+0xa86e	alias-c	<> ZTZY
+0xa86f	cmd	[<->] TTZY
+0xa86f	alias-c	<> TTZY
+0xa870	cmd	[<->] XXTY
+0xa870	alias-c	<> XXTY
+0xa871	cmd	[<->] YXTY
+0xa871	alias-c	<> YXTY
+0xa872	cmd	[<->] ZXTY
+0xa872	alias-c	<> ZXTY
+0xa873	cmd	[<->] TXTY
+0xa873	alias-c	<> TXTY
+0xa874	cmd	[<->] XYTY
+0xa874	alias-c	<> XYTY
+0xa875	cmd	[<->] YYTY
+0xa875	alias-c	<> YYTY
+0xa876	cmd	[<->] ZYTY
+0xa876	alias-c	<> ZYTY
+0xa877	cmd	[<->] TYTY
+0xa877	alias-c	<> TYTY
+0xa878	cmd	[<->] XZTY
+0xa878	alias-c	<> XZTY
+0xa879	cmd	[<->] YZTY
+0xa879	alias-c	<> YZTY
+0xa87a	cmd	[<->] ZZTY
+0xa87a	alias-c	<> ZZTY
+0xa87b	cmd	[<->] TZTY
+0xa87b	alias-c	<> TZTY
+0xa87c	cmd	[<->] XTTY
+0xa87c	alias-c	<> XTTY
+0xa87d	cmd	[<->] YTTY
+0xa87d	alias-c	<> YTTY
+0xa87e	cmd	[<->] ZTTY
+0xa87e	alias-c	<> ZTTY
+0xa87f	cmd	[<->] TTTY
+0xa87f	alias-c	<> TTTY
+0xa880	cmd	[<->] XXXZ
+0xa880	alias-c	<> XXXZ
+0xa881	cmd	[<->] YXXZ
+0xa881	alias-c	<> YXXZ
+0xa882	cmd	[<->] ZXXZ
+0xa882	alias-c	<> ZXXZ
+0xa883	cmd	[<->] TXXZ
+0xa883	alias-c	<> TXXZ
+0xa884	cmd	[<->] XYXZ
+0xa884	alias-c	<> XYXZ
+0xa885	cmd	[<->] YYXZ
+0xa885	alias-c	<> YYXZ
+0xa886	cmd	[<->] ZYXZ
+0xa886	alias-c	<> ZYXZ
+0xa887	cmd	[<->] TYXZ
+0xa887	alias-c	<> TYXZ
+0xa888	cmd	[<->] XZXZ
+0xa888	alias-c	<> XZXZ
+0xa889	cmd	[<->] YZXZ
+0xa889	alias-c	<> YZXZ
+0xa88a	cmd	[<->] ZZXZ
+0xa88a	alias-c	<> ZZXZ
+0xa88b	cmd	[<->] TZXZ
+0xa88b	alias-c	<> TZXZ
+0xa88c	cmd	[<->] XTXZ
+0xa88c	alias-c	<> XTXZ
+0xa88d	cmd	[<->] YTXZ
+0xa88d	alias-c	<> YTXZ
+0xa88e	cmd	[<->] ZTXZ
+0xa88e	alias-c	<> ZTXZ
+0xa88f	cmd	[<->] TTXZ
+0xa88f	alias-c	<> TTXZ
+0xa890	cmd	[<->] XXYZ
+0xa890	alias-c	<> XXYZ
+0xa891	cmd	[<->] YXYZ
+0xa891	alias-c	<> YXYZ
+0xa892	cmd	[<->] ZXYZ
+0xa892	alias-c	<> ZXYZ
+0xa893	cmd	[<->] TXYZ
+0xa893	alias-c	<> TXYZ
+0xa894	cmd	[<->] XYYZ
+0xa894	alias-c	<> XYYZ
+0xa895	cmd	[<->] YYYZ
+0xa895	alias-c	<> YYYZ
+0xa896	cmd	[<->] ZYYZ
+0xa896	alias-c	<> ZYYZ
+0xa897	cmd	[<->] TYYZ
+0xa897	alias-c	<> TYYZ
+0xa898	cmd	[<->] XZYZ
+0xa898	alias-c	<> XZYZ
+0xa899	cmd	[<->] YZYZ
+0xa899	alias-c	<> YZYZ
+0xa89a	cmd	[<->] ZZYZ
+0xa89a	alias-c	<> ZZYZ
+0xa89b	cmd	[<->] TZYZ
+0xa89b	alias-c	<> TZYZ
+0xa89c	cmd	[<->] XTYZ
+0xa89c	alias-c	<> XTYZ
+0xa89d	cmd	[<->] YTYZ
+0xa89d	alias-c	<> YTYZ
+0xa89e	cmd	[<->] ZTYZ
+0xa89e	alias-c	<> ZTYZ
+0xa89f	cmd	[<->] TTYZ
+0xa89f	alias-c	<> TTYZ
+0xa8a0	cmd	[<->] XXZZ
+0xa8a0	alias-c	<> XXZZ
+0xa8a1	cmd	[<->] YXZZ
+0xa8a1	alias-c	<> YXZZ
+0xa8a2	cmd	[<->] ZXZZ
+0xa8a2	alias-c	<> ZXZZ
+0xa8a3	cmd	[<->] TXZZ
+0xa8a3	alias-c	<> TXZZ
+0xa8a4	cmd	[<->] XYZZ
+0xa8a4	alias-c	<> XYZZ
+0xa8a5	cmd	[<->] YYZZ
+0xa8a5	alias-c	<> YYZZ
+0xa8a6	cmd	[<->] ZYZZ
+0xa8a6	alias-c	<> ZYZZ
+0xa8a7	cmd	[<->] TYZZ
+0xa8a7	alias-c	<> TYZZ
+0xa8a8	cmd	[<->] XZZZ
+0xa8a8	alias-c	<> XZZZ
+0xa8a9	cmd	[<->] YZZZ
+0xa8a9	alias-c	<> YZZZ
+0xa8aa	cmd	[<->] ZZZZ
+0xa8aa	alias-c	<> ZZZZ
+0xa8ab	cmd	[<->] TZZZ
+0xa8ab	alias-c	<> TZZZ
+0xa8ac	cmd	[<->] XTZZ
+0xa8ac	alias-c	<> XTZZ
+0xa8ad	cmd	[<->] YTZZ
+0xa8ad	alias-c	<> YTZZ
+0xa8ae	cmd	[<->] ZTZZ
+0xa8ae	alias-c	<> ZTZZ
+0xa8af	cmd	[<->] TTZZ
+0xa8af	alias-c	<> TTZZ
+0xa8b0	cmd	[<->] XXTZ
+0xa8b0	alias-c	<> XXTZ
+0xa8b1	cmd	[<->] YXTZ
+0xa8b1	alias-c	<> YXTZ
+0xa8b2	cmd	[<->] ZXTZ
+0xa8b2	alias-c	<> ZXTZ
+0xa8b3	cmd	[<->] TXTZ
+0xa8b3	alias-c	<> TXTZ
+0xa8b4	cmd	[<->] XYTZ
+0xa8b4	alias-c	<> XYTZ
+0xa8b5	cmd	[<->] YYTZ
+0xa8b5	alias-c	<> YYTZ
+0xa8b6	cmd	[<->] ZYTZ
+0xa8b6	alias-c	<> ZYTZ
+0xa8b7	cmd	[<->] TYTZ
+0xa8b7	alias-c	<> TYTZ
+0xa8b8	cmd	[<->] XZTZ
+0xa8b8	alias-c	<> XZTZ
+0xa8b9	cmd	[<->] YZTZ
+0xa8b9	alias-c	<> YZTZ
+0xa8ba	cmd	[<->] ZZTZ
+0xa8ba	alias-c	<> ZZTZ
+0xa8bb	cmd	[<->] TZTZ
+0xa8bb	alias-c	<> TZTZ
+0xa8bc	cmd	[<->] XTTZ
+0xa8bc	alias-c	<> XTTZ
+0xa8bd	cmd	[<->] YTTZ
+0xa8bd	alias-c	<> YTTZ
+0xa8be	cmd	[<->] ZTTZ
+0xa8be	alias-c	<> ZTTZ
+0xa8bf	cmd	[<->] TTTZ
+0xa8bf	alias-c	<> TTTZ
+0xa8c0	cmd	[<->] XXXT
+0xa8c0	alias-c	<> XXXT
+0xa8c1	cmd	[<->] YXXT
+0xa8c1	alias-c	<> YXXT
+0xa8c2	cmd	[<->] ZXXT
+0xa8c2	alias-c	<> ZXXT
+0xa8c3	cmd	[<->] TXXT
+0xa8c3	alias-c	<> TXXT
+0xa8c4	cmd	[<->] XYXT
+0xa8c4	alias-c	<> XYXT
+0xa8c5	cmd	[<->] YYXT
+0xa8c5	alias-c	<> YYXT
+0xa8c6	cmd	[<->] ZYXT
+0xa8c6	alias-c	<> ZYXT
+0xa8c7	cmd	[<->] TYXT
+0xa8c7	alias-c	<> TYXT
+0xa8c8	cmd	[<->] XZXT
+0xa8c8	alias-c	<> XZXT
+0xa8c9	cmd	[<->] YZXT
+0xa8c9	alias-c	<> YZXT
+0xa8ca	cmd	[<->] ZZXT
+0xa8ca	alias-c	<> ZZXT
+0xa8cb	cmd	[<->] TZXT
+0xa8cb	alias-c	<> TZXT
+0xa8cc	cmd	[<->] XTXT
+0xa8cc	alias-c	<> XTXT
+0xa8cd	cmd	[<->] YTXT
+0xa8cd	alias-c	<> YTXT
+0xa8ce	cmd	[<->] ZTXT
+0xa8ce	alias-c	<> ZTXT
+0xa8cf	cmd	[<->] TTXT
+0xa8cf	alias-c	<> TTXT
+0xa8d0	cmd	[<->] XXYT
+0xa8d0	alias-c	<> XXYT
+0xa8d1	cmd	[<->] YXYT
+0xa8d1	alias-c	<> YXYT
+0xa8d2	cmd	[<->] ZXYT
+0xa8d2	alias-c	<> ZXYT
+0xa8d3	cmd	[<->] TXYT
+0xa8d3	alias-c	<> TXYT
+0xa8d4	cmd	[<->] XYYT
+0xa8d4	alias-c	<> XYYT
+0xa8d5	cmd	[<->] YYYT
+0xa8d5	alias-c	<> YYYT
+0xa8d6	cmd	[<->] ZYYT
+0xa8d6	alias-c	<> ZYYT
+0xa8d7	cmd	[<->] TYYT
+0xa8d7	alias-c	<> TYYT
+0xa8d8	cmd	[<->] XZYT
+0xa8d8	alias-c	<> XZYT
+0xa8d9	cmd	[<->] YZYT
+0xa8d9	alias-c	<> YZYT
+0xa8da	cmd	[<->] ZZYT
+0xa8da	alias-c	<> ZZYT
+0xa8db	cmd	[<->] TZYT
+0xa8db	alias-c	<> TZYT
+0xa8dc	cmd	[<->] XTYT
+0xa8dc	alias-c	<> XTYT
+0xa8dd	cmd	[<->] YTYT
+0xa8dd	alias-c	<> YTYT
+0xa8de	cmd	[<->] ZTYT
+0xa8de	alias-c	<> ZTYT
+0xa8df	cmd	[<->] TTYT
+0xa8df	alias-c	<> TTYT
+0xa8e0	cmd	[<->] XXZT
+0xa8e0	alias-c	<> XXZT
+0xa8e1	cmd	[<->] YXZT
+0xa8e1	alias-c	<> YXZT
+0xa8e2	cmd	[<->] ZXZT
+0xa8e2	alias-c	<> ZXZT
+0xa8e3	cmd	[<->] TXZT
+0xa8e3	alias-c	<> TXZT
+0xa8e4	cmd	[<->] XYZT
+0xa8e4	alias-c	<> XYZT
+0xa8e5	cmd	[<->] YYZT
+0xa8e5	alias-c	<> YYZT
+0xa8e6	cmd	[<->] ZYZT
+0xa8e6	alias-c	<> ZYZT
+0xa8e7	cmd	[<->] TYZT
+0xa8e7	alias-c	<> TYZT
+0xa8e8	cmd	[<->] XZZT
+0xa8e8	alias-c	<> XZZT
+0xa8e9	cmd	[<->] YZZT
+0xa8e9	alias-c	<> YZZT
+0xa8ea	cmd	[<->] ZZZT
+0xa8ea	alias-c	<> ZZZT
+0xa8eb	cmd	[<->] TZZT
+0xa8eb	alias-c	<> TZZT
+0xa8ec	cmd	[<->] XTZT
+0xa8ec	alias-c	<> XTZT
+0xa8ed	cmd	[<->] YTZT
+0xa8ed	alias-c	<> YTZT
+0xa8ee	cmd	[<->] ZTZT
+0xa8ee	alias-c	<> ZTZT
+0xa8ef	cmd	[<->] TTZT
+0xa8ef	alias-c	<> TTZT
+0xa8f0	cmd	[<->] XXTT
+0xa8f0	alias-c	<> XXTT
+0xa8f1	cmd	[<->] YXTT
+0xa8f1	alias-c	<> YXTT
+0xa8f2	cmd	[<->] ZXTT
+0xa8f2	alias-c	<> ZXTT
+0xa8f3	cmd	[<->] TXTT
+0xa8f3	alias-c	<> TXTT
+0xa8f4	cmd	[<->] XYTT
+0xa8f4	alias-c	<> XYTT
+0xa8f5	cmd	[<->] YYTT
+0xa8f5	alias-c	<> YYTT
+0xa8f6	cmd	[<->] ZYTT
+0xa8f6	alias-c	<> ZYTT
+0xa8f7	cmd	[<->] TYTT
+0xa8f7	alias-c	<> TYTT
+0xa8f8	cmd	[<->] XZTT
+0xa8f8	alias-c	<> XZTT
+0xa8f9	cmd	[<->] YZTT
+0xa8f9	alias-c	<> YZTT
+0xa8fa	cmd	[<->] ZZTT
+0xa8fa	alias-c	<> ZZTT
+0xa8fb	cmd	[<->] TZTT
+0xa8fb	alias-c	<> TZTT
+0xa8fc	cmd	[<->] XTTT
+0xa8fc	alias-c	<> XTTT
+0xa8fd	cmd	[<->] YTTT
+0xa8fd	alias-c	<> YTTT
+0xa8fe	cmd	[<->] ZTTT
+0xa8fe	alias-c	<> ZTTT
+0xa8ff	cmd	[<->] TTTT
+0xa8ff	alias-c	<> TTTT
+0xa900	arg	#	max=256
+0xaa00	arg	[cmplx]#	max=256
+0xaa00	alias-a	c#	max=256
+0xab00	arg	CNST	max=88,indirect
+0xac00	arg	[cmplx]CNST	max=88,indirect
+0xac00	alias-a	cCNST	max=88,indirect
+0xad00	arg	[print]r	max=128,indirect,stack
+0xad00	alias-a	P.r	max=128,indirect,stack
+0xae00	arg	[print]#	max=128,indirect
+0xae00	alias-a	P.#	max=128,indirect
+0xaf00	arg	[print]CHR	max=128,indirect
+0xaf00	alias-a	P.CHR	max=128,indirect
+0xb000	arg	[print]TAB	max=128,indirect
+0xb000	alias-a	P.TAB	max=128,indirect
+0xb100	arg	[print]MODE	max=4,indirect
+0xb100	alias-a	P.MODE	max=4,indirect
+0xb200	arg	[print]DLAY	max=32,indirect
+0xb200	alias-a	P.DLAY	max=32,indirect
+0xb300	arg	[print][cmplx]r[sub-x][sub-y]	max=128,indirect,stack,complex
+0xb300	alias-a	P.crect	max=128,indirect,stack,complex
+0xb400	arg	gDIM	max=128,indirect,local
+0xb500	arg	gDIM?	max=128,indirect,local
+0xb600	arg	gSET	max=128,indirect,local
+0xb700	arg	gCLR	max=128,indirect,local
+0xb800	arg	gFLP	max=128,indirect,local
+0xb900	arg	gPIX?	max=128,indirect,local
+0xba00	arg	gPLOT	max=128,indirect,local
+0xbb00	arg	[print]PLOT	max=128,indirect,local
+0xbb00	alias-a	P.PLOT	max=128,indirect,local
+0xbc00	arg	CASE	max=128,indirect,stack
+0xbd00	arg	[cmplx]VIEW	max=128,indirect,stack,complex
+0xbd00	alias-a	cVIEW	max=128,indirect,stack,complex
 0xf000	mult	LBL
 0xf100	mult	LBL?
 0xf200	mult	XEQ
