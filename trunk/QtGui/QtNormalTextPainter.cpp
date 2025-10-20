@@ -16,6 +16,11 @@
 
 #include "QtNormalTextPainter.h"
 
+QtNormalTextPainter::QtNormalTextPainter(int aChar) :
+        string(QChar(aChar))
+{
+}
+
 QtNormalTextPainter::QtNormalTextPainter(QChar aChar) :
 	string(aChar)
 {
@@ -38,5 +43,5 @@ int QtNormalTextPainter::width(QPainter& aPainter, const QFont& aFontLower)
 {
 	Q_UNUSED(aFontLower)
 
-	return aPainter.fontMetrics().width(string);
+	return aPainter.fontMetrics().horizontalAdvance(string);
 }

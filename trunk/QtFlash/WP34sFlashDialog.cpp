@@ -221,7 +221,7 @@ void WP34sFlashDialog::onReportProgress(int kilobytes)
 {
 	progressBar->setValue(kilobytes);
 	qint64 elapsed=progressTimer->elapsed()/1000L;
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 	int value=progressBar->value();
 	int maximum=progressBar->maximum();
 	int percentage=(int) ((100.0*progressBar->value())/progressBar->maximum());

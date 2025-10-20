@@ -132,7 +132,7 @@ QtCatalogMenu::QtCatalogMenu()
 {
 	proxyStyle = new ProxyStyle(style(), this);
     setStyle(proxyStyle);
-#ifndef Q_WS_MAC
+#ifndef Q_OS_MACOS
     // Activate scrollable popup menu
     setStyleSheet("QMenu { menu-scrollable: 1; }");
 #endif

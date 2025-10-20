@@ -14,6 +14,11 @@
  * along with 34S.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+#include <QApplication>
+#include <QMessageBox>
+#include <QMenuBar>
+#include <QBoxLayout>
+#include <QFileDialog>
 #include <string.h>
 #include "QtEmulator.h"
 #include "QtEmulatorAdapter.h"
@@ -29,7 +34,7 @@ QtEmulator::QtEmulator()
 	debug=qApp->arguments().contains(DEBUG_OPTION);
 	development=qApp->arguments().contains(DEVELOPMENT_OPTION);
 
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 	QSettings::Format format=QSettings::NativeFormat;
 #else
 	QSettings::Format format=QSettings::IniFormat;
@@ -37,7 +42,7 @@ QtEmulator::QtEmulator()
 	QSettings userSettings(format, QSettings::UserScope, QString(ORGANIZATION_NAME), QString(APPLICATION_NAME));
 	userSettingsDirectoryName=QFileInfo(userSettings.fileName()).dir().path();
 
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 	userSettingsDirectoryName.append('/').append(ORGANIZATION_NAME);
 #endif
 	QDir userSettingsDirectory(userSettingsDirectoryName);
@@ -274,7 +279,7 @@ void QtEmulator::setTitleBarVisible(bool aTitleBarVisibleFlag)
 	}
 	else
 	{
-#ifdef Q_WS_WIN
+#ifdef Q_OS_WIN
 		setWindowFlags(Qt::FramelessWindowHint);
 #else
 		setWindowFlags(windowFlags() | Qt::FramelessWindowHint);
@@ -420,7 +425,7 @@ void QtEmulator::buildMainMenu()
 
 	mainContextMenu->addSeparator();
 
-#ifndef Q_WS_MAC
+#ifndef Q_OS_MACOS
 	mainMenu->addSeparator();
 	mainMenu->addAction(QUIT_ACTION_TEXT, qApp, SLOT(quit()), QKeySequence::Quit);
 #endif
@@ -446,7 +451,7 @@ void QtEmulator::buildEditMenu()
 	QAction* pasteRawXAction=editMenu->addAction(PASTE_RAW_X_ACTION_TEXT, this, SLOT(pasteRawX()));
 	editContextMenu->addAction(pasteRawXAction);
 
-#ifndef Q_WS_MAC
+#ifndef Q_OS_MACOS
 	editMenu->addSeparator();
 #endif
 	editContextMenu->addSeparator();
@@ -603,7 +608,7 @@ void QtEmulator::setPaths()
 	else
 	{
 		memorySearchPath << userSettingsDirectoryName;
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 		memorySearchPath << resourcesDir+MEMORY_DIRECTORY;
 #endif
 		memorySearchPath << applicationDir+MEMORY_DIRECTORY;
@@ -647,7 +652,7 @@ void QtEmulator::setPaths()
 	QDir::setSearchPaths(FONT_FILE_TYPE, fontsSearchPath);
 }
 
-QtSkin* QtEmulator::buildSkin(const QString& aSkinFilename) throw (QtSkinException)
+QtSkin* QtEmulator::buildSkin(const QString& aSkinFilename) noexcept(false)
 {
 	QFile skinFile(QString(SKIN_FILE_TYPE)+':'+aSkinFilename);
 	if(skinFile.exists() && skinFile.open(QIODevice::ReadOnly))
@@ -898,7 +903,7 @@ QString QtEmulator::getMemoryPath(const QString& aMemoryFilename) const
 char* QtEmulator::getRegionPath(int aRegionIndex)
 {
 	QString regionPath(getMemoryPath(getRegionFileName(aRegionIndex)));
-	currentRegionPath=regionPath.toAscii();
+	currentRegionPath=regionPath.toLatin1();
 	return currentRegionPath.data();
 }
 
@@ -983,7 +988,7 @@ void QtEmulator::memoryWarning(const QString& aMessage, bool aResetFlag)
 	}
 }
 
-void QtEmulator::setInitialSkin() throw (QtSkinException)
+void QtEmulator::setInitialSkin() noexcept(false)
 {
 	findSkins();
 	QString skinName=currentSkinName;
@@ -1034,7 +1039,7 @@ void QtEmulator::setInitialSkin() throw (QtSkinException)
 	currentSkinName=skinName;
 }
 
-void QtEmulator::setSkin(const QString& aSkinName) throw (QtSkinException)
+void QtEmulator::setSkin(const QString& aSkinName) noexcept(false)
 {
 	QString skinFilename=skins.value(aSkinName);
 	if(skinFilename.isEmpty())

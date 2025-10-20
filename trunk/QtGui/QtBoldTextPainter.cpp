@@ -18,6 +18,11 @@
 #include "QtBoldTextPainter.h"
 
 
+QtBoldTextPainter::QtBoldTextPainter(int aChar) :
+        QtNormalTextPainter(QChar(aChar))
+{
+}
+
  QtBoldTextPainter::QtBoldTextPainter(QChar aChar) :
 	QtNormalTextPainter(aChar)
 {

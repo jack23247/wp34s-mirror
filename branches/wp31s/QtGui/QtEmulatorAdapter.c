@@ -185,6 +185,11 @@ void shutdown()
 	shutdown_adapter();
 }
 
+void shutdown_calc()
+{
+	shutdown_adapter();
+}
+
 char* get_memory()
 {
 	return (char*) &PersistentRam;

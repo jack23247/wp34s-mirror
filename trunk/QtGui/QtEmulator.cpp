@@ -25,6 +25,7 @@
 #include "QtBuildDate.h"
 #include "QtPreferencesDialog.h"
 #include "QtNumberPaster.h"
+#include <iostream>
 
 QtEmulator* currentEmulator;
 
@@ -34,7 +35,7 @@ QtEmulator::QtEmulator()
 	debug=qApp->arguments().contains(DEBUG_OPTION);
 	development=qApp->arguments().contains(DEVELOPMENT_OPTION);
 
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 	QSettings::Format format=QSettings::NativeFormat;
 #else
 	QSettings::Format format=QSettings::IniFormat;
@@ -42,7 +43,7 @@ QtEmulator::QtEmulator()
 	QSettings userSettings(format, QSettings::UserScope, QString(ORGANIZATION_NAME), QString(APPLICATION_NAME));
 	userSettingsDirectoryName=QFileInfo(userSettings.fileName()).dir().path();
 
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 	userSettingsDirectoryName.append('/').append(ORGANIZATION_NAME);
 #endif
 	QDir userSettingsDirectory(userSettingsDirectoryName);
@@ -251,7 +252,7 @@ void QtEmulator::setTitleBarVisible(bool aTitleBarVisibleFlag)
 	}
 	else
 	{
-#ifdef Q_WS_WIN
+#ifdef Q_OS_WIN
 		setWindowFlags(Qt::FramelessWindowHint);
 #else
 		setWindowFlags(windowFlags() | Qt::FramelessWindowHint);
@@ -349,7 +350,7 @@ void QtEmulator::selectSkin(QAction* anAction)
 	{
 		try
 		{
-			skinError(exception.what(), false);
+			skinError(exception.errorMessage, false);
 			setSkin(savedSkinName);
 			for(QVector<QAction*>::const_iterator i=skinActions.constBegin(); i!=skinActions.constEnd(); ++i)
 			{
@@ -359,7 +360,7 @@ void QtEmulator::selectSkin(QAction* anAction)
 		}
 		catch(QtSkinException& exception)
 		{
-			skinError(exception.what(), true);
+			skinError(exception.errorMessage, true);
 		}
 	}
 }
@@ -421,7 +422,7 @@ void QtEmulator::buildMainMenu()
 	mainContextMenu->addSeparator();
 
 
-#ifndef Q_WS_MAC
+#ifndef Q_OS_MACOS
 	mainMenu->addSeparator();
 	mainMenu->addAction(QUIT_ACTION_TEXT, qApp, SLOT(quit()), QKeySequence::Quit);
 #endif
@@ -447,7 +448,7 @@ void QtEmulator::buildEditMenu()
 	QAction* pasteRawXAction=editMenu->addAction(PASTE_RAW_X_ACTION_TEXT, this, SLOT(pasteRawX()));
 	editContextMenu->addAction(pasteRawXAction);
 
-#ifndef Q_WS_MAC
+#ifndef Q_OS_MACOS
 	editMenu->addSeparator();
 #endif
 	editContextMenu->addSeparator();
@@ -600,7 +601,7 @@ void QtEmulator::setPaths()
 	else
 	{
 		memorySearchPath << userSettingsDirectoryName;
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 		memorySearchPath << resourcesDir+MEMORY_DIRECTORY;
 #endif
 		memorySearchPath << applicationDir+MEMORY_DIRECTORY;
@@ -644,9 +645,9 @@ void QtEmulator::setPaths()
 	QDir::setSearchPaths(FONT_FILE_TYPE, fontsSearchPath);
 }
 
-QtSkin* QtEmulator::buildSkin(const QString& aSkinFilename) throw (QtSkinException)
+QtSkin* QtEmulator::buildSkin(const QString& aSkinFilename) noexcept(false)
 {
-	QFile skinFile(QString(SKIN_FILE_TYPE)+':'+aSkinFilename);
+	QFile skinFile(aSkinFilename);
 	if(skinFile.exists() && skinFile.open(QIODevice::ReadOnly))
 	{
 		return new QtSkin(skinFile);
@@ -747,19 +748,19 @@ void QtEmulator::forwardToolsSettings()
 	else
 	{
 		dir = QDir(QCoreApplication::applicationDirPath());
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 		dir.cdUp();
 		dir.cd("Resources");
 #endif
 		dir.cd("tools");
 	}
 
-#ifdef Q_WS_WIN
+#ifdef Q_OS_WIN
 	QString assembler("wp34s_asm.exe");
 #else
 	QString assembler("wp34s_asm.pl");
 #endif
-	forward_set_assembler(dir.absoluteFilePath(assembler).toStdString().c_str());
+    forward_set_assembler(dir.absoluteFilePath(assembler).toStdString().c_str());
 }
 
 void QtEmulator::saveSettings()
@@ -1056,7 +1057,7 @@ void QtEmulator::memoryWarning(const QString& aMessage, bool aResetFlag)
 	}
 }
 
-void QtEmulator::setInitialSkin() throw (QtSkinException)
+void QtEmulator::setInitialSkin() noexcept(false)
 {
 	findSkins();
 	QString skinName=currentSkinName;
@@ -1072,7 +1073,7 @@ void QtEmulator::setInitialSkin() throw (QtSkinException)
 	}
 	catch(QtSkinException& exception)
 	{
-		skinError("Cannot read skin "+skinName+": "+QString(exception.what()), false);
+		skinError("Cannot read skin "+skinName+": "+QString(exception.errorMessage), false);
 	}
 	if(skin==NULL)
 	{
@@ -1086,7 +1087,7 @@ void QtEmulator::setInitialSkin() throw (QtSkinException)
 				}
 				catch(QtSkinException& exception)
 				{
-					skinError("Cannot read skin "+skinIterator.key()+": "+QString(exception.what()), false);
+					skinError("Cannot read skin "+skinIterator.key()+": "+QString(exception.errorMessage), false);
 				}
 				if(skin!=NULL)
 				{
@@ -1107,7 +1108,7 @@ void QtEmulator::setInitialSkin() throw (QtSkinException)
 	currentSkinName=skinName;
 }
 
-void QtEmulator::setSkin(const QString& aSkinName) throw (QtSkinException)
+void QtEmulator::setSkin(const QString& aSkinName) noexcept(false)
 {
 	QString skinFilename=skins.value(aSkinName);
 	if(skinFilename.isEmpty())
@@ -1136,7 +1137,7 @@ void QtEmulator::findSkins()
 		QFileInfoList fileInfos=currentDir.entryInfoList(nameFilters);
 		for(QFileInfoList::const_iterator fileInfoIterator = fileInfos.constBegin(); fileInfoIterator != fileInfos.constEnd(); ++fileInfoIterator)
 		{
-			skins[fileInfoIterator->baseName()]=fileInfoIterator->fileName();
+			skins[fileInfoIterator->baseName()]=fileInfoIterator->absoluteFilePath();
 		}
 	}
 }

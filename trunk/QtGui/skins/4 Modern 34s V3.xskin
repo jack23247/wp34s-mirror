@@ -5,10 +5,10 @@
 	<foreground red="0" green="0" blue="0"/>
 	<background red="200" green="215" blue="179"/>
 	<hshift height="18"/>
-  <number x="6" y="63" size="42" stretch="85" extra="6" shift="2"/>
-  <exponent x="340" y="55" size="26" stretch="100"/>
-  <text x="22" y="11" size="32" width="214" height="29" stretch="120" lower="24" menu="24" menuLower="18" menuMargin="10" menuWidth="240"/>
-	<smalltext size="30"  stretch="75" lower="20"/>
+  <number x="6" y="55" size="42" stretch="86" extra="6" shift="1"/>
+  <exponent x="340" y="50" size="24" stretch="100"/>
+  <text x="30" y="11" size="32" width="214" height="29" stretch="120" extra="0" lower="24" menu="24" menuLower="18" menuMargin="10" menuWidth="240"/>
+  <smalltext size="30"  stretch="74" extra="2" lower="20"/>
 	<catalog><shortcut sequence="k"/> <shortcut sequence="SHIFT+k"/></catalog>
 	<keys>
 	  <key code="0" x="9" y="140" width="57" height="42">

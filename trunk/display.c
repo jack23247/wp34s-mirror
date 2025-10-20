@@ -2257,7 +2257,7 @@ void display(void) {
 	int x_disp = 0;
 	const int shift = cur_shift();
 
-
+    // Debug("In Display");
 
 	if (State2.disp_freeze) {
 		State2.disp_freeze = 0;

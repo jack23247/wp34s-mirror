@@ -18,10 +18,10 @@
 #define QTKEY_H_
 
 #include <QRect>
-#include <QLinkedList>
+#include <list>
 #include <QKeySequence>
 
-typedef QLinkedList<QKeySequence> KeySequenceList;
+typedef std::list<QKeySequence> KeySequenceList;
 typedef KeySequenceList::const_iterator KeySequenceConstIterator;
 
 class QtKey

@@ -55,7 +55,7 @@ OUTPUTDIR := $(SYSTEM)
 DIRS := $(OUTPUTDIR)
 
 ifeq "$(SYSTEM)" "windows32"
-DISTDIR := $(SYSTEM)/dist/wp-$(MODEL)
+DISTDIR := $(SYSTEM)/dist/WP-$(MODEL)
 ZIPCHANGEDIR := $(SYSTEM)/dist
 ZIPTOPDIR := wp-$(MODEL)
 DISTFILE := wp-$(MODEL)-emulator-windows.zip
@@ -63,7 +63,7 @@ ZIPDISTFILE := ../../$(DISTFILE)
 RESOURCESDIR := $(DISTDIR)
 endif
 ifneq "$(LINUX)" ""
-DISTDIR := $(SYSTEM)/dist/wp-$(MODEL)
+DISTDIR := $(SYSTEM)/dist/WP-$(MODEL)
 TARCHANGEDIR := $(SYSTEM)/dist
 TARTOPDIR := wp-$(MODEL)
 ifeq "$(SYSTEM)" "Linux64"
@@ -206,6 +206,7 @@ ifeq "$(SYSTEM)" "Darwin"
 	$(CPDIR) images/* $(RESOURCESDIR)/images
 	$(MKDIR) $(RESOURCESDIR)/fonts
 	$(CPDIR) fonts/* $(RESOURCESDIR)/fonts
+	$(MACDEPLOYQT) $(DISTDIR) 2> /dev/null
 	$(MACDEPLOYQT) $(DISTDIR)
 	$(BUILDDMG)
 endif

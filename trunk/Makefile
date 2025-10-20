@@ -56,6 +56,11 @@ ifeq "$(SYSTEM)" "Ios64"
     CC_FLAGS=-arch $(ARCH) -I$(IOS_DEVROOT)/SDKs/iPhone$(DEVICE).sdk/usr/include -DFIX_64_BITS=1 
     BASE_LDFLAGS=-L$(IOS_DEVROOT)/SDKs/iPhone$(DEVICE).sdk/usr/lib
 endif
+ifeq "$(SYSTEM)" "IosSimulator"
+    ARCH=i386
+    CC_FLAGS=-arch $(ARCH)
+    DEVICE=Simulator
+endif
 ifeq "$(SYSTEM)" "IosSimulator64"
     ARCH=x86_64
     CC_FLAGS=-arch $(ARCH)
@@ -114,10 +119,10 @@ CFLAGS += -DINFRARED=1
 HOSTCFLAGS += -DINFRARED=1
 endif
 ifeq "$(SYSTEM)" "Darwin"
-CFLAGS += -DFIX_64_BITS=1 -mmacosx-version-min=10.5
+CFLAGS += -g -DFIX_64_BITS=1 -mmacosx-version-min=10.5
 endif 
 else
-CFLAGS += -O0 -DDEBUG=1 $(USE_CURSES)
+CFLAGS += -g -O0 -DDEBUG=1 $(USE_CURSES)
 endif
 
 ifeq "$(SYSTEM)" "Linux64"
@@ -132,8 +137,7 @@ LIBS += -lcurses
 else
 ifeq ($(SYSTEM),Darwin)
 # MacOS - use static ncurses lib if found
-CFLAGS += -m32
-NCURSES := $(shell find /sw/lib -name libncurses.a)
+NCURSES := $(shell find /sw/lib -name libncurses.a 2>/dev/null)
 ifneq "$(NCURSES)" ""
 LIBS += $(NCURSES)
 else
@@ -500,7 +504,6 @@ qt_gui_no_serial:
 qt_gui_dist_no_serial:
 	$(MAKE) QTGUI=1 real_qt_gui_dist_no_serial
 
-
 CALCLIB := $(OBJECTDIR)/libCalculator.a
 CALCOBJS := $(OBJS) $(OBJECTDIR)/xrom.o
 BASELIBS := ../$(OBJECTDIR)/libCalculator.a ../$(OBJECTDIR)/libdecNum34s.a ../$(OBJECTDIR)/libconsts.a
@@ -512,16 +515,16 @@ $(CALCLIB): $(CALCOBJS)
 ifdef QTGUI
 
 real_qt_gui: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)"
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)" OTHEROBJS="../$(OUTPUTDIR)/QtEmulatorAdapter.o QtBuildDate.o"
 
 real_qt_gui_dist: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" dist
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)" OTHEROBJS="../$(OUTPUTDIR)/QtEmulatorAdapter.o QtBuildDate.o" dist
 
 real_qt_gui_no_serial: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" NO_SERIAL=1 
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)" OTHEROBJS="../$(OUTPUTDIR)/QtEmulatorAdapter.o QtBuildDate.o" NO_SERIAL=1
 
 real_qt_gui_dist_no_serial: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" NO_SERIAL=1 dist
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)" OTHEROBJS="../$(OUTPUTDIR)/QtEmulatorAdapter.o QtBuildDate.o" NO_SERIAL=1 dist
 else
 real_qt_gui:
 	@echo "real_qt_gui should be called if QTGUI is not defined"

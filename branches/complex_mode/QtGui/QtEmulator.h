@@ -95,7 +95,7 @@
 #define DEBUG_OPTION "-debug"
 #define DEVELOPMENT_OPTION "-dev"
 
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 #define RESOURCES_DIR "/../Resources/"
 #else
 #ifdef Q_OS_UNIX

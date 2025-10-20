@@ -65,6 +65,6 @@ void DotPainter::addLCDPainter(QtScreenPainter* aLCDPainter)
 {
 	if(aLCDPainter!=NULL)
 	{
-		lcdPainters.append(aLCDPainter);
+		lcdPainters.push_back(aLCDPainter);
 	}
 }

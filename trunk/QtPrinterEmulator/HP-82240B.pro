@@ -1,7 +1,7 @@
 TEMPLATE = app
 TARGET = HP-82240B
 DEPENDPATH += .
-QT += network
+QT += network core5compat widgets dbus
 
 macx {
   LIBS += -framework IOKit -framework CoreFoundation -framework Foundation
@@ -9,6 +9,7 @@ macx {
 win32 {
   LIBS += -lsetupapi 
 }
+
 
 SOURCES = PrinterEmulatorMain.cpp PrinterEmulator.cpp PrintDataReader.cpp PaperWidget.cpp ScrollablePaper.cpp font82240b.cpp
 HEADERS = PrinterEmulator.h PrintDataReader.h PaperWidget.h ScrollablePaper.h font82240b.h
@@ -19,4 +20,5 @@ win32 {
 
 macx {
 ICON = icons/HP-82240B.icns
+QMAKE_MACOSX_DEPLOYMENT_TARGET = 12.0
 }

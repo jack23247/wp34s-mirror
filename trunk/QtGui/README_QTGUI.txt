@@ -1,14 +1,13 @@
 This project implements a WP34s multi-platform emulator. It is written in C++ using the Qt Framework.
-It compiles and run at least under MacOSX Lion (10.8.3), Windows XP SP2, Windows Seven and Ubuntu 11.10. 
+It compiles and run at least under MacOS 10.15, Windows XP SP2, Windows Seven and Ubuntu 11.10. 
 This list is not exclusive and it should work as well under any OS with a recent version of Qt available including other Linuxes, Vista,
 MacOSX Leopard and Snow Leopard, maybe Tiger...
 
 To compile it, you will need:
 
-1) the Qt framework. You'll find informations here: http://qt.nokia.com/ 
-  and you can download it for your(s) platform(s) here: http://qt.nokia.com/downloads
+1) the Qt framework. You'll find informations here: http://qt.io/ 
   Installation is straightforward and you can (and probably should) keep the defaults options including the installation directory
-  I'm using Qt version 4.8.4 and I recommend that you use the same should you want to recompile yourself
+  I'm using Qt version 6.9.3 and I recommend that you use the same should you want to recompile yourself
  
  
 2) a C and a C++ compiler, usually gcc/gcc++. On MacOSX, you'll will probably have to get XCode by registering freely to their

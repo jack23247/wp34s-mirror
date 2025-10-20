@@ -16,6 +16,13 @@
 
 #include "QtPreferencesDialog.h"
 #include "QtSerialPort.h"
+#include <QVBoxLayout>
+#include <QLayout>
+#include <QDialogButtonBox>
+#include <QLineEdit>
+#include <QPushButton>
+#include <QLabel>
+#include <QFileDialog>
 
 QtPreferencesDialog::QtPreferencesDialog(bool aCustomDirectoryActiveFlag,
 		const QString& aCustomDirectoryName,
@@ -93,7 +100,7 @@ QWidget* QtPreferencesDialog::buildMemoryTab(bool aCustomDirectoryActiveFlag, co
 	directoryLayout->setSpacing(HORIZONTAL_SPACING);
 
 	directoryNameEdit=new QLineEdit;
-	int minimumWidth=directoryNameEdit->fontMetrics().width(DIRECTORY_NAME_DEFAULT_CHAR)*DIRECTORY_NAME_DEFAULT_WIDTH;
+	int minimumWidth=directoryNameEdit->fontMetrics().horizontalAdvance(DIRECTORY_NAME_DEFAULT_CHAR)*DIRECTORY_NAME_DEFAULT_WIDTH;
 	directoryNameEdit->setMinimumWidth(minimumWidth);
 	directoryLayout->addWidget(directoryNameEdit);
 

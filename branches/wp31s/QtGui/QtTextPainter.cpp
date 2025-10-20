@@ -22,15 +22,15 @@
 #include "QtBoldTextPainter.h"
 #include "QtPrinterSymbolTextPainter.h"
 
-#define C(c) new QtNormalTextPainter(c)
-#define C2(c1, c2) new QtNormalTextPainter(c1, c2)
-#define A(c, a) new QtAccentedTextPainter(c, a)
-#define s(c) new QtSubscriptTextPainter(c)
-#define S(c) new QtSuperscriptTextPainter(c)
-#define B(c) new QtBoldTextPainter(c)
+#define C(c) new QtNormalTextPainter(QChar(c))
+#define C2(c1, c2) new QtNormalTextPainter(QChar(c1), QChar(c2))
+#define A(c, a) new QtAccentedTextPainter(QChar(c), QChar(a))
+#define s(c) new QtSubscriptTextPainter(QChar(c))
+#define S(c) new QtSuperscriptTextPainter(QChar(c))
+#define B(c) new QtBoldTextPainter(QChar(c))
 
 static struct _specialChars {
-	char code;
+	unsigned char code;
 	QtTextPainter *painter;
 } specialChars[] = {
 		// 0033, sub-m does not exists
@@ -228,7 +228,7 @@ QtTextPainter* QtTextPainter::getTextPainter(char c)
 void QtTextPainter::buildPainters()
 {
 	textPainters=new QHash<char, QtTextPainter*>;
-	for(int i=0; i<(int) (sizeof(specialChars)/sizeof(_specialChars)); i++)
+	for(int i=0; i<(int) (sizeof(specialChars)/sizeof(specialChars[0])); i++)
 	{
 		textPainters->insert(specialChars[i].code, specialChars[i].painter);
 	}

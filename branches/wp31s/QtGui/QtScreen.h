@@ -45,6 +45,7 @@ public:
 
 private:
 	bool shouldUseFonts() const;
+	char convertCharInDisplayedNumber(char c) const;
 
 private:
 	QRect screenRectangle;
@@ -65,6 +66,12 @@ private:
     QFont *numberFont;
     int numberExtraWidth;
     int separatorShift;
+    int fontStretch;
+    int smallFontStretch;
+    int numberFontStretch;
+    int exponentFontStretch;
+    int fontExtra;
+    int smallFontExtra;
     QPoint exponentOrigin;
     QFont *exponentFont;
     QFont *menuFont;

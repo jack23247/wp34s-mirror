@@ -21,9 +21,12 @@
 #include <QtGui>
 #include <QStack>
 #include <QMap>
-#include <QLinkedList>
-#include <QtXml>
+#include <list>
 #include <QColor>
+#include <QXmlDefaultHandler>
+#include <QXmlAttributes>
+#include <QXmlParseException>
+#include <QXmlLocator>
 #include "QtKey.h"
 #include "QtScreenPainter.h"
 
@@ -32,7 +35,6 @@ class QtSkinException: public std::exception
 public:
 	QtSkinException(const QString& anErrorMessage);
 	~QtSkinException() throw();
-	virtual const char* what() const throw();
 
 public:
 	QString errorMessage;
@@ -58,7 +60,7 @@ typedef DotPainterList::const_iterator DotPainterListConstIterator;
 class QtSkin: public QXmlDefaultHandler
 {
 public: // Constructors and parsing methods
-	QtSkin(QFile& aFile) throw (QtSkinException);
+	QtSkin(QFile& aFile) noexcept(false);
     bool startElement(const QString& aNamespaceURI, const QString& aLocalName,
                       const QString& aName, const QXmlAttributes& theAttributes);
     bool endElement(const QString& aNamespaceURI, const QString& aLocalName,
@@ -91,9 +93,11 @@ public: // getters for Skin fields
     int getFontSize() const;
     int getFontLowerSize() const;
     int getFontStretch() const;
+    int getFontExtra() const;
     int getSmallFontSize() const;
     int getSmallFontLowerSize() const;
     int getSmallFontStretch() const;
+    int getSmallFontExtra() const;
     int getMenuFontSize() const;
     int getMenuFontLowerSize() const;
     int getMenuMargin() const;
@@ -159,9 +163,11 @@ private: // Skin fields
     int fontSize;
     int fontLowerSize;
     int fontStretch;
+    int fontExtra;
     int smallFontSize;
     int smallFontLowerSize;
     int smallFontStretch;
+    int smallFontExtra;
     int menuFontSize;
     int menuFontLowerSize;
     int menuMargin;

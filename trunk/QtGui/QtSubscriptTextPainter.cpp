@@ -16,6 +16,11 @@
 
 #include "QtSubscriptTextPainter.h"
 
+QtSubscriptTextPainter::QtSubscriptTextPainter(int aChar) :
+        QtNormalTextPainter(QChar(aChar))
+{
+}
+
 QtSubscriptTextPainter::QtSubscriptTextPainter(QChar aChar) :
 	QtNormalTextPainter(aChar)
 {
@@ -34,7 +39,7 @@ int QtSubscriptTextPainter::width(QPainter& aPainter, const QFont& aFontLower)
 {
 	aPainter.save();
 	aPainter.setFont(aFontLower);
-	int width=aPainter.fontMetrics().width(string);
+	int width=aPainter.fontMetrics().horizontalAdvance(string);
 	aPainter.restore();
 	return width;
 }

@@ -27,7 +27,7 @@ void QtAccentedTextPainter::paint(const QPoint& aPoint, QPainter& aPainter, cons
 
 	QtNormalTextPainter::paint(aPoint, aPainter, aFontLower);
 	int charWidth=QtNormalTextPainter::width(aPainter, aFontLower);
-	int accentWidth=aPainter.fontMetrics().width(accent);
+	int accentWidth=aPainter.fontMetrics().horizontalAdvance(accent);
 	QPoint point(aPoint.x()+(charWidth-accentWidth)/2, aPoint.y()+aPainter.fontMetrics().ascent());
 	aPainter.drawText(point, QString(accent));
 }
@@ -36,5 +36,5 @@ int QtAccentedTextPainter::width(QPainter& aPainter, const QFont& aFontLower)
 {
 	Q_UNUSED(aFontLower)
 
-	return qMax(QtNormalTextPainter::width(aPainter, aFontLower), aPainter.fontMetrics().width(accent));
+	return qMax(QtNormalTextPainter::width(aPainter, aFontLower), aPainter.fontMetrics().horizontalAdvance(accent));
 }

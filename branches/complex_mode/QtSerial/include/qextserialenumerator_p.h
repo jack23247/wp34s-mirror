@@ -56,9 +56,9 @@
 #  include <QtCore/qt_windows.h>
 #endif /*Q_OS_WIN*/
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
 #  include <IOKit/usb/IOUSBLib.h>
-#endif /*Q_OS_MAC*/
+#endif /*Q_OS_MACOS*/
 
 class QextSerialRegistrationWidget;
 class QextSerialEnumeratorPrivate
@@ -81,7 +81,7 @@ public:
 #  endif
 #endif /*Q_OS_WIN*/
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     /*!
      * Search for serial ports using IOKit.
      *    \param infoList list with result.
@@ -94,7 +94,7 @@ public:
     friend void deviceTerminatedCallbackOSX( void *ctxt, io_iterator_t serialPortIterator );
 
     IONotificationPortRef notificationPortRef;
-#endif // Q_OS_MAC
+#endif // Q_OS_MACOS
 
 private:
     QextSerialEnumerator * q_ptr;

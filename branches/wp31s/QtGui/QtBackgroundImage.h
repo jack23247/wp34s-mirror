@@ -18,6 +18,7 @@
 #define QTBACKGROUNDIMAGE_H_
 
 #include <QtGui>
+#include <QLabel>
 #include "QtScreen.h"
 #include "QtKeyboard.h"
 #include "QtCatalogMenu.h"

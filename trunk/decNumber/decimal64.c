@@ -463,6 +463,7 @@ static const uInt multies[]={131073, 26215, 5243, 1049, 210};
 void decDigitsToDPD(const decNumber *dn, uInt *targ, Int shift) {
   Int  cut;                   // work
   Int  n;                     // output bunch counter
+  (void) n; // avoid unused variable warning
   Int  digits=dn->digits;     // digit countdown
   uInt dpd;                   // densely packed decimal value
   uInt bin;                   // binary value 0-999

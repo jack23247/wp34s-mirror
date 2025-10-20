@@ -22,6 +22,7 @@
 class QtNormalTextPainter: public QtTextPainter
 {
 public:
+    QtNormalTextPainter(int aChar);
 	QtNormalTextPainter(QChar aChar);
 	QtNormalTextPainter(QChar aFirstChar, QChar aNextChar);
 

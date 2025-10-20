@@ -34,9 +34,10 @@ TAR := tar czf
 LINK=$(CXX)
 
 LINUX := $(findstring "$(SYSTEM)", "Linux" "Linux64")
-	
-OUTPUTDIR := $(SYSTEM)
-DESTDIR := $(OUTPUTDIR)
+
+# We do not use OUTPUTDIR because it can be overriden by QtGui/Makefile
+PRINTER_OUTPUTDIR := $(SYSTEM)
+DESTDIR := $(PRINTER_OUTPUTDIR)
 
 ifeq "$(SYSTEM)" "windows32"
 DISTDIR := $(SYSTEM)/dist/HP-82240B
@@ -54,14 +55,14 @@ RESOURCESDIR := $(DISTDIR)
 LINUX_EXTRA_FILES := icons/HP-82240B.png
 endif
 ifeq "$(SYSTEM)" "Darwin"
-DESTDIR := $(OUTPUTDIR)/app
+DESTDIR := $(PRINTER_OUTPUTDIR)/apps
 DISTDIR := $(DESTDIR)/HP-82240B.app
 RESOURCESDIR := $(DISTDIR)/Contents/Resources
 MACDEPLOYQT := macdeployqt
 endif
 # Warning the trailing / is mandatory
-QTLIBSDIR := c:/Qt/4.8.4/bin/
-QTLIBS := $(addprefix $(QTLIBSDIR), qtcore4.dll qtgui4.dll qtxml4.dll mingwm10.dll libgcc_s_dw2-1.dll)
+#QTLIBSDIR := c:/Qt/4.8.4/bin/
+#QTLIBS := $(addprefix $(QTLIBSDIR), qtcore4.dll qtgui4.dll qtxml4.dll mingwm10.dll libgcc_s_dw2-1.dll)
 
 ifeq "$(SYSTEM)" "windows32"
 HP82240B_EXE := $(DESTDIR)/HP-82240B.exe
@@ -72,8 +73,8 @@ endif
 
 
 
-DIRS := $(OUTPUTDIR)
-ifneq "$(OUTPUTDIR)" "$(DESTDIR)"
+DIRS := $(PRINTER_OUTPUTDIR)
+ifneq "$(PRINTER_OUTPUTDIR)" "$(DESTDIR)"
 DIRS += $(DESTDIR)
 endif
 
@@ -104,7 +105,7 @@ all: $(QTMAKEFILE) $(DIRS)
 
 
 $(QTMAKEFILE): $(QTPROJECTFILE)
-	$(QMAKE) -makefile DESTDIR=$(DESTDIR) MOC_DIR=$(OUTPUTDIR) OBJECTS_DIR=$(OUTPUTDIR) -o $(QTMAKEFILE) $(QTPROJECTFILE)
+	$(QMAKE) -makefile DESTDIR=$(DESTDIR) MOC_DIR=$(PRINTER_OUTPUTDIR) OBJECTS_DIR=$(PRINTER_OUTPUTDIR) -o $(QTMAKEFILE) $(QTPROJECTFILE)
 
 
 $(DIRS):
@@ -116,12 +117,14 @@ ifeq "$(SYSTEM)" "windows32"
 	$(CP) $(QTLIBS) $(DISTDIR)
 endif
 ifeq "$(SYSTEM)" "Darwin"
+	$(MACDEPLOYQT) $(DISTDIR) 2> /dev/null
 	$(MACDEPLOYQT) $(DISTDIR)
 endif
 ifneq "$(LINUX)" ""
 	$(CP) $(HP82240B_EXE) $(DISTDIR)
 	$(CP) $(LINUX_EXTRA_FILES) $(DISTDIR)
 endif
+
 
 $(DISTDIR):
 	$(MKDIR) $(DISTDIR)
@@ -138,7 +141,8 @@ clean:
 	-$(RMDIR) $(DIRS_TO_CLEAN)
 
 distclean:
-	-$(RMDIR) $(DISTDIR)
+	-$(RM) $(QTMAKEFILE) $(EXTRA_FILES_TO_CLEAN)
+	-$(RMDIR) $(DIRS_TO_CLEAN) $(DISTDIR)
 ifeq "$(SYSTEM)" "Darwin"
 	-$(RM) $(BUILTDMG)
 	-$(RM) $(DISTDMG)

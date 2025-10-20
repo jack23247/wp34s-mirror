@@ -111,7 +111,7 @@ QWidget* QtPreferencesDialog::buildMemoryTab(bool aCustomDirectoryActiveFlag, co
 	directoryLayout->setSpacing(HORIZONTAL_SPACING);
 
 	directoryNameEdit=new QLineEdit;
-	int minimumWidth=directoryNameEdit->fontMetrics().width(DIRECTORY_NAME_DEFAULT_CHAR)*DIRECTORY_NAME_DEFAULT_WIDTH;
+	int minimumWidth=directoryNameEdit->fontMetrics().horizontalAdvance(DIRECTORY_NAME_DEFAULT_CHAR)*DIRECTORY_NAME_DEFAULT_WIDTH;
 	directoryNameEdit->setMinimumWidth(minimumWidth);
 	directoryLayout->addWidget(directoryNameEdit);
 
@@ -255,7 +255,7 @@ QWidget* QtPreferencesDialog::buildToolsTab(bool aCustomToolsActiveFlag, const Q
 	toolsLayout->setSpacing(HORIZONTAL_SPACING);
 
 	toolsNameEdit=new QLineEdit;
-	int minimumWidth=directoryNameEdit->fontMetrics().width(DIRECTORY_NAME_DEFAULT_CHAR)*DIRECTORY_NAME_DEFAULT_WIDTH;
+	int minimumWidth=directoryNameEdit->fontMetrics().horizontalAdvance(DIRECTORY_NAME_DEFAULT_CHAR)*DIRECTORY_NAME_DEFAULT_WIDTH;
 	toolsNameEdit->setMinimumWidth(minimumWidth);
 	toolsLayout->addWidget(toolsNameEdit);
 

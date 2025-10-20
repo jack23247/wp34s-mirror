@@ -23,7 +23,7 @@
 #include "QtPrinterSymbolTextPainter.h"
 
 #define C(c) new QtNormalTextPainter(c)
-#define C2(c1, c2) new QtNormalTextPainter(c1, c2)
+#define C2(c1, c2) new QtNormalTextPainter(QChar(c1), QChar(c2))
 #define A(c, a) new QtAccentedTextPainter(c, a)
 #define s(c) new QtSubscriptTextPainter(c)
 #define S(c) new QtSuperscriptTextPainter(c)
@@ -228,7 +228,7 @@ QtTextPainter* QtTextPainter::getTextPainter(char c)
 void QtTextPainter::buildPainters()
 {
 	textPainters=new QHash<char, QtTextPainter*>;
-	for(int i=0; i<(int) (sizeof(specialChars)/sizeof(_specialChars)); i++)
+	for(int i=0; i<(int) (sizeof(specialChars)/sizeof(specialChars[0])); i++)
 	{
 		textPainters->insert(specialChars[i].code, specialChars[i].painter);
 	}

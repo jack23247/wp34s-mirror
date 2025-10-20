@@ -116,7 +116,7 @@ QVariant QtRegistersModel::data(const QModelIndex& anIndex, int aRole) const
     	}
     	else if (anIndex.column() == 1)
     	{
-    		return get_formatted_register(pair.second);
+    		return QString(get_formatted_register(pair.second));
     	}
     }
     return QVariant();

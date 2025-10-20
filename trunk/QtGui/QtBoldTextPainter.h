@@ -23,6 +23,7 @@
 class QtBoldTextPainter: public QtNormalTextPainter
 {
 public:
+    QtBoldTextPainter(int aChar);
 	QtBoldTextPainter(QChar aChar);
 
 public:

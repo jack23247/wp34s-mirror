@@ -38,7 +38,7 @@ const KeySequenceList& QtKey::getKeySequences() const
 
 void QtKey::addKeySequence(const QKeySequence& aKeySequence)
 {
-	keySequences.append(aKeySequence);
+	keySequences.push_back(aKeySequence);
 }
 
 QString QtKey::getShortcut() const

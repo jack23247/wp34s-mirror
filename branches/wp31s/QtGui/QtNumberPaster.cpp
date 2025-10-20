@@ -92,9 +92,9 @@ const keydefs[] =
   { 'E', KEYEEX },
   { '-', KEYCHS },
   { '.', KEYDOT },
-  { ',', KEYDOT },
-  { ' ', - 1 },
-  { 0, 0}
+{ ',', KEYDOT },
+  { ' ', static_cast<unsigned int>(-1) },
+  { QChar(0), 0}
 };
 
 void QtNumberPaster::paste(const QString& aString, QtKeyboard& aKeyboard)

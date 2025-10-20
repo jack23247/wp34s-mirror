@@ -33,11 +33,11 @@ extern "C"
 #define SCREEN_ROW_COUNT 10
 #define SCREEN_COLUMN_COUNT 40
 
-#define FONT_FILENAME "DejaVuSans.ttf"
+#define FONT_FILENAME "InterDisplay-ExtraLight.ttf"
 #define DEFAULT_FONT_FAMILY "Helvetica"
 #define FONT_STYLE QFont::SansSerif
 
-#define NUMBER_FONT_FILENAME "luxisr.ttf"
+#define NUMBER_FONT_FILENAME "InterDisplay-Regular.ttf"
 #define DEFAULT_NUMBER_FONT_FAMILY "Courier"
 #define NUMBER_FONT_STYLE QFont::Monospace
 
@@ -107,32 +107,31 @@ void QtScreen::setSkin(const QtSkin& aSkin)
 		QStringList loadedFontFamilies=QFontDatabase::applicationFontFamilies(loadedFontId);
 		if(!loadedFontFamilies.empty()) {
 			fontFamily = loadedFontFamilies.at(0);
-			smallWeight=QFont::Bold;
 		}
 	}
 
 	delete font;
 	font=new QFont(fontFamily);
 	font->setPixelSize(aSkin.getFontSize());
-	font->setStretch(aSkin.getFontStretch());
+    fontStretch = aSkin.getFontStretch();
+    fontExtra = aSkin.getFontExtra();
 
 	delete fontLower;
 	fontLower=new QFont(fontFamily);
 	fontLower->setPixelSize(aSkin.getFontLowerSize());
 	fontLower->setWeight(QFont::Bold);
-	fontLower->setStretch(aSkin.getFontStretch());
 
 	delete smallFont;
 	smallFont=new QFont(fontFamily);
 	smallFont->setPixelSize(aSkin.getSmallFontSize());
 	smallFont->setWeight(smallWeight);
-	smallFont->setStretch(aSkin.getSmallFontStretch());
+    smallFontStretch = aSkin.getSmallFontStretch();
+    smallFontExtra = aSkin.getSmallFontExtra();
 
 	delete smallFontLower;
 	smallFontLower=new QFont(fontFamily);
 	smallFontLower->setPixelSize(aSkin.getSmallFontLowerSize());
 	smallFontLower->setWeight(QFont::Bold);
-	smallFont->setStretch(aSkin.getSmallFontStretch());
 
 	numberOrigin=aSkin.getNumberPosition();
 
@@ -150,15 +149,15 @@ void QtScreen::setSkin(const QtSkin& aSkin)
 	delete numberFont;
 	numberFont=new QFont(numberFontFamily);
 	numberFont->setPixelSize(aSkin.getNumberFontSize());
-	numberFont->setStretch(aSkin.getNumberFontStretch());
 	numberExtraWidth=aSkin.getNumberExtraWidth();
 	separatorShift=aSkin.getSeparatorShift();
+    numberFontStretch = aSkin.getNumberFontStretch();
 
 	exponentOrigin=aSkin.getExponentPosition();
 	delete exponentFont;
 	exponentFont=new QFont(numberFontFamily);
 	exponentFont->setPixelSize(aSkin.getExponentFontSize());
-	exponentFont->setStretch(aSkin.getExponentFontStretch());
+    exponentFontStretch = aSkin.getExponentFontStretch();
 
 	delete menuFont;
 	menuFont=new QFont(fontFamily);
@@ -237,17 +236,23 @@ void QtScreen::paint(QtBackgroundImage& aBackgroundImage, QPaintEvent& aPaintEve
 	}
 	if(shouldUseFonts())
 	{
+        painter.save();
 		char *displayedText = get_last_displayed();
 		QFont* currentFontLower;
+        int currentFontExtra;
 		if(is_small_font(displayedText))
 		{
 			painter.setFont(*smallFont);
-			currentFontLower=smallFontLower;
+            painter.scale(smallFontStretch/100.0, 1.0);
+            currentFontLower=smallFontLower;
+            currentFontExtra = smallFontExtra;
 		}
 		else
 		{
 			painter.setFont(*font);
+            painter.scale(fontStretch/100.0, 1.0);
 			currentFontLower=fontLower;
+            currentFontExtra = fontExtra;
 		}
 		int x=textOrigin.x();
 		int y=textOrigin.y();
@@ -256,17 +261,22 @@ void QtScreen::paint(QtBackgroundImage& aBackgroundImage, QPaintEvent& aPaintEve
 			char c=*displayedText;
 			QtTextPainter* textPainter=QtTextPainter::getTextPainter(c);
 			textPainter->paint(QPoint(x, y), painter, *currentFontLower);
-			x+=textPainter->width(painter, *currentFontLower);
+			x+=textPainter->width(painter, *currentFontLower) + currentFontExtra;
 			displayedText++;
 		}
+        painter.restore();
 
 		char *displayedNumber = get_last_displayed_number();
+        painter.save();
 		painter.setFont(*numberFont);
+        painter.scale(numberFontStretch/100.0, 1.0);
 		x=numberOrigin.x();
 		y=numberOrigin.y()+painter.fontMetrics().ascent();
-		int width=painter.fontMetrics().width('8');
+		int width=painter.fontMetrics().horizontalAdvance('8');
 		// First we draw the first character, usually '-' or nothing
-		painter.drawText(QPoint(x, y), QString(QChar(*displayedNumber)));
+        char first = *displayedNumber;
+        if(first==0) first = ' '; // For some reason, the first char can be 0
+		painter.drawText(QPoint(x, y), QString(QChar(first)));
 		x+=width;
 		displayedNumber++;
 
@@ -278,27 +288,31 @@ void QtScreen::paint(QtBackgroundImage& aBackgroundImage, QPaintEvent& aPaintEve
 			}
 			else
 			{
-				painter.drawText(QPoint(x+(width-painter.fontMetrics().width(c))/2, y), QString(QChar(c)));
+				painter.drawText(QPoint(x+(width-painter.fontMetrics().horizontalAdvance(c))/2, y), QString(QChar(c)));
 			}
 			x+=width;
 			displayedNumber++;
 			painter.drawText(QPoint(x-separatorShift, y), QString(QChar(*displayedNumber)));
-			x+=numberExtraWidth;
+            x+=numberExtraWidth;
 			displayedNumber++;
 		}
+        painter.restore();
 
+        painter.save();
 		char *displayedExponent = get_last_displayed_exponent();
 		painter.setFont(*exponentFont);
-		x=exponentOrigin.x();
+        painter.scale(exponentFontStretch/100.0, 1.0);
+        x=exponentOrigin.x();
 		y=exponentOrigin.y()+painter.fontMetrics().ascent();
-		width=painter.fontMetrics().width('8');
+		width=painter.fontMetrics().horizontalAdvance('8');
 
 		while(*displayedExponent!=0)
 		{
 			painter.drawText(QPoint(x, y), QString(QChar(*displayedExponent)));
-			x+=painter.fontMetrics().width(*displayedExponent);
+			x+=painter.fontMetrics().horizontalAdvance(*displayedExponent);
 			displayedExponent++;
 		}
+        painter.restore();
 	}
 }
 

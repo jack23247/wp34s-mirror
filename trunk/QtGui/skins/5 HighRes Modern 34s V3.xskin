@@ -6,10 +6,10 @@
     <foreground red="0" green="0" blue="0"/>
     <background red="200" green="215" blue="179"/>
     <hshift height="36"/>
-  <number x="12" y="126" size="82" stretch="85" extra="12" shift="4"/>
-  <exponent x="680" y="110" size="48" stretch="100"/>
-  <text x="44" y="22" size="64" width="428" height="58" stretch="120" lower="48" menu="48" menuLower="36" menuMargin="20" menuWidth="480"/>
-    <smalltext size="50"  stretch="75" lower="40"/>
+  <number x="12" y="126" size="82" stretch="88" extra="10" shift="4"/>
+  <exponent x="685" y="110" size="48" stretch="100"/>
+  <text x="68" y="22" size="64" width="428" height="58" stretch="120" extra="0" lower="48" menu="48" menuLower="36" menuMargin="20" menuWidth="480"/>
+  <smalltext size="50" stretch="75" extra="2" lower="40"/>
     <catalog><shortcut sequence="k"/> <shortcut sequence="SHIFT+k"/></catalog>
     <keys>
         <key code="0" x="18" y="281" width="119" height="86">

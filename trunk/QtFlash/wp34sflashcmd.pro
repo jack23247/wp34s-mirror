@@ -10,8 +10,9 @@ SOURCES = WP34sFlashCommand.cpp WP34sFlash.cpp WP34sFlashConsole.cpp WP34sTextCo
 HEADERS = WP34sFlash.h WP34sFlashConsole.h WP34sTextConsole.h
 
 macx {
-	CONFIG-=app_bundle
+  CONFIG-=app_bundle
   LIBS += -framework IOKit -framework CoreFoundation -framework Foundation
+  QMAKE_MACOSX_DEPLOYMENT_TARGET = 12.0
 }
 win32 {
   LIBS += -lsetupapi 

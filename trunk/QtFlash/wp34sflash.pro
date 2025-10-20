@@ -20,4 +20,5 @@ win32 {
 
 macx {
 ICON = icons/wp34s-flash-logo.icns
+QMAKE_MACOSX_DEPLOYMENT_TARGET = 12.0
 }

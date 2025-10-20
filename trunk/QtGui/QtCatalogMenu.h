@@ -19,7 +19,7 @@
 #define QTCATALOGMENU_H_
 
 #include <QtGui>
-#include <QLinkedList>
+#include <list>
 #include <QWidgetAction>
 #include <QMenu>
 #include "QtCatalogMenuItem.h"

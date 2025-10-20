@@ -1,12 +1,11 @@
 TEMPLATE = app
-TARGET = 
+TARGET = WP-31s
 DEPENDPATH += .
-QMAKE_PRE_LINK = $(MAKE) build_date 
+# QMAKE_PRE_LINK = $(MAKE) build_date
 LIBS += $(OTHEROBJS) $(BASELIBS) $(SERIALLIB)
 PRE_TARGETDEPS += $(BASELIBS)
 POST_TARGETDEPS += $(OUTPUTDIR)/QtEmulatorAdapter.o
 INCLUDEPATH += $(SERIAL_INCLUDE) $(QTSERIAL_INCLUDE)
-DEFINES+=$(HAS_SERIAL)
 
 macx {
   LIBS += -framework IOKit -framework CoreFoundation -framework Foundation
@@ -15,7 +14,9 @@ win32 {
   LIBS += -lsetupapi
 }
 
-QT += xml network
+QT += xml network widgets core5compat dbus
+QT -= opengl
+CONFIG -= opengl
 
 SOURCES = QtGuiMain.cpp QtEmulator.cpp QtBackgroundImage.cpp QtKey.cpp QtKeyCode.cpp QtSkin.cpp QtScreenPainter.cpp \
 	QtKeyboard.cpp QtSerialPort.cpp QtScreen.cpp QtCalculatorThread.cpp QtHeartBeatThread.cpp QtPreferencesDialog.cpp \
@@ -35,4 +36,5 @@ win32 {
 
 macx {
 ICON = icons/wp31s-logo.icns
+QMAKE_MACOSX_DEPLOYMENT_TARGET = 12.0
 }

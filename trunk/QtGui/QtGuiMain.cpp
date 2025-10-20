@@ -36,7 +36,7 @@ int main(int argc, char **argv)
 		QMessageBox messageBox;
 		messageBox.setIcon(QMessageBox::Critical);
 		messageBox.setText("Error finding or reading skin, cannot continue");
-		messageBox.setInformativeText(exception.what());
+		messageBox.setInformativeText(exception.errorMessage);
 		messageBox.setStandardButtons(QMessageBox::Ok);
 		messageBox.setDefaultButton(QMessageBox::Ok);
 		messageBox.exec();

@@ -84,7 +84,7 @@ MACDEPLOYQT := macdeployqt
 BUILTDMG := $(OUTPUTDIR)/WP-34s.dmg
 DISTDMG := ./wp-34s-emulator-macosx.dmg
 BUILDDMG :=  hdiutil create -format UDBZ -quiet -volname WP-34s -srcfolder $(APPSDISTDIR) $(DISTDMG)
-DISTPRINTERAPP :=$(DISTPRINTERDIR)/Darwin/app/HP-82240B.app
+DISTPRINTERAPP :=$(DISTPRINTERDIR)/Darwin/apps/HP-82240B.app
 endif
 DISTMEMORYDIR := $(RESOURCESDIR)/memory
 DISTMEMORYFILE := $(DISTMEMORYDIR)/wp34s-lib.dat
@@ -231,6 +231,7 @@ ifeq "$(SYSTEM)" "Darwin"
 	$(CP) ../tools/*.op $(RESOURCESDIR)/tools
 	$(CP) ../tools/*.csv $(RESOURCESDIR)/tools
 	$(CPDIR) $(DISTPRINTERAPP) $(APPSDISTDIR)
+	$(MACDEPLOYQT) $(DISTDIR) 2> /dev/null
 	$(MACDEPLOYQT) $(DISTDIR)
 	$(BUILDDMG)
 endif

@@ -56,7 +56,7 @@ RESOURCESDIR := $(DISTDIR)
 LINUX_EXTRA_FILES := icons/wp34s-flash-logo.png
 endif
 ifeq "$(SYSTEM)" "Darwin"
-DESTDIR := $(OUTPUTDIR)/app
+DESTDIR := $(OUTPUTDIR)/apps
 DISTDIR := $(DESTDIR)/WP34sFlash.app
 RESOURCESDIR := $(DISTDIR)/Contents/Resources
 MACDEPLOYQT := macdeployqt
@@ -153,6 +153,7 @@ ifeq "$(SYSTEM)" "windows32"
 	$(ZIP) $(DISTFILE) $(DISTDIR)
 endif
 ifeq "$(SYSTEM)" "Darwin"
+	$(MACDEPLOYQT) $(DISTDIR) 2> /dev/null
 	$(MACDEPLOYQT) $(DISTDIR)
 	$(CP) $(WP34SFLASHCMDEXE) $(DESTDIR) 
 	$(BUILDDMG)

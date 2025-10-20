@@ -15,7 +15,7 @@
  */
 
 #include <QApplication>
-#include <QDesktopWidget>
+#include <QScreen>
 #include "QtBackgroundImage.h"
 #include "QtEmulator.h"
 #include "QtEmulatorAdapter.h"
@@ -69,9 +69,9 @@ void QtBackgroundImage::setSkin(const QtSkin& aSkin)
 	catalogPopupLabel->setAutoFillBackground(false);
 	catalogPopupLabel->installEventFilter(this);
 	QString catalogMenuTooltip="Click";
-	if(!aSkin.getCatalogMenuKeys().isEmpty())
+	if(!aSkin.getCatalogMenuKeys().empty())
 	{
-		catalogMenuTooltip+=QString(" or press ")+aSkin.getCatalogMenuKeys().first().toString();
+		catalogMenuTooltip+=QString(" or press ")+aSkin.getCatalogMenuKeys().front().toString();
 	}
 	catalogMenuTooltip+=" to display menu in catalog mode";
 	catalogPopupLabel->setToolTip(catalogMenuTooltip);
@@ -284,7 +284,7 @@ void QtBackgroundImage::mousePressEvent(QMouseEvent* aMouseEvent)
 	if(!keyboard.processButtonPressedEvent(*aMouseEvent) && aMouseEvent->button()==Qt::LeftButton)
 	{
 		dragging=true;
-		lastDragPosition=aMouseEvent->globalPos();
+		lastDragPosition=aMouseEvent->globalPosition().toPoint();
 	}
 }
 
@@ -312,20 +312,20 @@ void QtBackgroundImage::mouseMoveEvent(QMouseEvent* aMouseEvent)
 void QtBackgroundImage::moveWindow(QMouseEvent* aMouseEvent)
 {
 	QWidget* parentWindow=window();
-	QPoint offset=aMouseEvent->globalPos()-lastDragPosition;
+	QPoint offset=aMouseEvent->globalPosition().toPoint()-lastDragPosition;
 	QPoint topLeft=parentWindow->pos()+parentWindow->rect().topLeft()+MOVE_MARGIN+offset;
 	QPoint topRight=parentWindow->pos()+parentWindow->rect().topRight()-MOVE_OTHER_MARGIN+offset;
 	QPoint bottomLeft=parentWindow->pos()+parentWindow->rect().bottomLeft()+MOVE_OTHER_MARGIN+offset;
 	QPoint bottomRight=parentWindow->pos()+parentWindow->rect().bottomRight()-MOVE_MARGIN+offset;
-	QDesktopWidget* desktopWidget=QApplication::desktop();
-	if(desktopWidget->availableGeometry(topLeft).contains(topLeft)
-			|| desktopWidget->availableGeometry(topRight).contains(topRight)
-			|| desktopWidget->availableGeometry(bottomLeft).contains(bottomLeft)
-			|| desktopWidget->availableGeometry(bottomRight).contains(bottomRight))
+	QScreen* screen=QApplication::primaryScreen();
+	if(screen->availableGeometry().contains(topLeft)
+			|| screen->availableGeometry().contains(topRight)
+			|| screen->availableGeometry().contains(bottomLeft)
+			|| screen->availableGeometry().contains(bottomRight))
 	{
 		parentWindow->move(parentWindow->pos()+offset);
 	}
-	lastDragPosition=aMouseEvent->globalPos();
+	lastDragPosition=aMouseEvent->globalPosition().toPoint();
 }
 
 void QtBackgroundImage::mouseDoubleClickEvent(QMouseEvent* aMouseEvent)

@@ -18,6 +18,8 @@
 #define PAPERWIDGET_H_
 
 #include <QtGui>
+#include <QWidget>
+#include <QScrollArea>
 
 class PaperWidget : public QWidget
 {

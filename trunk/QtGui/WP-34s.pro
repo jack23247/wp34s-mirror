@@ -1,12 +1,15 @@
 TEMPLATE = app
-TARGET = wp-34s
+TARGET = WP-34s
+CONFIG += debug
 DEPENDPATH += .
-QMAKE_PRE_LINK = $(MAKE) build_date 
+# QMAKE_PRE_LINK = $(MAKE) build_date
 LIBS += $(OTHEROBJS) $(BASELIBS) $(SERIALLIB)
 PRE_TARGETDEPS += $(BASELIBS)
-POST_TARGETDEPS += $(OUTPUTDIR)/QtEmulatorAdapter.o
 INCLUDEPATH += $(SERIAL_INCLUDE) $(QTSERIAL_INCLUDE)
-DEFINES+=$(HAS_SERIAL)
+
+# Preserve debug symbols - don't strip
+QMAKE_STRIP = echo
+QMAKE_LFLAGS_DEBUG += -g
 
 macx {
   LIBS += -framework IOKit -framework CoreFoundation -framework Foundation
@@ -15,7 +18,7 @@ win32 {
   LIBS += -lsetupapi
 }
 
-QT += xml network widgets
+QT += xml network widgets core5compat dbus
 
 SOURCES = QtGuiMain.cpp QtEmulator.cpp QtBackgroundImage.cpp QtKey.cpp QtKeyCode.cpp QtSkin.cpp QtScreenPainter.cpp \
 	QtKeyboard.cpp QtSerialPort.cpp QtScreen.cpp QtCalculatorThread.cpp QtHeartBeatThread.cpp QtPreferencesDialog.cpp \
@@ -35,4 +38,5 @@ win32 {
 
 macx {
 ICON = icons/wp34s-logo.icns
+QMAKE_MACOSX_DEPLOYMENT_TARGET = 12.0
 }

@@ -38,5 +38,5 @@ int QtNormalTextPainter::width(QPainter& aPainter, const QFont& aFontLower)
 {
 	Q_UNUSED(aFontLower)
 
-	return aPainter.fontMetrics().width(string);
+	return aPainter.fontMetrics().horizontalAdvance(string);
 }

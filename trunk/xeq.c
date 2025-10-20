@@ -6181,6 +6181,7 @@ static int compare(s_opcode a1, s_opcode a2, int cata) {
 	char b1[16], b2[16];
 	const unsigned char *s1, *s2;
 	int i;
+    (void)i; // To avoid some compilers to complain about i as an unused variable
 
 	xset(b1, 0, sizeof(b1));
 	xset(b2, 0, sizeof(b2));

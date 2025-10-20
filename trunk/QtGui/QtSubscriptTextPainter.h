@@ -22,6 +22,7 @@
 class QtSubscriptTextPainter: public QtNormalTextPainter
 {
 public:
+    QtSubscriptTextPainter(int aChar);
 	QtSubscriptTextPainter(QChar aChar);
 
 public:

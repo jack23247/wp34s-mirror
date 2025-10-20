@@ -95,7 +95,7 @@
 #define DEBUG_OPTION "-debug"
 #define DEVELOPMENT_OPTION "-dev"
 
-#ifdef Q_WS_MAC
+#ifdef Q_OS_MACOS
 #define RESOURCES_DIR "/../Resources/"
 #else
 #ifdef Q_OS_UNIX
@@ -241,10 +241,10 @@ private:
      QString getMemoryPath(const QString& aMemoryFilename) const;
      QString getRegionFileName(int aRegionIndex) const;
      void memoryWarning(const QString& aMessage, bool aResetFlag=true);
-     QtSkin* buildSkin(const QString& aStringFilename) throw (QtSkinException);
-     void setInitialSkin() throw (QtSkinException);
-     void findSkins();
-     void setSkin(const QString& aSkinName) throw (QtSkinException);
+     QtSkin* buildSkin(const QString& aStringFilename) noexcept(false);
+	 void setInitialSkin() noexcept(false);
+
+	 void setSkin(const QString& aSkinName) noexcept(false);
      void skinError(const QString& aMessage, bool aFatalFlag);
      void setTransparency(bool enabled);
      void setDebuggerVisible(bool aDebuggerVisible);
@@ -293,6 +293,7 @@ private:
      QMenu* contextMenu;
      Qt::WindowFlags titleBarVisibleFlags;
      QVector<QAction*> skinActions;
+    void findSkins();
 
 signals:
 	void screenChanged();

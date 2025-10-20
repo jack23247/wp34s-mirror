@@ -34,7 +34,7 @@ else
 #INFRARED = 1
 endif
 
-BASE_CFLAGS := -Wall -Werror -g -fno-common -fno-exceptions 
+BASE_CFLAGS := -Wall -g -fno-common -fno-exceptions 
 OPT_CFLAGS := -Os -fira-region=one
 USE_CURSES := -DUSECURSES=1
 
@@ -435,7 +435,7 @@ $(OBJECTDIR)/libdecNum34s.a: $(DNSRCS) $(DNHDRS) features.h decNumber/Makefile M
 	+@$(MAKE) OBJECTDIR=../$(OBJECTDIR) "CFLAGS=$(CFLAGS) $(DNOPTS)" "LIB=libdecNum34s.a" \
 		-C decNumber
 
-vpath %.c = atmel
+vpath %.c = atmel QtGui
 $(OBJECTDIR)/%.o: %.c
 	$(CC) -c $(CFLAGS) -o $@ $<
 
@@ -500,19 +500,22 @@ $(CALCLIB): $(CALCOBJS)
 	$(AR) -r $@ $(CALCOBJS)
 	$(RANLIB) $@
 
+$(OUTPUTDIR)/QtEmulatorAdapter.o: QtGui/QtEmulatorAdapter.c
+	$(CC) -c $(CFLAGS) -I. -o $@ $<
+
 ifdef QTGUI
 
 real_qt_gui: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)"
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)"
 
 real_qt_gui_dist: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" dist
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)" dist
 
 real_qt_gui_no_serial: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" NO_SERIAL=1 
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)" NO_SERIAL=1
 
 real_qt_gui_dist_no_serial: all $(CALCLIB)
-	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" NO_SERIAL=1 dist
+	cd QtGui; $(MAKE) BASELIBS="$(BASELIBS)" OUTPUTDIR="../$(OUTPUTDIR)" NO_SERIAL=1 dist
 else
 real_qt_gui:
 	@echo "real_qt_gui should be called if QTGUI is not defined"
@@ -539,9 +542,7 @@ qt_clean_dist:
 .PHONY: ios ios_lib ios_objs ios_clean
 
 ios:
-	$(MAKE) SYSTEM=IosSimulator ios_lib
 	$(MAKE) SYSTEM=IosSimulator64 ios_lib
-	$(MAKE) SYSTEM=Ios ios_lib
 	$(MAKE) SYSTEM=Ios64 ios_lib
 	lipo -create -arch armv7 Ios/obj/libCalculator.a  -arch arm64 Ios64/obj/libCalculator.a -arch i386 IosSimulator/obj/libCalculator.a -arch x86_64 IosSimulator64/obj/libCalculator.a -output Ios/libCalculator.a
 	lipo -create -arch armv7 Ios/obj/libconsts.a -arch arm64 Ios64/obj/libconsts.a -arch i386 IosSimulator/obj/libconsts.a -arch x86_64 IosSimulator64/obj/libconsts.a -output Ios/libconsts.a

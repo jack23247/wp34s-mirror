@@ -39,12 +39,12 @@ extern int (*KeyCallback)(int);
  * this is the lowest memory footprint solution
  */
 typedef struct _stopwatch_status {
-	int running:1;
-	int display_tenths:1;
-	int	show_memory:1;
-	int select_memory_mode:1;
-	int rcl_mode:1;
-	int sigma_display_mode:1;
+	unsigned int running:1;
+    unsigned int display_tenths:1;
+    unsigned int	show_memory:1;
+    unsigned int select_memory_mode:1;
+    unsigned int rcl_mode:1;
+    unsigned int sigma_display_mode:1;
 } TStopWatchStatus;
 
 extern TStopWatchStatus StopWatchStatus;

@@ -16,6 +16,7 @@
 
 #include <stack>
 #include "QtSkin.h"
+#include <iostream>
 
 static const DocumentHandlers documentHandlers;
 static const SkinHandlers skinHandlers;
@@ -27,7 +28,7 @@ static const PaintersHandlers paintersHandlers;
 static const PainterHandlers painterHandlers;
 
 
-QtSkin::QtSkin(QFile& aFile) throw (QtSkinException)
+QtSkin::QtSkin(QFile& aFile) noexcept(false)
 		: pictureSize(-1, -1), screenRectangle(-1, -1, -1, -1), screenForeground(), screenBackground(), hShiftHeight(0),
 		  numberFontSize(-1), exponentFontSize(-1), fontSize(-1), smallFontSize(-1),
 		  keys(MAX_KEY_CODE, NULL), dotPainters(DOT_PAINTERS_COUNT, NULL), pastePainters(PASTE_PAINTERS_COUNT, NULL),
@@ -212,6 +213,11 @@ int QtSkin::getFontLowerSize() const
 	return fontLowerSize;
 }
 
+int QtSkin::getFontExtra() const
+{
+    return fontExtra;
+}
+
 int QtSkin::getSmallFontSize() const
 {
 	return smallFontSize;
@@ -225,6 +231,11 @@ int QtSkin::getSmallFontLowerSize() const
 int QtSkin::getSmallFontStretch() const
 {
 	return smallFontStretch;
+}
+
+int QtSkin::getSmallFontExtra() const
+{
+    return smallFontExtra;
 }
 
 int QtSkin::getMenuFontSize() const
@@ -770,6 +781,7 @@ bool QtSkin::startText(const QString& aName, const QXmlAttributes& theAttributes
 	int heightIndex=theAttributes.index("height");
 	int sizeIndex=theAttributes.index("size");
 	int stretchIndex=theAttributes.index("stretch");
+    int extraIndex=theAttributes.index("extra");
 	int lowerIndex=theAttributes.index("lower");
 	int menuIndex=theAttributes.index("menu");
 	int menuLowerIndex=theAttributes.index("menuLower");
@@ -782,12 +794,13 @@ bool QtSkin::startText(const QString& aName, const QXmlAttributes& theAttributes
 			widthIndex<0 ||
 			heightIndex<0 ||
 			stretchIndex<0 ||
+            extraIndex<0 ||
 			lowerIndex < 0 ||
 			menuIndex<0 ||
 			menuLowerIndex<0 ||
 			menuMarginIndex < 0 ||
 			menuWidthIndex < 0 ||
-			theAttributes.count()!=11)
+			theAttributes.count()!=12)
 	{
 		setErrorMessage("Invalid attributes for text");
 		return false;
@@ -828,6 +841,11 @@ bool QtSkin::startText(const QString& aName, const QXmlAttributes& theAttributes
 			setErrorMessage("Invalid font stretch "+theAttributes.value(stretchIndex));
 			return false;
 		}
+        if(!convertStringToInteger(theAttributes.value(extraIndex), fontExtra))
+        {
+            setErrorMessage("Invalid font extra "+theAttributes.value(extraIndex));
+            return false;
+        }
 		if(!convertStringToInteger(theAttributes.value(lowerIndex), fontLowerSize))
 		{
 			setErrorMessage("Invalid font lower size "+theAttributes.value(lowerIndex));
@@ -864,9 +882,10 @@ bool QtSkin::startSmallText(const QString& aName, const QXmlAttributes& theAttri
 
 	int sizeIndex=theAttributes.index("size");
 	int stretchIndex=theAttributes.index("stretch");
+    int extraIndex=theAttributes.index("extra");
 	int lowerIndex=theAttributes.index("lower");
 
-	if(sizeIndex < 0 || stretchIndex<0 || lowerIndex < 0 || theAttributes.count()!=3)
+	if(sizeIndex < 0 || stretchIndex<0 || extraIndex<0 || lowerIndex < 0 || theAttributes.count()!=4)
 	{
 		setErrorMessage("Invalid attributes for smalltext");
 		return false;
@@ -883,6 +902,11 @@ bool QtSkin::startSmallText(const QString& aName, const QXmlAttributes& theAttri
 			setErrorMessage("Invalid small font stretch "+theAttributes.value(stretchIndex));
 			return false;
 		}
+        if(!convertStringToInteger(theAttributes.value(extraIndex), smallFontExtra))
+        {
+            setErrorMessage("Invalid small font extra "+theAttributes.value(extraIndex));
+            return false;
+        }
 		if(!convertStringToInteger(theAttributes.value(lowerIndex), smallFontLowerSize))
 		{
 			setErrorMessage("Invalid small font lower size "+theAttributes.value(lowerIndex));
@@ -1011,7 +1035,7 @@ bool QtSkin::startCatalogShortcut(const QString& aName, const QXmlAttributes& th
 	else
 	{
 		QKeySequence keySequence(theAttributes.value(sequenceIndex));
-		catalogMenuKeys.append(keySequence);
+		catalogMenuKeys.push_back(keySequence);
 		return true;
 	}
 }
@@ -1106,7 +1130,7 @@ bool QtSkin::startPainter(const QString& aName, const QXmlAttributes& theAttribu
 
 bool QtSkin::charactersPolygon(const QString& aString)
 {
-	QStringList list=aString.split(',', QString::SkipEmptyParts);
+	QStringList list=aString.split(',', Qt::SkipEmptyParts);
 	if(list.count()%2!=0)
 	{
 		setErrorMessage("Polygon count is not even");
@@ -1214,11 +1238,6 @@ QtSkinException::QtSkinException(const QString& anErrorMessage)
 
 QtSkinException::~QtSkinException() throw()
 {
-}
-
-const char* QtSkinException::what() const throw()
-{
-	return errorMessage.toStdString().c_str();
 }
 
 TagHandler::TagHandler(StartElementMethod aStartElementMethod,

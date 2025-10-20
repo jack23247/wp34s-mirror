@@ -23,6 +23,7 @@ class QtAccentedTextPainter: public QtNormalTextPainter
 {
 public:
 	QtAccentedTextPainter(QChar aChar, QChar anAccent);
+    QtAccentedTextPainter(QChar aChar, int anAccent);
 
 public:
 	virtual void paint(const QPoint& aPoint, QPainter& aPainter, const QFont& aFontLower);

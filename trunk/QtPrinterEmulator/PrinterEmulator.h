@@ -19,6 +19,11 @@
 
 #include <QtGui>
 #include <QtNetwork>
+#include <QMainWindow>
+#include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QBoxLayout>
+#include <QPushButton>
 #include "ScrollablePaper.h"
 #include "PrintDataReader.h"
 #include "font82240b.h"

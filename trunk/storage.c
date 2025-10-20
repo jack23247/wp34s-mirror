@@ -1017,7 +1017,8 @@ static char* mktmpname(char* name, const char* prefix)
 	strcpy(name, "wp34s");
 	strcat(name, prefix);
 	strcat(name, "_XXXXXX");
-	return mktemp(name);
+	mkstemp(name);
+    return name;
 #else
 	return tmpnam(name);
 #endif

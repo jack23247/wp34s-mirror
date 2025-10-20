@@ -32,7 +32,7 @@
 QtSpecialDigitPainter::QtSpecialDigitPainter(const QFont& aFont)
 {
 	QFontMetrics fontMetrics(aFont);
-	width=fontMetrics.width(PROTOTYPE_CHAR);
+	width=fontMetrics.horizontalAdvance(PROTOTYPE_CHAR);
 	height=fontMetrics.boundingRect(PROTOTYPE_CHAR).height();
 	xOffset=(int) (width*X_OFFSET_FACTOR);
 	yOffset=(int) (height*Y_OFFSET_FACTOR);

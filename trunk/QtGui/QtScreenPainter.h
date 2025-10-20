@@ -18,7 +18,7 @@
 #define QTSCREENPAINTER_H_
 
 #include <QImage>
-#include <QLinkedList>
+#include <list>
 
 class QtScreenPainter
 {
@@ -49,7 +49,7 @@ private:
 	QPoint destination;
 };
 
-typedef QLinkedList<QtScreenPainter*> LCDPainterList;
+typedef std::list<QtScreenPainter*> LCDPainterList;
 typedef LCDPainterList::iterator LCDPainterListIterator;
 
 class DotPainter: public QtScreenPainter

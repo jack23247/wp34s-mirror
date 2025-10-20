@@ -47,6 +47,6 @@ int QtPrinterSymbolTextPainter::width(QPainter& aPainter, const QFont& aFontLowe
 {
 	Q_UNUSED(aFontLower)
 
-	return aPainter.fontMetrics().width(PROTOTYPE_TEXT);
+	return aPainter.fontMetrics().horizontalAdvance(PROTOTYPE_TEXT);
 }
 
