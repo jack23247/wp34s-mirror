@@ -464,6 +464,7 @@ void decDigitsToDPD(const decNumber *dn, uInt *targ, Int shift) {
   Int  cut;                   // work
   Int  n;                     // output bunch counter
   Int  digits=dn->digits;     // digit countdown
+  (void)n;                    // may be unused in some configurations
   uInt dpd;                   // densely packed decimal value
   uInt bin;                   // binary value 0-999
   uInt *uout=targ;            // -> current output uInt

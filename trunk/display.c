@@ -2318,7 +2318,7 @@ void display(void) {
 		if (State2.numdigit > 0)
 			bp = num_arg_0(bp, (unsigned int)State2.digval, (int)State2.numdigit);
 		// for (i=State2.numdigit; i<n; i++)
-			*bp++ = '_';
+		*bp++ = '_';
 		set_status(buf);
 	} else if (State2.rarg) {
 		/* Commands with arguments */

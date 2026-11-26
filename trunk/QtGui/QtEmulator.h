@@ -72,6 +72,10 @@
 
 
 #define SERIAL_PORT_SETTINGS_GROUP "SerialPort"
+// Which opcode numbering each memory file is in, keyed by a hash of its path (see renumberOldMemory)
+#define PROGRAM_NUMBERING_SETTINGS_GROUP "ProgramNumbering"
+#define NEW_PROGRAM_NUMBERING 2
+#define ORIGINALS_DIRECTORY "Memory before renumbering"
 #define SERIAL_PORT_NAME_SETTING "SerialPortName"
 
 #define SKIN_SUFFIX "xskin"
@@ -231,9 +235,15 @@ private:
      void saveSerialPortSettings();
      void saveToolsSettings();
      void loadMemory();
-     void loadState();
-     void loadBackup();
-     void loadLibrary();
+     QString loadState();
+     QString loadBackup();
+     QString loadLibrary();
+     void renumberOldMemory(const QString& aStatePath, const QString& aBackupPath, const QString& aLibraryPath);
+     bool askIfOldMemory(const QStringList& aPaths);
+     bool keepOriginals(const QStringList& aPaths);
+     bool isBundledFile(const QString& aPath) const;
+     bool isNewNumbering(const QString& aPath);
+     void markNewNumbering(const QString& aPath);
      void saveMemory();
      void saveState();
      void saveBackup();

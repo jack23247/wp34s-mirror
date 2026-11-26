@@ -23,6 +23,18 @@
 #include "keys.h"
 #include "lcd.h"
 #include "int.h"
+#define RENUMBERED_STATE	1
+#define RENUMBERED_LIBRARY	2
+#define RENUMBERED_BACKUP	4
+
+/*
+ *  The firmware libraries are built with FIX_64_BITS on 64-bit Unix targets (see the firmware Makefile):
+ *  this file must see the same memory layout, or it reads the settings, the programs and the
+ *  checksums 12 bytes off.
+ */
+#if defined(__LP64__) && !defined(FIX_64_BITS)
+#error "FIX_64_BITS must be defined on 64-bit Unix targets, as when building the firmware libraries"
+#endif
 
 extern const char SvnRevision[];
 extern int is_key_pressed_adapter();
@@ -233,6 +245,126 @@ void after_library_load()
 {
 	init_library();
 }
+
+#ifdef INCLUDE_SIGFIG_MODE
+/*
+ *  Emulators built from firmware before r3926 (all published Windows and Linux versions, and Mac
+ *  versions before October 2025) did not include the significant figures display mode. That mode
+ *  orders the display commands STD SCI ENG FIX SIG SIG0 DISP instead of STD FIX SCI ENG DISP:
+ *  every command with an argument from FIX on got a new number, and the display modes too.
+ *  Programs and settings saved by those versions are renumbered once, by renumber_old_memory.
+ *  Same conversion as the iOS app 1.21 (see PROGRAM_RENUMBERING.md in the iOS project).
+ */
+static unsigned int renumber_rarg(unsigned int cmd)
+{
+	if (cmd <= RARG_STD) {
+		return cmd;
+	}
+	switch (cmd - RARG_STD) {
+	case 1: return RARG_FIX;
+	case 2: return RARG_SCI;
+	case 3: return RARG_ENG;
+	case 4: return RARG_DISP;
+	}
+	// SIG and SIG0 were inserted before all the following commands
+	return cmd + 2;
+}
+
+/*
+ *  The CODATA 2022 update of the constants (firmware r3925) deleted the Planck charge, which was
+ *  constant 37: the following ones moved down by one. A step recalling the Planck charge becomes
+ *  an invalid constant, shown as ??? and stopping the program, rather than another constant.
+ */
+#define OLD_PLANCK_CHARGE	37
+#define INVALID_CONSTANT	RARG_MASK
+
+static unsigned int renumber_constant(unsigned int cmd, unsigned int arg)
+{
+	if (cmd == RARG_CONST || cmd == RARG_CONST_CMPLX
+	    || ((cmd == RARG_IND_CONST || cmd == RARG_IND_CONST_CMPLX) && (arg & RARG_IND) == 0)) {
+		if (arg == OLD_PLANCK_CHARGE) {
+			return INVALID_CONSTANT;
+		}
+		if (arg > OLD_PLANCK_CHARGE && arg < 128) {
+			return arg - 1;
+		}
+	}
+	return arg;
+}
+
+static void renumber_program(s_opcode *prog, unsigned int size)
+{
+	unsigned int i = 0;
+	while (i < size) {
+		const s_opcode op = prog[i];
+		if (isDBL(op)) {
+			i += 2;
+			continue;
+		}
+		if (op >= RARG_BASEOP(0)) {
+			const unsigned int cmd = renumber_rarg(RARG_CMD(op));
+			prog[i] = RARG(cmd, renumber_constant(cmd, op & 0xff));
+		}
+		i++;
+	}
+}
+
+static unsigned int renumber_dispmode(unsigned int mode)
+{
+	static const unsigned char modes[] = { MODE_STD, MODE_FIX, MODE_SCI, MODE_ENG };
+	return modes[mode & 3];
+}
+
+// A state or backup whose checksum is wrong is left alone: the firmware resets or refuses it as before.
+// The library's checksum is not checked by the emulator, so a library with a wrong one is converted anyway.
+// A program can grow past RET_STACK_SIZE into the registers it freed, up to NUMPROG_LIMIT steps.
+// Returns the parts actually converted: RENUMBERED_STATE, RENUMBERED_LIBRARY, RENUMBERED_BACKUP.
+int renumber_old_memory(int state, int library, int backup)
+{
+	int done = 0;
+	if (state && ProgSize <= NUMPROG_LIMIT
+	    && (Crc == MAGIC_MARKER || Crc == crc16(&PersistentRam, sizeof(PersistentRam) - sizeof(short)))) {
+		renumber_program(Prog, ProgSize);
+		UState.dispmode = renumber_dispmode(UState.dispmode);
+		if (Crc != MAGIC_MARKER) {
+			Crc = crc16(&PersistentRam, sizeof(PersistentRam) - sizeof(short));
+		}
+		done |= RENUMBERED_STATE;
+	}
+	if (library && UserFlash.size <= NUMPROG_FLASH) {
+		renumber_program(UserFlash.prog, UserFlash.size);
+		if (UserFlash.crc != MAGIC_MARKER) {
+			UserFlash.crc = crc16(UserFlash.prog, UserFlash.size * sizeof(s_opcode));
+		}
+		done |= RENUMBERED_LIBRARY;
+	}
+	if (backup && BackupFlash._prog_size <= NUMPROG_LIMIT
+	    && (BackupFlash._crc == MAGIC_MARKER || BackupFlash._crc == crc16(&BackupFlash, sizeof(BackupFlash) - sizeof(short)))) {
+		renumber_program(BackupFlash._prog, BackupFlash._prog_size);
+		BackupFlash._ustate.dispmode = renumber_dispmode(BackupFlash._ustate.dispmode);
+		if (BackupFlash._crc != MAGIC_MARKER) {
+			BackupFlash._crc = crc16(&BackupFlash, sizeof(BackupFlash) - sizeof(short));
+		}
+		done |= RENUMBERED_BACKUP;
+	}
+	return done;
+}
+
+int needs_renumbering()
+{
+	return 1;
+}
+#else
+int renumber_old_memory(int state, int library, int backup)
+{
+	return 0;
+}
+
+int needs_renumbering()
+{
+	return 0;
+}
+#endif
 
 int get_region_backup_index()
 {

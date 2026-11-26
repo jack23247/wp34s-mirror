@@ -122,7 +122,7 @@ RM := rm -f
 RMDIR := rm -rf
 MV := mv -f
 CP := cp
-CPDIR := cp -r
+CPDIR := cp -R
 ZIP := zip -r
 #  TAR option "--remove-files" is to prevent an error message when compiling over a SAMBA mount
 TAR := tar --remove-files -C $(TARCHANGEDIR) -c -z -f
@@ -151,8 +151,8 @@ ifeq ($(findstring "$(SYSTEM)", "Darwin" "Linux" "Linux64" "windows32"), "")
 	SERIALLIB=
 	QTSERIALLIB=
 else
-	SERIALLIB=-L$(QTSERIALDIR)/$(SYSTEM) -lQtSerial -L$(QTSERIALDIR)/lib/$(SYSTEM) -lqextserialport
-	QTSERIALLIB=$(QTSERIALDIR)/$(SYSTEM)/libQtSerial.a
+	SERIALLIB=-L$(QTSERIALDIR)/$(SYSTEM) -lqtserial -L$(QTSERIALDIR)/lib/$(SYSTEM) -lqextserialport
+	QTSERIALLIB=$(QTSERIALDIR)/$(SYSTEM)/libqtserial.a
 endif
 	SERIAL_INCLUDE=$(QTSERIALDIR)/include
 	QTSERIAL_INCLUDE=$(QTSERIALDIR)
@@ -165,7 +165,7 @@ else
 endif
 
 $(OUTPUTDIR)/%.o: %.c
-	$(CC) -c $(CFLAGS) -I.. -o $@ $<
+	$(CC) -c $(CFLAGS) -iquote .. -o $@ $<
 
 .PHONY: all clean qtclean qtserial
 
@@ -198,7 +198,7 @@ ifeq "$(HAS_SERIAL)" "0"
 qtserial:
 else
 qtserial:
-	cd $(QTSERIALDIR); $(MAKE)
+	cd $(QTSERIALDIR); $(MAKE) OUTPUTDIR=$(SYSTEM)
 endif
 
 dist: distclean release $(DISTDIR) $(DISTMEMORYDIR) $(DISTMEMORYFILE) $(DISTDOCDIR) $(DISTDOCFILE) distprinter
@@ -211,12 +211,12 @@ ifeq "$(SYSTEM)" "windows32"
 	$(MKDIR) $(DISTDIR)/fonts
 	$(CPDIR) fonts/* $(DISTDIR)/fonts
 	$(MKDIR) $(DISTDIR)/tools
-	$(CP) ../tools/*.exe $(RESOURCESDIR)/tools
 	$(CP) ../tools/*.pl $(RESOURCESDIR)/tools
 	$(CP) ../tools/*.op $(RESOURCESDIR)/tools
 	$(CP) ../tools/*.csv $(RESOURCESDIR)/tools
-	$(CP) $(QTLIBS) $(DISTDIR)
 	$(CP) $(DISTPRINTEREXE) $(DISTDIR)
+	$(CP) README_Windows.txt $(DISTDIR)
+	./bundle_windows_qt.sh $(DISTDIR)
 	cd $(ZIPCHANGEDIR); $(ZIP) $(ZIPDISTFILE) $(ZIPTOPDIR)
 endif
 ifeq "$(SYSTEM)" "Darwin"
@@ -310,6 +310,7 @@ endif
 distclean:
 	-$(RMDIR) $(DISTDIR)
 ifeq "$(SYSTEM)" "Darwin"
+	-$(RMDIR) $(APPSDISTDIR)/HP-82240B.app
 	-$(RM) $(BUILTDMG)
 	-$(RM) $(DISTDMG)
 else

@@ -114,7 +114,6 @@ $(DIRS):
 dist: distclean release $(DISTDIR)
 ifeq "$(SYSTEM)" "windows32"
 	$(CP) $(HP82240B_EXE) $(DISTDIR)
-	$(CP) $(QTLIBS) $(DISTDIR)
 endif
 ifeq "$(SYSTEM)" "Darwin"
 	$(MACDEPLOYQT) $(DISTDIR) 2> /dev/null

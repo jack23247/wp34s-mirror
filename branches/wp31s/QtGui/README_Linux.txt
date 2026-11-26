@@ -1,12 +1,11 @@
-This distribution was compiled under Ubuntu 11.10 using Qt 4.8.4. It does not come with Qt dynamic libraries as they are
-probably already installed on your system.
-If the emulator does not start or starts but then quit unexpectedly, it can be because the Qt libraries are not available
-or too old.
+This distribution was built under Ubuntu 22.04 with Qt 6.9.3, for 64-bit Intel/AMD processors.
+It needs a Linux with glibc 2.34 or later (Ubuntu 22.04, Debian 12, Fedora 35 or more recent).
 
-You can then either try to get more recent one or retrieve a 4.8.4 Qt SDK and recompile from the sources.
+The Qt libraries are included: unpack the archive anywhere and run ./WP-31s. Nothing else needs to be
+installed, apart from the X11 libraries every desktop has. If it does not start and reports a missing
+"xcb-cursor" library, install it with your distribution's package manager (libxcb-cursor0 on Debian and
+Ubuntu, xcb-util-cursor on Fedora). Under Wayland it runs through XWayland.
 
-Another point: because building a full Linux application packaging is out of scope for this project, I've just included
-the wp34s-logo.png in the distribution. You can install it yourself if you are fluent with KDE, Gnome or whatever
-environment you are using. Unfortunately, I'm not.
+Memory is saved in ~/.config/WP-31s.
 
-P. Meheut.
+The wp31s-logo.png icon is included if you want to add the emulator to your desktop's menus.

@@ -799,6 +799,11 @@ void QtEmulator::loadMemory()
 void QtEmulator::loadState()
 {
 	QFile memoryFile(QString(MEMORY_FILE_TYPE)+':'+STATE_FILENAME);
+	if(!memoryFile.exists())
+	{
+		// First launch: no memory saved yet, the calculator starts empty
+		return;
+	}
 	if(!memoryFile.exists() || !memoryFile.open(QIODevice::ReadOnly))
 	{
 		memoryWarning("Cannot find or cannot open "+memoryFile.fileName());

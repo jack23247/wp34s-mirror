@@ -122,7 +122,11 @@ HOSTCFLAGS += -DINFRARED=1
 endif
 ifeq "$(SYSTEM)" "Darwin"
 CFLAGS += -DFIX_64_BITS=1 -mmacosx-version-min=10.5
-endif 
+# Build a universal binary (Intel + Apple Silicon) for the Qt GUI
+ifdef QTGUI
+CFLAGS += -arch x86_64 -arch arm64
+endif
+endif
 else
 CFLAGS += -O0 -DDEBUG=1 $(USE_CURSES)
 endif

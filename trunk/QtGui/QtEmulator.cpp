@@ -19,6 +19,9 @@
 #include <QMenuBar>
 #include <QBoxLayout>
 #include <QFileDialog>
+#include <QSaveFile>
+#include <QCryptographicHash>
+#include <QPushButton>
 #include <string.h>
 #include "QtEmulator.h"
 #include "QtEmulatorAdapter.h"
@@ -844,13 +847,15 @@ void QtEmulator::saveToolsSettings()
 
 void QtEmulator::loadMemory()
 {
-	loadState();
-	loadBackup();
-	loadLibrary();
+	QString statePath=loadState();
+	QString backupPath=loadBackup();
+	QString libraryPath=loadLibrary();
+	renumberOldMemory(statePath, backupPath, libraryPath);
 	after_state_load();
 }
 
-void QtEmulator::loadState()
+// Returns the path of the file loaded, or an empty string if none was
+QString QtEmulator::loadState()
 {
 	QFile memoryFile;
 	if(lastMemoryFileActive)
@@ -866,10 +871,15 @@ void QtEmulator::loadState()
 	{
 		currentMemoryFile=getMemoryPath(STATE_FILENAME);
 	}
+	if(!lastMemoryFileActive && !memoryFile.exists())
+	{
+		// First launch: no memory saved yet, the calculator starts empty
+		return QString();
+	}
 	if(!memoryFile.exists() || !memoryFile.open(QIODevice::ReadOnly))
 	{
 		memoryWarning("Cannot find or cannot open "+memoryFile.fileName());
-		return;
+		return QString();
 	}
 
 	int memorySize=get_memory_size();
@@ -877,7 +887,7 @@ void QtEmulator::loadState()
 	{
 		memoryWarning(memoryFile.fileName()+" expected size is "+QString::number(memorySize)
 		+" but file size is "+QString::number(memoryFile.size()));
-		return;
+		return QString();
 	}
 
 	QDataStream dataStream(&memoryFile);
@@ -885,34 +895,203 @@ void QtEmulator::loadState()
 	if(reallyRead!=memorySize)
 	{
 		memoryWarning("Error whilst reading "+memoryFile.fileName());
-		return;
+		return QString();
 	}
+	return QFileInfo(memoryFile).canonicalFilePath();
 }
 
-void QtEmulator::loadBackup()
+QString QtEmulator::loadBackup()
 {
 	QFile backupFile(QString(MEMORY_FILE_TYPE)+':'+BACKUP_FILENAME);
 	if(!backupFile.exists() || !backupFile.open(QIODevice::ReadOnly))
 	{
-		return;
+		return QString();
 	}
 
 	int backupSize=get_backup_size();
 	QDataStream dataStream(&backupFile);
-	dataStream.readRawData(get_backup(), backupSize);
+	if(dataStream.readRawData(get_backup(), backupSize)<=0)
+	{
+		return QString();
+	}
+	return QFileInfo(backupFile).canonicalFilePath();
 }
 
-void QtEmulator::loadLibrary()
+QString QtEmulator::loadLibrary()
 {
 	QFile libraryFile(QString(MEMORY_FILE_TYPE)+':'+LIBRARY_FILENAME);
 	if(!libraryFile.exists() || !libraryFile.open(QIODevice::ReadOnly))
 	{
-		return;
+		return QString();
 	}
 
 	int librarySize=get_user_flash_size();
 	QDataStream dataStream(&libraryFile);
-	dataStream.readRawData(get_user_flash(), librarySize);
+	// The firmware writes the library page by page: the file can be shorter than the flash
+	if(dataStream.readRawData(get_user_flash(), librarySize)<=0)
+	{
+		return QString();
+	}
+	return QFileInfo(libraryFile).canonicalFilePath();
+}
+
+/*
+ * Firmware r3926 renumbered the program opcodes (see renumber_old_memory in QtEmulatorAdapter.c).
+ * Memory files saved by older emulators must be converted once, and only once: converting twice
+ * corrupts programs as surely as not converting. The settings record, for each file, that it is
+ * in the new numbering. A file without that mark is old on Windows and Linux, where every version
+ * published before was older than r3926. On the Mac, the version published in October 2025
+ * already used the new numbering, so the user is asked.
+ * Before converting, the files are copied untouched to ORIGINALS_DIRECTORY, next to them.
+ */
+void QtEmulator::renumberOldMemory(const QString& aStatePath, const QString& aBackupPath, const QString& aLibraryPath)
+{
+	if(!needs_renumbering())
+	{
+		return;
+	}
+
+	const QString paths[] = { aStatePath, aLibraryPath, aBackupPath };
+	const int parts[] = { RENUMBERED_STATE, RENUMBERED_LIBRARY, RENUMBERED_BACKUP };
+	QStringList candidates;
+	int toConvert=0;
+	for(int i=0; i<3; i++)
+	{
+		// Files shipped with the application are in the new numbering
+		if(!paths[i].isEmpty() && !isBundledFile(paths[i]) && !isNewNumbering(paths[i]))
+		{
+			candidates << paths[i];
+			toConvert |= parts[i];
+		}
+	}
+	if(candidates.isEmpty())
+	{
+		return;
+	}
+
+#ifdef Q_OS_MACOS
+	if(!askIfOldMemory(candidates))
+	{
+		foreach(const QString& path, candidates)
+		{
+			markNewNumbering(path);
+		}
+		return;
+	}
+#endif
+
+	// If the originals cannot be kept, nothing is converted: the next launch tries again
+	if(!keepOriginals(candidates))
+	{
+		return;
+	}
+
+	int converted=renumber_old_memory(toConvert & RENUMBERED_STATE, toConvert & RENUMBERED_LIBRARY, toConvert & RENUMBERED_BACKUP);
+	char* const data[] = { get_memory(), get_user_flash(), get_backup() };
+	const int sizes[] = { get_memory_size(), get_user_flash_size(), get_backup_size() };
+	for(int i=0; i<3; i++)
+	{
+		if(!(toConvert & parts[i]))
+		{
+			continue;
+		}
+		if(converted & parts[i])
+		{
+			// Written back at the length it had, which can be shorter than the memory it was read into
+			const qint64 size=qMin(QFileInfo(paths[i]).size(), (qint64) sizes[i]);
+			QSaveFile file(paths[i]);
+			if(!file.open(QIODevice::WriteOnly) || file.write(data[i], size)!=size || !file.commit())
+			{
+				// Not marked: converted again from the original at the next launch
+				memoryWarning("Cannot write the converted "+paths[i], false);
+				continue;
+			}
+		}
+		// A file left alone because its checksum is wrong is refused or reset by the firmware anyway
+		markNewNumbering(paths[i]);
+	}
+}
+
+bool QtEmulator::askIfOldMemory(const QStringList& aPaths)
+{
+	QMessageBox messageBox;
+	messageBox.setIcon(QMessageBox::Question);
+	messageBox.setText("Were these memory files saved by a WP 34s emulator older than October 2025?");
+	messageBox.setInformativeText(
+		"This version numbers program steps differently from the emulators published before October 2025. "
+		"Files saved by those versions must be converted once, or steps such as FIX, PSE or STO "
+		"will be read as other instructions.\n\n"
+		"Files saved by the October 2025 version or later must not be converted.\n\n"
+		"If you are not sure, choose Convert: the original files are kept in a folder named \""
+		ORIGINALS_DIRECTORY "\" next to them.\n\n"+aPaths.join("\n"));
+	QPushButton* convertButton=messageBox.addButton("Convert (older version)", QMessageBox::YesRole);
+	messageBox.addButton("Keep as is (October 2025 or later)", QMessageBox::NoRole);
+	messageBox.setDefaultButton(convertButton);
+	messageBox.exec();
+	return messageBox.clickedButton()==convertButton;
+}
+
+// Copies each file untouched to ORIGINALS_DIRECTORY next to it, once: a copy already there is kept
+bool QtEmulator::keepOriginals(const QStringList& aPaths)
+{
+	foreach(const QString& path, aPaths)
+	{
+		QFileInfo info(path);
+		QDir dir(info.dir());
+		if(!dir.exists(ORIGINALS_DIRECTORY) && !dir.mkdir(ORIGINALS_DIRECTORY))
+		{
+			memoryWarning("Cannot create "+dir.filePath(ORIGINALS_DIRECTORY)+"\nThe memory files are not converted.", false);
+			return false;
+		}
+		QString copy=dir.filePath(QString(ORIGINALS_DIRECTORY)+'/'+info.fileName());
+		if(!QFile::exists(copy) && !QFile::copy(path, copy))
+		{
+			memoryWarning("Cannot copy "+path+" to "+copy+"\nThe memory files are not converted.", false);
+			return false;
+		}
+	}
+	return true;
+}
+
+bool QtEmulator::isBundledFile(const QString& aPath) const
+{
+	QString applicationDir=QDir(QApplication::applicationDirPath()+"/..").canonicalPath();
+#ifndef Q_OS_MACOS
+	applicationDir=QDir(QApplication::applicationDirPath()).canonicalPath();
+#endif
+	return aPath.startsWith(applicationDir+'/');
+}
+
+static QString numberingKey(const QString& aPath)
+{
+	// The same file must give the same key whether it exists yet or not
+	QFileInfo info(aPath);
+	QString path=info.exists()?info.canonicalFilePath():QFileInfo(QDir(info.absolutePath()).canonicalPath(), info.fileName()).filePath();
+	if(path.isEmpty())
+	{
+		path=info.absoluteFilePath();
+	}
+	return QString(QCryptographicHash::hash(path.toUtf8(), QCryptographicHash::Sha1).toHex());
+}
+
+bool QtEmulator::isNewNumbering(const QString& aPath)
+{
+	settings.beginGroup(PROGRAM_NUMBERING_SETTINGS_GROUP);
+	int numbering=settings.value(numberingKey(aPath), 0).toInt();
+	settings.endGroup();
+	return numbering==NEW_PROGRAM_NUMBERING;
+}
+
+void QtEmulator::markNewNumbering(const QString& aPath)
+{
+	if(!needs_renumbering())
+	{
+		return;
+	}
+	settings.beginGroup(PROGRAM_NUMBERING_SETTINGS_GROUP);
+	settings.setValue(numberingKey(aPath), NEW_PROGRAM_NUMBERING);
+	settings.endGroup();
+	settings.sync();
 }
 
 void QtEmulator::saveMemory()
@@ -936,6 +1115,10 @@ void QtEmulator::saveState()
 	if(reallyWritten!=memorySize)
 	{
 		memoryWarning("Cannot write "+memoryFile.fileName());
+	}
+	else
+	{
+		markNewNumbering(memoryFile.fileName());
 	}
 }
 
@@ -966,6 +1149,8 @@ QString QtEmulator::getMemoryPath(const QString& aMemoryFilename) const
 char* QtEmulator::getRegionPath(int aRegionIndex)
 {
 	QString regionPath(getMemoryPath(getRegionFileName(aRegionIndex)));
+	// The firmware is about to write this backup or library in the current numbering
+	markNewNumbering(regionPath);
 	currentRegionPath=regionPath.toLatin1();
 	return currentRegionPath.data();
 }

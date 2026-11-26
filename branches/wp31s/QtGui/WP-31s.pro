@@ -37,4 +37,9 @@ win32 {
 macx {
 ICON = icons/wp31s-logo.icns
 QMAKE_MACOSX_DEPLOYMENT_TARGET = 12.0
+QMAKE_APPLE_DEVICE_ARCHS = x86_64 arm64
+# Qt 6.9's qyieldcpu.h calls the arm64 __yield() builtin, which recent clang
+# reports as an implicitly-declared library function (error by default).
+QMAKE_CXXFLAGS += -Wno-error=implicit-function-declaration
+CONFIG += sdk_no_version_check
 }

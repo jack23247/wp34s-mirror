@@ -57,7 +57,7 @@ DIRS := $(OUTPUTDIR)
 ifeq "$(SYSTEM)" "windows32"
 DISTDIR := $(SYSTEM)/dist/WP-$(MODEL)
 ZIPCHANGEDIR := $(SYSTEM)/dist
-ZIPTOPDIR := wp-$(MODEL)
+ZIPTOPDIR := WP-$(MODEL)
 DISTFILE := wp-$(MODEL)-emulator-windows.zip
 ZIPDISTFILE := ../../$(DISTFILE)
 RESOURCESDIR := $(DISTDIR)
@@ -65,7 +65,7 @@ endif
 ifneq "$(LINUX)" ""
 DISTDIR := $(SYSTEM)/dist/WP-$(MODEL)
 TARCHANGEDIR := $(SYSTEM)/dist
-TARTOPDIR := wp-$(MODEL)
+TARTOPDIR := WP-$(MODEL)
 ifeq "$(SYSTEM)" "Linux64"
 DISTFILE := wp-$(MODEL)-emulator-linux64.tgz
 else
@@ -108,7 +108,7 @@ RM := rm -f
 RMDIR := rm -rf
 MV := mv -f
 CP := cp
-CPDIR := cp -r
+CPDIR := cp -R
 ZIP := zip -r
 #  TAR option "--remove-files" is to prevent an error message when compiling over a SAMBA mount
 TAR := tar --remove-files -C $(TARCHANGEDIR) -c -z -f
@@ -151,7 +151,7 @@ endif
 # endif
 
 $(OUTPUTDIR)/%.o: %.c
-	$(CC) -c $(CFLAGS) -I.. -o $@ $<
+	$(CC) -c $(CFLAGS) -iquote .. -o $@ $<
 
 .PHONY: all clean qtclean qtserial
 
@@ -196,7 +196,8 @@ ifeq "$(SYSTEM)" "windows32"
 	$(CPDIR) images/* $(DISTDIR)/images
 	$(MKDIR) $(DISTDIR)/fonts
 	$(CPDIR) fonts/* $(DISTDIR)/fonts
-	$(CP) $(QTLIBS) $(DISTDIR)
+	$(CP) README_Windows.txt $(DISTDIR)
+	../../../trunk/QtGui/bundle_windows_qt.sh $(DISTDIR)
 	cd $(ZIPCHANGEDIR); $(ZIP) $(ZIPDISTFILE) $(ZIPTOPDIR)
 endif
 ifeq "$(SYSTEM)" "Darwin"

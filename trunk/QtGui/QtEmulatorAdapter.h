@@ -17,6 +17,10 @@
 #ifndef QTEMULATOR_ADAPTER_H_
 #define QTEMULATOR_ADAPTER_H_
 
+#define RENUMBERED_STATE	1
+#define RENUMBERED_LIBRARY	2
+#define RENUMBERED_BACKUP	4
+
 extern "C"
 {
 extern void init_calculator();
@@ -32,6 +36,8 @@ extern void prepare_memory_save();
 extern void after_state_load();
 extern void after_library_load();
 extern void after_backup_load();
+extern int renumber_old_memory(int state, int library, int backup);
+extern int needs_renumbering();
 extern int get_region_backup_index();
 extern void reset_wp34s();
 extern char* get_version_string();
