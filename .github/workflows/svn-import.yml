@@ -1,0 +1,127 @@
+# One-time FULL-HISTORY import: SourceForge SVN -> the `master` branch.
+#
+# This workflow lives on the `tooling` branch (the repo default). Run it
+# manually ONCE:
+#
+#     Actions -> "SVN full import" -> Run workflow
+#
+# The job:
+#   * clones the full SVN history with git-svn (-T / : SVN repo root = git root)
+#   * CRLF-normalizes every text blob in every revision (git filter-repo)
+#   * tags every SVN revision rNNNN (scripts/make-rev-tags.py)
+#   * verifies everything BEFORE pushing (whole-object-db EOL scan, fsck,
+#     SVN spot checks via scripts/verify-mirror.sh)
+#   * updates the local `master` ref and pushes it (force), then all tags
+#     in batches of 250 — a single push of ~3928 refs is rejected by
+#     GitHub ("Timed out validating the rule"); batches are idempotent,
+#     so a failed run resumes by re-running
+#     (--no-meta: master stays a PURE mirror; all tooling lives on `tooling`)
+#
+# Safety:
+#   * refuses to run if origin/master already contains imported history
+#   * shares concurrency group `wp34s-mirror` with svn-sync.yml, so an import
+#     and a sync can never overlap
+#   * uploads clone.log as an artifact on failure
+#
+# Expect 45 min - 2.5 h total; the git-svn clone dominates.
+
+name: SVN full import
+
+on:
+  workflow_dispatch:
+    inputs:
+      force_reimport:
+        description: "Set to true ONLY for a deliberate corrective re-import over existing history (rewrites master + re-points all tags)."
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wp34s-mirror
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout tooling branch (scripts, workflows)
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Refuse re-import (unless force_reimport)
+        env:
+          FORCE: ${{ inputs.force_reimport }}
+        run: |
+          if git fetch -q origin '+refs/heads/master:refs/remotes/origin/master' 2>/dev/null; then
+            if git log --format=%B refs/remotes/origin/master | grep -qm1 'git-svn-id'; then
+              if [ "${FORCE:-}" = "true" ]; then
+                echo "::warning::origin/master already has imported history — force_reimport=true, replacing it."
+              else
+                echo "::error::origin/master already contains imported SVN history — refusing to re-import. New revisions are handled by the 'SVN sync' workflow. Set force_reimport=true for a deliberate corrective re-import."
+                exit 1
+              fi
+            fi
+          fi
+
+      - name: Install tools (subversion, git-svn, git-filter-repo)
+        env:
+          SVN_URL: https://svn.code.sf.net/p/wp34s/code
+        run: |
+          set -x
+          sudo apt-get update
+          # NOTE 1: the svn CLI is NOT preinstalled on current ubuntu runner
+          #   images (removed from the 24.04 image onward).
+          # NOTE 2: the archive's git-svn package cannot be apt-installed on
+          #   the 26.04 image: it Depends: git (< 2.53) but the image ships
+          #   PPA git 2.56 (same class of conflict as
+          #   actions/runner-images#3586). git-svn is a self-contained perl
+          #   script, so fetch the .deb with `apt-get download` — no
+          #   dependency resolution — and install it manually. Its perl
+          #   deps must be installed for real: libyaml-perl and libsvn-perl
+          #   (Git::SVN::Utils requires SVN::Core).
+          sudo apt-get install -y subversion libyaml-perl libsvn-perl
+          svn --version --quiet
+          if ! git svn --version >/dev/null 2>&1; then
+            tmp="$(mktemp -d)"
+            ( cd "$tmp" && apt-get download git-svn && dpkg-deb -x git-svn_*.deb extracted )
+            sudo cp -a "$tmp"/extracted/usr/lib/git-core/. /usr/lib/git-core/
+            if [ -d "$tmp/extracted/usr/share/perl5" ]; then
+              sudo cp -a "$tmp"/extracted/usr/share/perl5/. /usr/share/perl5/
+            fi
+            rm -rf "$tmp"
+          fi
+          git svn --version
+          # Smoke-test the extracted git-svn (perl deps + RA protocol + git
+          # integration) on a one-revision clone before the long full clone.
+          smoke="$(mktemp -d)"
+          timeout 600 git svn clone -T / -r 3928:3928 --quiet "$SVN_URL" "$smoke/t"
+          rm -rf "$smoke"
+          command -v git-filter-repo >/dev/null 2>&1 || pipx install git-filter-repo
+          command -v git-filter-repo >/dev/null 2>&1 || sudo apt-get install -y git-filter-repo
+          command -v git-filter-repo >/dev/null 2>&1 || python3 -m pip install --user --break-system-packages git-filter-repo
+          command -v git-filter-repo >/dev/null 2>&1 || { echo "::error::could not install git-filter-repo"; exit 1; }
+          git filter-repo --version
+
+      - name: Run full-history import (clone -> normalize -> tag -> verify -> push pure master)
+        env:
+          SVN_URL: https://svn.code.sf.net/p/wp34s/code
+        run: |
+          git config --global user.name  "wp34s-mirror import"
+          git config --global user.email "import@users.noreply.github.com"
+          bash scripts/import-full-history.sh --push --no-meta --scratch "$RUNNER_TEMP/import-scratch"
+
+      - name: Upload import logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v5
+        with:
+          name: import-logs
+          path: |
+            ${{ runner.temp }}/import-scratch/clone.log
+            ${{ runner.temp }}/import-scratch/*.err
+          if-no-files-found: ignore
+          retention-days: 7

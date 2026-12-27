@@ -1,0 +1,123 @@
+# Periodic mirror sync: SourceForge SVN -> the `master` branch (pure mirror).
+#
+# This workflow lives on the `tooling` branch (the repo default, so GitHub
+# fires the schedule). `master` holds ONLY the mirrored SVN history, so the
+# scripts are copied out of the worktree to a temp dir first, then the
+# worktree is switched to `master` and svn-sync.sh runs from the temp copy.
+#
+# What svn-sync.sh does:
+#   * checks the upstream UUID (refuses to run if the repo moved)
+#   * finds new SVN revisions since the newest rNNNN tag / git-svn-id footer
+#   * replays each new revision as one git commit (SVN author/date/message)
+#     with an annotated rNNNN tag; text files are CRLF-normalized, binaries
+#     stay byte-identical, svn:executable becomes git +x
+#   * pushes master + tags atomically
+#
+# Upstream commits are rare (a handful per year), so a monthly check is ample;
+# the workflow is also runnable manually via "Run workflow" (optionally with
+# a target revision).
+
+name: SVN sync
+
+on:
+  schedule:
+    - cron: "17 5 1 * *"   # monthly: 1st of the month, 05:17 UTC
+  workflow_dispatch:
+    inputs:
+      rev:
+        description: "Sync up to this SVN revision (empty = current HEAD). Numeric only."
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wp34s-mirror   # shared with svn-import.yml: import and sync never overlap
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout tooling branch (scripts, docs)
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Ensure subversion is available
+        run: |
+          # The svn CLI is NOT preinstalled on current ubuntu runner images
+          # (removed from the 24.04 image onward); install it if missing.
+          if ! command -v svn >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y subversion
+          fi
+          svn --version --quiet
+
+      - name: Sync SourceForge SVN into master
+        id: sync
+        env:
+          SVN_URL: https://svn.code.sf.net/p/wp34s/code
+          SYNC_TO: ${{ inputs.rev }}
+        run: |
+          set -e
+          # master must exist and carry imported history before we sync it.
+          if ! git fetch -q origin '+refs/heads/master:refs/remotes/origin/master'; then
+            echo "No master branch on origin — run the 'SVN full import' workflow first. Skipping."
+            exit 0
+          fi
+          if ! git log --format=%B -1 refs/remotes/origin/master | grep -qm1 'git-svn-id'; then
+            echo "master has no mirrored history yet — run the 'SVN full import' workflow first. Skipping."
+            exit 0
+          fi
+
+          # Copy the tooling OUT of the worktree: checking out master (a pure
+          # mirror) removes the tracked script files from disk, but svn-sync.sh
+          # resolves its helpers via SCRIPT_DIR, so a temp copy keeps working.
+          tool="$RUNNER_TEMP/tooling"
+          mkdir -p "$tool"
+          cp -R scripts "$tool/"
+
+          # Switch the worktree to the pure mirror and sync it.
+          git checkout -q -B master refs/remotes/origin/master
+
+          args=(--push)
+          if [ -n "${SYNC_TO:-}" ]; then
+            if ! [[ "$SYNC_TO" =~ ^[0-9]+$ ]]; then
+              echo "::error::rev input must be a plain number, got: $SYNC_TO"
+              exit 1
+            fi
+            args+=(--to "$SYNC_TO")
+          fi
+          bash "$tool/scripts/svn-sync.sh" "${args[@]}"
+
+      - name: Integrity check
+        run: |
+          git fsck --connectivity-only --no-dangling
+          test -z "$(git status --porcelain)"
+          git log -1 --oneline
+          git tag --list 'r*' --sort=-v:refname | head -n 3
+
+      - name: Heartbeat — record .last-sync on tooling
+        # GitHub DISABLES scheduled workflows on repos with no activity for 60
+        # days, and this mirror is only pushed to when upstream actually
+        # commits (a no-op sync pushes nothing). A tiny timestamp commit on
+        # `tooling` after every run keeps the repo active so the monthly cron
+        # survives. Runs even when the sync step failed — a heartbeat during
+        # an outage is exactly what keeps the retry loop alive.
+        if: always()
+        run: |
+          set -e
+          git checkout -q tooling
+          ts="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          {
+            echo "$ts"
+            echo "status: ${{ steps.sync.outcome || 'not-run' }}"
+          } > .last-sync
+          git add .last-sync
+          git -c user.name="svn-sync" -c user.email="svn-sync@users.noreply.github.com" \
+            commit -q -m "chore: last sync $ts"
+          git push -q origin tooling
+          echo "heartbeat pushed: .last-sync = $ts (${{ steps.sync.outcome }})"

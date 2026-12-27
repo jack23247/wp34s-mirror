@@ -1,0 +1,14 @@
+# WP34S mirror: byte-faithful snapshot of the SourceForge SVN repo,
+# CRLF-uniform across all revisions and all history.
+#
+# `* -text` tells git to NEVER convert line endings, in either direction.
+# Blobs are stored exactly as the import/sync pipeline writes them:
+# every text file is already CRLF (rule: scripts/normalize_eol.py),
+# binary files are untouched.
+#
+# Do NOT "fix" this to `text eol=crlf`: that would store LF-normalized
+# blobs in the repository and convert only at checkout time, so `git show`,
+# `git archive`, GitHub's file views, and submodule checkouts would
+# silently diverge from the working tree. The whole point of this mirror
+# is that the codebase is CRLF everywhere: blob, checkout, and archive.
+* -text
